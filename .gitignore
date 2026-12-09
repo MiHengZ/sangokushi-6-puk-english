@@ -5,6 +5,9 @@ work/
 # Microsoft fonts - not redistributable
 fonts/
 
+# Images extracted from the game (Koei's graphics) - regenerate with extract_images/extract_images.bat
+San6WPK_images/
+
 # Built game files
 MESSAGE.EN
 *.EN
