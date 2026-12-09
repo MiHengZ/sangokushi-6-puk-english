@@ -1,0 +1,178 @@
+STR-6	Exit\nExit
+STR-123	Romance of the Three Kingdoms VI with Power Up Kit\n\n\n\n\n\n
+STR-1492	Unit Leader
+STR-32010	Sortie
+STR-32012	Duel debug\nDuel
+STR-32015	Special
+STR-32019	Rest\nEnd the turn
+STR-32021	Draft
+STR-32025	Traps
+STR-32027	Troops
+STR-32028	Officers
+STR-32029	Search
+STR-32030	Recruit
+STR-32031	Appoint
+STR-32032	Items
+STR-32041	Prefect
+STR-32043	General
+STR-32045	Espionage
+STR-32047	Dismiss
+STR-32051	Proceed\nEnd the turn
+STR-32052	Retreat\nRetreat
+STR-32053	Sow Discord
+STR-32054	Revolt
+STR-32055	Incite
+STR-32056	Rumor
+STR-32057	False Report
+STR-32064	Demand Surrender
+STR-32068	Infiltrate
+STR-32069	Alliance
+STR-32070	Break Alliance
+STR-32078	Captives
+STR-32082	Toggle China map / city view\nToggle China map / city view
+STR-32083	Trade
+STR-32084	Meeting
+STR-32085	Title
+STR-32086	Audience
+STR-32097	Relocate Base
+STR-32098	Save\nSave the game
+STR-32099	Load\nLoad a saved game
+STR-32108	Create a new registered officer\nNew Officer
+STR-32843	Play event animation\nEvent Animation
+STR-32844	View the officers in a city
+STR-32845	Pass the command\nPass the command
+STR-32847	Ruler Chronology\nShow the ruler chronology
+STR-32858	Heroes' Memoirs\nShow the Heroes' Memoirs
+STR-32861	Units\nShow/hide unit info
+STR-32862	Terrain\nShow/hide terrain info
+STR-32869	Test the duel animation\nDuel Animation Test
+STR-32884	Base\nShow the city window of your base
+STR-32940	Reinforce
+STR-32941	Territories\nShow the city window of your territories
+STR-32983	Search Help topics
+STR-32986	Show context-sensitive help
+STR-32991	Show Help contents
+STR-32996	Help\nShow Help
+STR-32997	Unit List\nSelect a unit from a list
+STR-57345	Ready
+STR-57600	Create a new file\nNew File
+STR-57601	Open an existing file\nOpen
+STR-57602	Close the current file\nClose
+STR-57603	Save the current file\nSave
+STR-57604	Save the current file under a new name\nSave As
+STR-57616	Open this file
+STR-57632	Erase the selection\nErase
+STR-57633	Erase everything\nErase All
+STR-57634	Copy the selection to the Clipboard\nCopy
+STR-57635	Cut the selection to the Clipboard\nCut
+STR-57636	Find the specified text\nFind
+STR-57637	Paste from the Clipboard\nPaste
+STR-57640	Repeat the last action\nRepeat
+STR-57641	Replace the specified text with different text\nReplace
+STR-57642	Select the entire file\nSelect All
+STR-57643	Undo the last action\nUndo
+STR-57644	Redo the previously undone action\nRedo
+STR-57653	Split the active window\nSplit
+STR-57664	Show program information, version and copyright\nAbout
+STR-57665	Quit the application; prompts to save files\nExit
+STR-57680	Switch to the next window\nNext Page
+STR-57681	Switch to the previous window\nPrevious Page
+STR-59140	OVR
+STR-59141	REC
+STR-59142	KANA
+STR-59392	Show or hide the toolbar\nToggle Toolbar
+STR-59393	Show or hide the status bar\nToggle Status Bar
+STR-61184	Change the window size
+STR-61185	Change the window position
+STR-61186	Minimize the window
+STR-61187	Maximize the window
+STR-61188	Switch to the next window
+STR-61189	Switch to the previous window
+STR-61190	Close the active window; prompts to save files
+STR-61202	Restore the window to normal size
+STR-61203	Switch applications
+STR-61207	- Fights until out of stamina\n- Chases a retreating enemy and\n  shoots arrows if it escapes\n- Cannot use Lure, Switch or\n  Feigned Retreat\n- Vulnerable to enemy Lure,\n  Capture and Feigned Retreat
+STR-61208	- Retreats below 20 stamina\n- Chases a retreating enemy\n- The most standard policy
+STR-61209	- Retreats below 30 stamina\n- Does not wound the enemy\n- Chases a retreating enemy\n- Can only use Roar, Capture,\n  Hidden Weapon and Lure\n- Capture succeeds more often\n  than with other policies
+STR-61210	- Retreats below 50 stamina\n- Highest retreat success rate\n- Does not chase a retreating\n  enemy; immune to Lure and\n  Feigned Retreat\n- Cannot use Hidden Weapon,\n  Deathblow, Special Attack or\n  First Arrow\n- Vulnerable to enemy Roar
+STR-61211	- Roars at the enemy\n- More likely to work the lower\n  the enemy's stamina\n- Rarely works on brave officers
+STR-61212	- Knocks the enemy off his horse\n  and captures him\n- Success depends on the\n  stamina difference\n- Cancelled by Special Attack
+STR-61213	- Throws a hidden weapon to\n  capture the enemy\n- From the 2nd round on it is\n  cancelled by Flank Attack\n- Cancels Deathblow\n- The weapon is never lost
+STR-61214	- Captures the enemy with\n  hidden troops\n- The lower your stamina, the\n  likelier the enemy falls for it\n- If the ambush fails, the duel\n  ends in a draw\n- Not usable in the 1st round\n- Cancelled by Special Attack
+STR-61215	- Retreats and lets an officer\n  of the same corps take over\n- Only usable if such an\n  officer is nearby
+STR-61216	- Persuades the enemy to retreat\n- Success depends on the enemy's\n  loyalty and both officers' dreams
+STR-61217	- Only usable in the 1st round\n- Defeats the enemy in one blow,\n  but a miss invites a counter\n- Cancelled by Hidden Weapon,\n  First Arrow and Flank Attack
+STR-61218	- Attacks while dodging the\n  enemy's attack\n- Cancels Hidden Weapon (from\n  the 2nd round), Deathblow and\n  Special Attack, dealing\n  tremendous damage when it does
+STR-61219	- A devastating special attack\n- Power doubles when used below\n  30 stamina\n- Cancels Capture and Lure\n- Cancelled by Flank Attack
+STR-61220	- Only usable in the 1st round\n- Shoots an arrow before the\n  enemy closes in\n- Cancels Deathblow, and then\n  the arrow always hits
+STR-61221	- Feigns retreat to lure the\n  enemy, then shoots arrows at\n  the pursuer\n- Not usable in the 1st round\n- Cancelled by Special Attack
+STR-61222	- Feeds the enemy a false report\n  to make him retreat\n- Success depends on the\n  difference in Intelligence
+STR-61440	Open
+STR-61441	Save As
+STR-61442	All Files (*.*)
+STR-61443	Untitled
+STR-61446	Untitled File
+STR-61457	&Hide
+STR-61472	No error message is available.
+STR-61473	An unsupported operation was attempted.
+STR-61474	A required resource was unavailable.
+STR-61475	Out of memory.
+STR-61476	An unknown error has occurred.
+STR-61696	Invalid filename.
+STR-61697	Failed to open document.
+STR-61698	Failed to save document.
+STR-61699	Save changes to %1?
+STR-61700	Failed to create empty document.
+STR-61701	The file is too large to open.
+STR-61702	Could not start print job.
+STR-61703	Failed to launch help.
+STR-61704	Internal application error.
+STR-61705	Command failed.
+STR-61706	Insufficient memory to perform operation.
+STR-61707	System registry entries have been removed and the INI file (if any) was deleted.
+STR-61708	Not all of the system registry entries (or INI file) were removed.
+STR-61709	This program requires the file %s, which was not found on this system.
+STR-61710	This program is linked to the missing export %s in the file %s. This machine may have an incompatible version of %s.
+STR-61712	Please enter an integer.
+STR-61713	Please enter a number.
+STR-61714	Please enter an integer between %1 and %2.
+STR-61715	Please enter a number between %1 and %2.
+STR-61716	Please enter no more than %1 characters.
+STR-61717	Please select a button.
+STR-61718	Please enter an integer between 0 and 255.
+STR-61719	Please enter a positive integer.
+STR-61720	Please enter a date and/or time.
+STR-61721	Please enter a currency.
+STR-61728	Unexpected file format.
+STR-61729	%1\nCannot find this file.\nPlease verify that the correct path and file name are given.
+STR-61730	Destination disk drive is full.
+STR-61731	Unable to read from %1, it is opened by someone else.
+STR-61732	Unable to write to %1, it is read-only or opened by someone else.
+STR-61733	An unexpected error occurred while reading %1.
+STR-61734	An unexpected error occurred while writing %1.
+STR-61836	Unable to read write-only property.
+STR-61837	Unable to write read-only property.
+STR-61840	Unable to load mail system support.
+STR-61841	Mail system DLL is invalid.
+STR-61842	Send Mail failed to send message.
+STR-61856	No error occurred.
+STR-61857	An unknown error occurred while accessing %1.
+STR-61858	%1 was not found.
+STR-61859	%1 contains an invalid path.
+STR-61860	%1 could not be opened because there are too many open files.
+STR-61861	Access to %1 was denied.
+STR-61862	An invalid file handle was associated with %1.
+STR-61863	%1 could not be removed because it is the current directory.
+STR-61864	%1 could not be created because the directory is full.
+STR-61865	Seek failed on %1.
+STR-61866	A hardware I/O error was reported while accessing %1.
+STR-61867	A sharing violation occurred while accessing %1.
+STR-61868	A locking violation occurred while accessing %1.
+STR-61869	Disk full while accessing %1.
+STR-61870	An attempt was made to access %1 past its end.
+STR-61874	An attempt was made to write to %1 while it was being read.
+STR-61876	An attempt was made to read from %1 while it was being written.
+STR-61877	%1 has an incorrect format.
+STR-61878	%1 contained an unexpected object.
+STR-61879	%1 contains an incorrect schema.
+STR-61888	pixels

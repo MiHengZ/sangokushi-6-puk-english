@@ -1,0 +1,617 @@
+ﾊﾞｰｼﾞｮﾝ情報	About
+三國志Ⅵ パワーアップキット	Romance of the Three Kingdoms VI Power Up Kit
+確認	OK
+Ｖｅｒｓｉｏｎ　１．０	Version 1.0
+ｷｬﾝｾﾙ	Cancel
+徴兵　(消費気力30)	Draft  (Vigor 30)
+実行武将(&B)...	&Officer...
+兵数	Troops
+兵糧	Food
+兵科	Type
+都市	City
+シナリオ作成	Create Scenario
+ｼﾅﾘｵ1	Scenario 1
+ｼﾅﾘｵ２	Scenario 2
+ｼﾅﾘｵ３	Scenario 3
+ｼﾅﾘｵ４	Scenario 4
+ｼﾅﾘｵ５	Scenario 5
+ｼﾅﾘｵ６	Scenario 6
+ｼﾅﾘｵ7	Scenario 7
+ｼｮｰﾄｼﾅﾘｵ1	Short Scenario 1
+ｼｮｰﾄｼﾅﾘｵ2	Short Scenario 2
+ｼｮｰﾄｼﾅﾘｵ3	Short Scenario 3
+ｼｮｰﾄｼﾅﾘｵ4	Short Scenario 4
+ｼｮｰﾄｼﾅﾘｵ5	Short Scenario 5
+ｼｮｰﾄｼﾅﾘｵ6	Short Scenario 6
+ｼｮｰﾄｼﾅﾘｵ7	Short Scenario 7
+一騎討ちｼﾅﾘｵ	Duel Scenario
+ｼﾅﾘｵ8	Scenario 8
+ｼﾅﾘｵ9	Scenario 9
+ｼﾅﾘｵ10	Scenario 10
+ｼｮｰﾄｼﾅﾘｵ8	Short Scenario 8
+ｼｮｰﾄｼﾅﾘｵ9	Short Scenario 9
+ｼｮｰﾄｼﾅﾘｵ10	Short Scenario 10
+ｼｮｰﾄｼﾅﾘｵ11	Short Scenario 11
+ｼｮｰﾄｼﾅﾘｵ12	Short Scenario 12
+一騎討ち作戦指定	Duel Tactics
+方針/使用可能作戦数	Policy / Usable Tactics
+捨て身で突進	All-out charge
+強気に攻撃	Attack boldly
+絶対生け捕る　　３	Capture at all costs   3
+護身を重視	Play it safe
+作戦	Tactics
+武将情報	Officer Info
+武力	WAR
+体力	Stamina
+所属	Force
+健康	Health
+ｱｲﾃﾑ	Items
+５	5
+４	4
+３	3
+２	2
+壱	I
+弐	II
+参	III
+肆	IV
+伍	V
+敵将所持作戦	Enemy Tactics
+機能ﾃｽﾄ ﾀﾞｲｱﾛｸﾞ	Function Test Dialog
+閉じる	Close
+吹き出しDLG	Balloon DLG
+一騎討ち Wnd	Duel Wnd
+内政　(消費気力20)	Domestic  (Vigor 20)
+武将選択(&D)...	&Select Officer...
+武将選択(&S)...	&Select Officer...
+武将選択(&C)...	&Select Officer...
+／	/
+商業担当官	Commerce Officer
+治安担当官	Order Officer
+開発担当官	Farming Officer
+移動－移動(消費気力25)	Move  (Vigor 25)
+山岳兵	Mountain Troops
+能力	Abilities
+作戦１	Tactics 1
+作戦２	Tactics 2
+その他	Other
+移動先	Destination
+移動元	Origin
+兵士	Troops
+全選択	Select All
+残り兵数	Remaining
+移動兵数	Moving
+全撤回	Clear All
+選	Sel
+消	Clr
+将兵　(消費気力25)	Troops  (Vigor 25)
+移動先(&T)...	&Destination...
+移動武将	Officers Moving
+移動兵士	Troops Moving
+移動先兵数	Troops at Destination
+登用　(消費気力30)	Recruit  (Vigor 30)
+対象武将(&O)...	&Officer...
+将軍位(&S)...	&Rank...
+金(&M)...	&Gold...
+消(&C)	&Clear
+条件	Terms
+捜索　(消費気力30)	Search  (Vigor 30)
+対象都市(&T)...	&Target City...
+長期捜索	Long Search
+軍師(&B)...	&Strategist...
+人事－任免－太守	Appoint Prefect
+作戦1	Tactics 1
+作戦2	Tactics 2
+人事－任免－将軍	Appoint General
+ﾍﾙﾌﾟ...	Help...
+諜報	Espionage
+武将選択(&B)...	&Select Officer...
+諜報官	Spy
+解雇	Dismiss
+解雇武将(&B)...	&Officer...
+アイテム	Items
+授与	Grant
+没収	Confiscate
+対象武将(&B)...	&Officer...
+アイテム(&I)...	&Item...
+与奪	Grant/Take
+埋伏　(消費気力40)	Infiltrate  (Vigor 40)
+人事－委任－州	Delegate Province
+委任	Delegate
+解除	Revoke
+州	Province
+方針	Policy
+都市数	Cities
+州都太守	Provincial Prefect
+人事－委任－都市	Delegate City
+太守	Prefect
+総兵	Troops
+略奪　(消費気力40)	Plunder  (Vigor 40)
+更新(&A)	&Update
+種類　既設置数	Type  Placed
+所持金	Gold
+チュートリアル	Tutorial
+作敵　(消費気力40)	Sow Discord  (Vigor 40)
+駆虎　(消費気力40)	Revolt  (Vigor 40)
+扇動　(消費気力40)	Incite  (Vigor 40)
+流言　(消費気力40)	Rumor  (Vigor 40)
+偽報　(消費気力40)	False Report  (Vigor 40)
+出陣都市(&S)...	&From City...
+目標都市(&T)...	&Target City...
+同盟　(消費気力４０)	Alliance  (Vigor 40)
+対象群雄(S)...	&Ruler...
+兵糧(&R)...	&Food...
+進物　(消費気力４０)	Gift  (Vigor 40)
+対象群雄(&G)...	&Ruler...
+勧告　(消費気力４０)	Demand Surrender  (Vigor 40)
+外交－従属　(消費気力４０)	Vassalage  (Vigor 40)
+対象群雄	Ruler
+破棄	Break Alliance
+新武将作成	Create Officer
+基本	Basics
+姓(&A)	F&amily
+名(&B)	&Given
+字(&C)	&Style
+ﾙﾋﾞ(&D)	&Reading
+性別	Gender
+男性(&M)	&Male
+女性(&F)	&Female
+顔変更(&K)...	&Portrait...
+誕生年	Born
+各ｼﾅﾘｵ開始時の年齢	Age at the start of each scenario
+ｼﾅﾘｵ1 (183年) : 	Scenario 1 (183): 
+ｼﾅﾘｵ2 (183年) : 	Scenario 2 (183): 
+ｼﾅﾘｵ3 (183年) : 	Scenario 3 (183): 
+ｼﾅﾘｵ4 (183年) : 	Scenario 4 (183): 
+ｼﾅﾘｵ5 (183年) : 	Scenario 5 (183): 
+ｼﾅﾘｵ 6 (183年) : 	Scenario 6 (183): 
+ｼﾅﾘｵ 7 (183年) : 	Scenario 7 (183): 
+武将ﾀｲﾌﾟ(&T)	&Type
+能力値変更(&N)	Change &Stats
+ﾎﾞｰﾅｽ値	Bonus
+ﾎﾞｰﾅｽ値を各能力に振り分けてください	Distribute the bonus points among the stats
+統率力	LDR
+知力	INT
+政治力	POL
+魅力	CHR
+※姓・名・字は各全角２文字まで、ルビは半角カタカナ１０文字まで入力できます	* Family, given and style names: up to 4 letters each. Reading: up to 10 letters.
+名前	Name
+夢(&Y)	&Dream
+ｼﾅﾘｵ 8 (183年) : 	Scenario 8 (183): 
+ｼﾅﾘｵ 9 (183年) : 	Scenario 9 (183): 
+ｼﾅﾘｵ10 (183年) : 	Scenario 10 (183): 
+登録武将の血縁設定	Registered Officer Relatives
+血縁関係(&K)	&Relation
+登録されている武将(&B)	Registered &Officers
+武将顔選択	Select Portrait
+マウスで顔を選択してください	Click a portrait to select it
+前項(&P)	&Previous
+次項(&N)	&Next
+初期設定	Setup
+通常シナリオ(&N)	&Normal Scenario
+ショートシナリオ(&S)	&Short Scenario
+前の選択に戻る(&B)	&Back
+どれをプレイしますか	Which would you like to play?
+選択ﾀﾞｲｱﾛｸﾞ	Select
+ｼﾅﾘｵ(&S)	&Scenario
+捕虜　(消費気力４０)	Captives  (Vigor 40)
+返還捕虜(&P)...	&Captive...
+交渉群雄	Ruler
+共同　(消費気力４０)	Joint Attack  (Vigor 40)
+共同群雄(&G)...	&Ally...
+勢力地図	Power Map
+勢力	Forces
+同盟	Alliances
+従属	Vassals
+軍団	Corps
+後漢皇帝	Han Emperor
+政治範囲	Influence
+疫病	Plague
+イナゴ	Locusts
+洪水	Flood
+台風	Typhoon
+豊作	Good Harvest
+凶作	Poor Harvest
+終了(&X)	Close
+取引　(消費気力２０)	Trade  (Vigor 20)
+相場　(金１につき)	Rate  (per 1 gold)
+米売り	Sell Food
+米買い	Buy Food
+取引後	After
+現在値	Now
+群雄－評定(消費気力３０)	Council  (Vigor 30)
+評定	Council
+参加武将数	Attendees
+前回目標	Last Goal
+達成	Achieved
+助言...	Advice...
+官爵　(消費気力５０)	Title  (Vigor 50)
+討伐群雄(&T)...	&Target Ruler...
+謁見　(消費気力５０)	Audience  (Vigor 50)
+官爵	Title
+移転	Relocate Base
+移転先(&T)...	&New Base...
+現本拠	Current Base
+城規模	Castle Size
+状態	Status
+人事－ｱｲﾃﾑ	Items
+数値入力	Enter Number
+メニューを選択してください	Please select an option
+新しくゲームを始める(&N)	Start a &New Game
+データをロードする(&L)	&Load a Saved Game
+新武将登録(&E)	R&egister Officers
+サウンドモード(&S)	&Sound Mode
+戦術シミュレーションモード(&W)	Tactical Simulation Mode (&W)
+一騎討ちモード(&I)	Duel Mode (&I)
+新アイテム登録(&D)	Register Items (&D)
+歴史イベントコレクション(&R)	Histo&rical Event Collection
+ゲームの終了(&X)	E&xit Game
+ショートシナリオ選択	Select Short Scenario
+     ｼﾅﾘｵ１  184年  義勇軍初陣(&G)	     Scenario 1   184  The Volunteers' First Battle (&G)
+     ｼﾅﾘｵ２  196年  呂布討伐戦(&R)	     Scenario 2   196  The Campaign against Lu Bu (&R)
+     ｼﾅﾘｵ３  197年  河北の統一(&K)	     Scenario 3   197  Unification of Hebei (&K)
+     ｼﾅﾘｵ４  197年  皇帝袁術(&E)	     Scenario 4   197  Emperor Yuan Shu (&E)
+     ｼﾅﾘｵ５  208年  赤壁の戦い(&T)	     Scenario 5   208  Battle of Chibi (&T)
+     ｼﾅﾘｵ６  211年  復讐の馬超(&F)	     Scenario 6   211  Ma Chao's Revenge (&F)
+     ｼﾅﾘｵ７  227年  出師の表(&S)	     Scenario 7   227  The Memorial on the Northern Campaign (&S)
+     ｼﾅﾘｵ8    191年  白馬長史(&C)	     Scenario 8   191  The White Horse Chief Clerk (&C)
+     ｼﾅﾘｵ９    200年  小覇王強襲(&H)	     Scenario 9   200  The Little Conqueror Strikes (&H)
+     ｼﾅﾘｵ１０  202年  袁家駆逐(&M)	     Scenario 10  202  Driving Out the Yuan (&M)
+     ｼﾅﾘｵ１１  249年  北伐強行(&N)	     Scenario 11  249  The Forced Northern Expedition (&N)
+     ｼﾅﾘｵ１２  257年  諸葛誕決起(&A)	     Scenario 12  257  Zhuge Dan's Uprising (&A)
+シナリオを選択してください	Please select a scenario
+承諾(&Y)	Accept (&Y)
+拒否(&N)	Refuse (&N)
+助言(&A)	&Advice
+情報(&I)...	&Info...
+(敵対心	(Hostility
+目標都市	Target City
+同盟・進物	Alliance / Gift
+アイテム情報	Item Info
+所有	Owner
+所在	Loc.
+仕官	Svc
+従事	Task
+身分	Status
+統率	LDR
+年齢	Age
+忠誠	LOY
+気力	VIG
+行動	Act.
+政治	POL
+軍経	MilXP
+内経	DomXP
+一撃必殺	Deathblow
+必殺技	Special
+虚報	Bluff
+暗器	Hidden
+列伝(&R)...	&Bio...
+生捕り	Capture
+誘引	Lure
+大喝	Roar
+交替	Switch
+一騎討ち習得作戦	Duel Tactics Learned
+説得	Persuade
+先制弓矢	First Arrow
+偽退却	Feint
+側面攻撃	Flank
+夢	Dream
+字	Style
+都市武将情報	City Officers
+マップ選択	Select Map
+群雄年表	Ruler Chronology
+年表	Chronology
+史実	Historical
+傑士回顧録	Heroes' Memoirs
+～	-
+次へ(&N) >>	&Next >>
+<< 前へ(&R)	<< P&rev
+メッセージチェック	Message Check
+武将	Officer
+君主	Ruler
+メッセージ作成	Create Message
+将軍	General
+戦場	Battlefield
+セクション	Section
+オフセット	Offset
+乱数初期化	Seed RNG
+ラベルスタック	Label Stack
+CALL回数	CALL count
+JUMP回数	JUMP count
+IF回数	IF count
+武将2	Officer 2
+武将3	Officer 3
+武将4	Officer 4
+武将5	Officer 5
+君主以外	Not Ruler
+太守以外	Not Prefect
+在野以外	Not Free
+未発見以外	Not Undiscovered
+死亡以外	Not Dead
+一般以外	Not Officer
+sp1との相性差が５以下	Compatibility with sp1 within 5
+待機以外	Not Standby
+すべてのメッセージ	All Messages
+一騎討ちアニメーション再生	Play Duel Animation
+全ｱﾆﾒｰｼｮﾝ	All Animations
+再生ｱﾆﾒｰｼｮﾝ	Playlist
+申込側アニメーション	Challenger Animation
+攻撃	Attack
+守備	Defense
+開始時の位置	Start Position
+中心	Center
+両端	Edges
+再生(&P)	&Play
+追加(&A)	&Add
+削除(&D)	&Delete
+全て削除(&R)	&Remove All
+ﾀﾞｲｱﾛｸﾞ	Dialog
+表示	Show
+メッセージを表示する	Show message
+グラフィック番号	Graphic No.
+表示するメッセージ	Message to show
+全	All
+将	Off.
+蛮兵	Tribal
+鉄騎	Arm.Cav
+山越	Shanyue
+水軍	Navy
+本拠	Base
+徴兵可	Draftable
+CStretchDIB のﾃｽﾄ	CStretchDIB Test
+ﾌｧｲﾙ選択(&F)...	&File...
+変更前	Before
+幅	Width
+高さ	Height
+表示(&S)	&Show
+変更後	After
+幅(&W)	&Width
+高さ(&H)	&Height
+表示(&D)	&Display
+終了	Close
+武将　(消費気力２５)	Officers  (Vigor 25)
+出陣　(消費気力40)	Sortie  (Vigor 40)
+武将(&S)...	&Officers...
+軍団編成	Organize Corps
+軍団長	Commander
+参軍	Staff
+シナリオ選択	Select Scenario
+      ｼﾅﾘｵ１  184年  黄巾の乱(&K)	      Scenario 1   184  Yellow Turban Rebellion (&K)
+      ｼﾅﾘｵ２  189年  董卓の野望(&T)	      Scenario 2   189  Dong Zhuo's Ambition (&T)
+      ｼﾅﾘｵ３  194年  群雄割拠(&G)	      Scenario 3   194  Rival Warlords (&G)
+      ｼﾅﾘｵ４  200年  河北争乱(&R)	      Scenario 4   200  Strife in Hebei (&R)
+      ｼﾅﾘｵ５  207年  臥龍と鳳雛(&H)	      Scenario 5   207  Sleeping Dragon and Young Phoenix (&H)
+      ｼﾅﾘｵ６  219年  漢中王劉備(&O)	      Scenario 6   219  Liu Bei, King of Hanzhong (&O)
+      ｼﾅﾘｵ７  234年  星落五丈原(&S)	      Scenario 7   234  A Star Falls at Wuzhang (&S)
+      ｼﾅﾘｵ８    192年  董太師誅殺(&D)	      Scenario 8   192  The Slaying of Grand Tutor Dong (&D)
+      ｼﾅﾘｵ９    210年  入蜀(&N)	      Scenario 9   210  Into Shu (&N)
+      ｼﾅﾘｵ１０  223年  昭烈帝崩御(&E)	      Scenario 10  223  Death of Emperor Zhaolie (&E)
+捕虜	Captives
+返還捕虜	Captive to Return
+捕虜交換	Captive Exchange
+交換捕虜(&B)...	&Exchange...
+討伐令	Punitive Edict
+討伐勢力	Target Force
+環境設定	Options
+選択シナリオ	Scenario
+選択群雄	Ruler
+仮想	Fictional
+モード	Mode
+初級	Beginner
+上級	Advanced
+レベル	Level
+短	Short
+長	Long
+メッセージ表示時間	Message display time
+登録武将を登場させる	Include registered officers
+他国の戦闘を見る	Watch other forces' battles
+BGMを流す	Play music
+効果音を鳴らす	Play sound effects
+シナリオオープニングを見る	Show scenario opening
+使者アニメを見る	Show envoy animations
+仮想モード詳細設定	Fictional Mode Settings
+血縁	Relatives
+相性	Compatibility
+性格	Personality
+特殊能力	Special Abilities
+所有アイテム	Items Owned
+敵対心	Hostility
+群雄選択	Select Ruler
+新群雄...	New Ruler...
+群雄情報	Ruler Info
+ショートシナリオ終了条件	Short Scenario Conditions
+【群雄】	[Ruler]
+【期間】	[Time Limit]
+【勝利条件】	[Victory]
+【敗北条件】	[Defeat]
+武将列伝	Officer Biography
+新群雄選択	New Ruler
+群雄(&G)...	&Ruler...
+本拠(&T)...	&Base...
+配下武将(&B)...	&Officers...
+取消(&C)	&Clear
+捕虜処理	Captive
+登用(&T)	&Recruit
+解放(&K)	&Release
+捕虜(&P)	&Imprison
+斬首(&Z)	E&xecute
+増援　(消費気力　40)	Reinforce  (Vigor 40)
+正規軍(&G)...	&Army...
+所在都市	City
+会見　(消費気力5)	Meeting  (Vigor 5)
+武将選択	Select Officer
+守備側の行動選択	Defender's Action
+迎撃(&G)	&Intercept
+籠城(&R)	&Hold the Castle
+退却(&T)	&Retreat
+焦土(&S)	&Scorched Earth
+軍団情報(&I)...	Corps &Info...
+都市情報	City Info
+将軍位	General Rank
+新武将登録	Register Officers
+登録済武将数	Registered
+男	Male
+女	Female
+チュートリアル項目設定	Tutorial Topics
+内政　(消費気力30)	Domestic  (Vigor 30)
+都市(&T)...	&City...
+ﾍﾙﾌﾟ(&H)...	&Help...
+チュートリアルまとめ	Tutorial Summary
+まとめ	Summary
+軍議フェイズ	War Council
+遠征の中止(&C)	&Cancel the Campaign
+隣接都市から援軍を派遣(&R)	Send &Reinforcements from a Nearby City
+同盟国に援軍を要請(&D)	Request Help from an &Ally
+軍議を終了(&X)	&End the Council
+都市を選択すると情報が得られます	Select a city to see its information
+コマンド実行可能都市	Cities that can act
+セーブ or ロード	Save or Load
+未　使　用	Empty
+三國志Ⅵ for Windows95 店頭デモ版	Romance of the Three Kingdoms VI for Windows 95 Store Demo
+株式会社　光栄　Copyright (C) 1998	KOEI Co., Ltd.  Copyright (C) 1998
+Ｖｅｒｓｉｏｎ １．０	Version 1.0
+ｴﾝﾃﾞｨﾝｸﾞ・ｱﾆﾒｰｼｮﾝのﾃｽﾄ	Ending Animation Test
+君主選択(&K)...	&Ruler...
+統一状態	Unification
+完全統一	Complete
+同盟統一	By Alliance
+会見　(消費気力50)	Meeting  (Vigor 50)
+CPhasedMessageDIBクラスのテスト	CPhasedMessageDIB Class Test
+ナレーション	Narration
+武将メッセージ	Officer Message
+行数	Lines
+部隊情報	Unit Info
+命令	Order
+伝令	Messenger
+（方針）	(Policy)
+部隊長	Leader
+武将名前の部隊への命令	Orders to the officer's unit
+【方針】	[Policy]
+【伝令】	[Messenger]
+参軍の任務	Staff Duty
+偽伝令	False Orders
+猛進	Reckless
+攻撃力	Attack
+防御力	Defense
+気勢	Morale
+援軍要請	Request Reinforcements
+地勢	Terrain
+地形	Terrain
+部隊	Unit
+チェック	Check
+文字入力	Text Input
+シナリオロード	Load Scenario
+必殺	Special
+条件付き作戦	Conditional Tactics
+一騎討ちデバッグ	Duel Debug
+申込側武将	Challenger
+武将１	Officer 1
+武将２	Officer 2
+ﾕｰｻﾞｰ	Player
+ｺﾝﾋﾟｭｰﾀ	Computer
+開始(&S)	&Start
+統一までの軌跡	Path to Unification
+武将回顧録(&R)...	Officer &Memoirs...
+閉じる(&X)	Close
+統一までの軌跡を振り返る	Look back on the path to unification
+戦術シミュレーションモードエディタ	Tactical Simulation Editor
+正規軍(&A)...	Regular &Army...
+増援軍(&B)...	&Reinforcements...
+共同軍(&C)...	&Joint Army...
+迎撃軍(&D)...	&Interceptors...
+救援軍(&E)...	R&elief Army...
+同盟軍(&F)...	Allied Army (&F)...
+開く(&O)...	&Open...
+戦術シミュレーションモード軍団エディタ	Tactical Simulation Corps Editor
+戦術シミュレーションモード	Tactical Simulation Mode
+データをセーブする(&S)	&Save
+次へ(&N)	&Next
+戦術シミュレーションモードの終了(&E)	&Exit Tactical Simulation
+セーブ	Save
+一騎討ちモード	Duel Mode
+練習試合(&P)	&Practice Match
+トーナメント(&T)	&Tournament
+勝ち抜き戦(&S)	&Survival
+練習試合	Practice Match
+個人戦(&I)	&Individual
+団体戦(&T)	&Team
+個人戦練習試合武将選択	Individual Practice: Select Officers
+一騎討ちモード団体戦	Duel Mode: Team Match
+３人戦(&T)	&Three-a-side
+５人戦(&F)	&Five-a-side
+団体戦練習試合武将選択	Team Practice: Select Officers
+試合方式	Format
+総当たり戦	Round Robin
+勝ち抜き戦	Survival
+チーム１	Team 1
+チーム２	Team 2
+先鋒	1st
+次鋒	2nd
+中堅	3rd
+副将	Deputy
+大将	Captain
+団体戦結果	Team Match Results
+トーナメント	Tournament
+一騎討ちモード簡易ウオッチ	Duel Mode Quick Watch
+勝ち抜き戦武将選択	Survival: Select Officers
+勝ち抜き戦結果	Survival Results
+個人戦トーナメント武将選択	Individual Tournament: Select Officers
+略	Abbr.
+自動(&A)	&Auto
+団体戦トーナメント武将選択	Team Tournament: Select Officers
+編成	Organize
+団体編成	Organize Team
+武将エディタ	Officer Editor
+顔変更(&C)...	&Change Portrait...
+顔復帰(&B)	&Restore Portrait
+最大値	Max
+義理	Duty
+野望	Ambition
+寿命	Lifespan
+冷静	Composure
+勇猛	Bravery
+主戦	Hawkishness
+成長(&S)	&Growth
+特殊能力(&T)	Special &Abilities
+兵法	Tactics
+武勇	Valor
+都督	Viceroy
+交渉	Negotiation
+一騎討ち作戦(&I)	Duel Tactics (&I)
+生捕	Capture
+一撃	Deathblow
+側面	Flank
+先制	First Arrow
+偽退	Feint
+都市エディタ	City Editor
+商人(&B)	&Merchant
+徴兵可能兵科(&E)	Draftable Troop Typ&es
+群雄エディタ	Ruler Editor
+勢力名	Force Name
+勢力名は全角４文字まで\n入力できます	Force name: up to\n8 letters
+新アイテム作成	Create Item
+名称	Name
+グラフィック変更(&G)...	Change &Graphic...
+地図	Map
+武具	Weapon
+兵書	Mil. Text
+史書	History
+玉璽	Seal
+名馬	Steed
+医書	Med. Text
+武力アップ\n０１２３４５６７８９０１２３４５６７８９０１２３４５６７	WAR Up\n012345678901234567890123456789
+能力上昇値	Stat Bonus
+忠誠上昇値	Loyalty Bonus
+所有武将	Owner
+名称は全角６文字まで\n入力できます	Name: up to\n12 letters
+新アイテム登録	Register Items
+登録済ｱｲﾃﾑ数	Registered
+歴史イベントコレクション	Historical Event Collection
+新アイテム登録グラフィック選択	Select Item Graphic
+官爵事典	Title Encyclopedia
+将軍位事典	General Rank Encyclopedia
+都市事典	City Encyclopedia
+古戦場事典	Battlefield Encyclopedia
+新規	New
+新規(&N)	&New
+共同	Joint Attack
+新規(&N) 	&New

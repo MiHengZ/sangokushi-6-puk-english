@@ -1,0 +1,88 @@
+# block 45: intercepted letters, appointments, dismissals, items
+MSG-045-001	{#1}My lord, we questioned {02 03 65}{T}, a vassal of {02 04 65}{T}, in {02 0B 65}{T} and found a letter!{05 05 05}My lord, {02 03 65}{T}, a retainer of {02 04 65}{T} passing through {02 0B 65}{T}, carried what looks like a secret letter.{#2*}'s vassal {02 03 65}{T} tried to pass through {02 0B 65}{T}; we searched them and found a letter.{05 05 05}My lord, at the checkpoint in {02 0B 65}{T} we searched {02 03 65}{T}, a vassal of {02 04 65}{T}, and found a letter.{05 05 05}
+MSG-045-002	{#1}My lord, we questioned {02 03 65}{T} in {02 0B 65}{T} and found a letter!{05 05 05}My lord, {02 03 65}{T}, passing through {02 0B 65}{T}, carried what looks like a secret letter.{#2*} tried to pass through {02 0B 65}{T}; we searched them and found a letter.{05 05 05}My lord, at the checkpoint in {02 0B 65}{T} we searched {02 03 65}{T} and found a letter.{05 05 05}
+MSG-045-003	{#1*} - we questioned {02 03 65}{T}, a retainer of {02 04 65}{T}, and found a letter!{#2*} - {02 03 65}{T}, a vassal of {02 04 65}{T} passing through, carried what looks like a secret letter!{#3*}'s vassal {02 03 65}{T} tried to pass through {02 0B 65}{T}; we searched them and found a letter!{#4*} checkpoint - we searched {02 03 65}{T}, a vassal of {02 04 65}{T}, and found a letter!{05 05 05}
+MSG-045-004	{#1*} - we questioned {02 03 65}{T} and found a letter!{#2*} - {02 03 65}{T}, passing through, carried what looks like a secret letter!{#3*} tried to pass through {02 0B 65}{T}; we searched them and found a letter!{#4*} checkpoint - we searched {02 03 65}{T}, who tried to slip through, and found a letter!{05 05 05}
+MSG-045-005	Lord {02 01 65}{T}, read the letter?{05 05 05}
+MSG-045-006	{#1}My lord, this is the letter. Will you read it?{05 05 05}This is the letter. My lord, please examine it.{05 05 05}
+MSG-045-007	So this is the letter. Shall I read it?{05 05 05}
+MSG-045-008	To Lord {02 16 65}{T},\n  I propose an alliance and pledge lasting friendship and cooperation.\n                    {#1}
+MSG-045-009	To Lord {02 16 65}{T},\n  Let us jointly attack {02 0B 65}{T}, a territory of {02 17 65}{T}.\n                    {#1}
+MSG-045-010	To Lord {02 16 65}{T},\n  I send this as a token of my sincerity. Please accept it.\n                    {#1}
+MSG-045-011	To Lord {02 16 65}{T},\n  Become my vassal and enjoy wealth and honor.\n                    {#1}
+MSG-045-012	To Lord {02 16 65}{T},\n  Acknowledge me as leader and contribute to the peace of the realm.\n                    {#1}
+MSG-045-013	To Lord {02 16 65}{T},\n  Return my vassal {02 01 65}{T} to me.\n                    {#1}
+MSG-045-014	To Lord {02 01 65}{T},\n  Abandon {02 16 65}{T}, become my vassal, and use your talents to the full.\n                    {#1}
+MSG-045-015	To Lord {02 01 65}{T},\n  Lend me your strength to achieve my great ambition.\n                    {#1}
+MSG-045-016	To Lord {02 01 65}{T},\n  Give up on {02 16 65}{T}, who has no future, and aid us in the coming battle.\n                    {#1}
+MSG-045-017	To Lord {02 01 65}{T},\n  It is rumored that your master {02 16 65}{T}, believing slander, plans to purge you. Better to strike first.{05 05 05}
+MSG-045-018	To the elders of {02 0B 65}{T},\n  I shall strike down the lawless {02 16 65}{T}. When that time comes, lend us your aid.\n                    {#1}
+MSG-045-019	To the people of {02 0B 65}{T},\n  {02 16 65}{T} is a lawless brute, wolfish by nature, who cares nothing for the people. Abandon him at once.{05 05 05}
+MSG-045-020	To Lord {02 16 65}{T},\n  It is rumored that {02 15 65}{T} will send troops from {02 0B 65}{T} against your city of {02 0C 65}{T}. Be on your guard.{05 05 05}
+MSG-045-021	{#1}My lord, I am ashamed. {02 03 65}{T} got in my way and I had to turn back.{05 05 05}I'm sorry. {02 03 65}{T} took the letter from me.{#2*} seized the letter and I had to turn back. My lord, I'm sorry.{05 05 05}
+MSG-045-022	{#1}Ugh, to have my letter taken by the likes of {02 03 65}{T}... So bitter.{05 05 05}Curse you, {02 03 65}, getting in my way... Unforgivable!{#2*}! What do you gain by getting in my way?{05 05 05}
+MSG-045-023	{#1}I humbly accept. I will spare no effort in assisting you, my lord.{05 05 05}Understood. I will strive to meet your expectations, my lord.{05 05 05}Leave it to me. I will strive to give sound advice.{05 05 05}Leave it to me. I will do my best to be of use to you, my lord.{05 05 05}
+MSG-045-024	{#1}If it's an order, it can't be helped...{05 05 05}What a bother, but there's nothing for it.{05 05 05}
+MSG-045-025	{#1}I am most honored. This makes me want to work all the harder.{05 05 05}Thank you. I will serve more faithfully than ever.{05 05 05}Thank you very much. Look forward to even greater deeds.{05 05 05}
+MSG-045-026	{#1}I will strive to assist you in restoring the Han, my lord.{05 05 05}I will assist you with all my strength so you can restore the Han, my lord.{05 05 05}I hope to assist you in easing the present Emperor's worries, my lord.{05 05 05}
+MSG-045-027	{#1}I hope to work with you, my lord, so the people may live better.{05 05 05}I will strive to assist you in government that puts the people first, my lord.{05 05 05}
+MSG-045-028	{#1}I am most honored. I will assist you with all my strength until the day you rule the realm, my lord.{05 05 05}Thank you. As your strategist, I will prove my worth, my lord.{05 05 05}Thank you. Consult me on anything at all.{05 05 05}I am most honored. From now on, ask me even the smallest things.{05 05 05}
+MSG-045-029	{#1}Well, leave the rest to Lord Kongming and all will be well.{#2}I can't make sense of it, but you must have your reasons, my lord.{05 05 05}I have some doubts, but you must have your reasons, my lord.{05 05 05}
+MSG-045-030	{#1}Phew, now I can rest a little.{05 05 05}Well, well, a weight off my shoulders...{05 05 05}
+MSG-045-031	Damn! As long as {02 03 65}{T} is around, I'll never get ahead...{05 05 05}
+MSG-045-032	{#1}Ugh... Replaced by a whelp like {02 03 65}{T}!!{#2}Damn, to lose this seat to an old dotard like {02 03 65}{T} now!!{#3}Ugh... Even if I am inferior to {02 03 65}{T}...{05 05 05}Why?! Did I do something wrong?!{05 05 05}Damn, to think {02 03 65}{T} would take this seat from me!!{05 05 05}
+MSG-045-033	{#1}My lord seems to slight his old retainers...{#2}Why does my lord favor such a newcomer...{05 05 05}Replaced so easily by a newcomer... I have no standing left...{05 05 05}My lord trusts newcomers too much...{05 05 05}
+MSG-045-034	{#1*} will assist you better than I could, my lord.{#2*} is sharp; I can leave it to them with confidence.{#3*}'s judgment is always sound. For your sake, my lord, it can't be helped.{#4*} has ten times my talent. Fit to be strategist.{05 05 05}
+MSG-045-035	{#1}I have some doubts, but you must have your reasons, my lord.{05 05 05}I can't make sense of it, but you must have your reasons, my lord.{05 05 05}
+MSG-045-036	{#1}Wh-why? What did I do...?{#2}Hmm, why dismissed... Did I make some mistake...?{05 05 05}Hmm, why... What can my lord be thinking?{05 05 05}Dismissed? What can my lord intend...?{05 05 05}
+MSG-045-037	{#1}I humbly accept. From now on I will serve as governor of {02 0B 65}{T}.{05 05 05}I have received the seal of governor of {02 0B 65}{T}!{05 05 05}
+MSG-045-038	Me, governor of {02 0B 65}{T}! I will strive to meet your expectations, my lord.{05 05 05}
+MSG-045-039	{#1}I humbly accept. First I'll deal with the disorder in {02 0B 65}{T}.{05 05 05}I accept. I'll begin restoring order in {02 0B 65}{T} at once.{05 05 05}Understood. I'll start by restoring order in {02 0B 65}{T}.{05 05 05}
+MSG-045-040	I humbly accept. I'd like to push farmland development in {02 0B 65}{T} harder.{05 05 05}
+MSG-045-041	Leave it to me. I intend to promote commerce in {02 0B 65}{T}.{05 05 05}
+MSG-045-042	Understood. I will govern so the people can live in peace.{05 05 05}
+MSG-045-043	{#1}I am most honored. Leave {02 0B 65}{T} to me.{05 05 05}Oh, me, governor of {02 0B 65}{T}! Thank you.{05 05 05}Leave it to me. I'll govern {02 0B 65}{T} splendidly!{05 05 05}
+MSG-045-044	{#1}Oh, at last I'm governor of {02 0B 65}{T} too...{#2}Oh, to be entrusted with {02 0B 65}{T}!{05 05 05}You'll entrust {02 0B 65}{T} to me? Thank you!{05 05 05}
+MSG-045-045	{#1*} is orderly and its people love you, my lord. I gladly accept.{#2*}, such an orderly city - to be its governor... Thank you so much.{05 05 05}
+MSG-045-046	Governor of a rich land like {02 0B 65}{T}? I gladly accept.{05 05 05}
+MSG-045-047	{02 0B 65}{T} is a city of thriving commerce, I hear... I gladly accept.{05 05 05}
+MSG-045-048	{#1}I have some doubts, but you must have your reasons, my lord.{05 05 05}My lord must have some reason.{05 05 05}I can't agree with this appointment, but if my lord says so, it can't be helped...{05 05 05}
+MSG-045-049	Damn, as long as I'm here, a governorship is far off...{05 05 05}
+MSG-045-050	{#1}Anyone can see he is better suited to be governor...{05 05 05}Even I can see he is better suited to be governor.{05 05 05}For him, I gladly yield the governor's seat.{05 05 05}
+MSG-045-051	{#1}I humbly accept. I will strive to be worthy of the title {02 33 65}{T} General.{05 05 05}
+MSG-045-052	It seems I can't retire from active duty just yet.{05 05 05}
+MSG-045-053	{#1}I am most honored. Look forward to my deeds in the next battle.{05 05 05}I am most honored. Look forward to my work as {02 33 65}{T} General.{05 05 05}
+MSG-045-054	{#1}I must try harder...{05 05 05}I must strive all the more.{05 05 05}Hmm, I must win more glory... I can't sit idle.{05 05 05}
+MSG-045-055	{#1}My lord, why must I suffer the shame of demotion?!{05 05 05}What! I'm demoted?! What is my lord thinking?{05 05 05}Absurd!! Me, demoted? That can't be...{05 05 05}Why?! Why am I being demoted?{05 05 05}
+MSG-045-056	{#1}Hmm, why this demotion...? I don't understand you, my lord.{05 05 05}My lord, does this demotion mean you no longer need the likes of me?{05 05 05}Me, demoted?! My lord, what does this mean?{05 05 05}
+MSG-045-057	{#1}Still, him as {02 33 65}{T} General... I can't accept it.{05 05 05}If it's your wish, my lord, so be it, but I doubt him as {02 33 65}{T} General.{05 05 05}What bothers me is him as {02 33 65}{T} General... Isn't he too inexperienced?{05 05 05}My lord, is it wise to make him, with so little military experience, {02 33 65}{T} General?{05 05 05}
+MSG-045-058	{#1}Yes, I gratefully accept this post. Expect great things.{05 05 05}Leave it to me. I will not fail your expectations, my lord.{05 05 05}
+MSG-045-059	{#1}Intelligence officer - an important post that supports our army's intelligence. And it's mine!{05 05 05}You'll make me intelligence officer? Thank you!{05 05 05}
+MSG-045-060	To be given such an important post - truly an honor.{05 05 05}
+MSG-045-061	{#1}I am most honored. This is the place to show my talents.{#2}I am confident in intelligence work. Expect results.{05 05 05}Such work is my specialty. Leave it to me.{05 05 05}Understood. I will strengthen our army's intelligence.{05 05 05}
+MSG-045-062	{#1}Intelligence officer is the perfect role for me. I thank you, my lord.{05 05 05}Oh, just what I'd hoped for! I'm grateful for your consideration, my lord!{05 05 05}
+MSG-045-063	{#1}I have some doubts, but you must have your reasons, my lord.{05 05 05}Hmm, an appointment I can't accept. What is my lord thinking...?{05 05 05}Why?! Why would my lord choose Lord {02 03 65}{T}...?{05 05 05}
+MSG-045-064	{#1}It can't be helped. Lord {02 03 65}{T} excels at such work.{05 05 05}No choice. I'm no match for Lord {02 03 65}{T}.{05 05 05}It can't be helped. For my lord's sake...{05 05 05}
+MSG-045-065	{#1}You'll regret this, {02 02 65}{T}! Someday on the battlefield I'll have your head!{#2}Hear me out too, my lord, I beg you.{05 05 05}Wait, my lord, hear my side!{05 05 05}Saying such a thing so suddenly... I don't understand at all...{05 05 05}What unreasonable treatment! Explain yourself!{05 05 05}Why such a thing...? What is going on?{05 05 05}
+MSG-045-066	{#1}Curse you, {02 02 65}{T}! I'll never forget this humiliation!{05 05 05}Tch, I'll make you regret this! Remember that!{05 05 05}Someday I'll be your equal - no, your better - and I'll defeat you!{05 05 05}What?! My lord, what have I done?!{05 05 05}We won't meet again. If we do, then...{05 05 05}
+MSG-045-067	{#1*}, you saw through me?{05 05 05}Hmm, I've been found out? No, that can't be!?{05 05 05}Surely they don't suspect me! No, that can't be...{05 05 05}
+MSG-045-068	{#1}I'm grateful for your kindness. Expect even greater work from me.{05 05 05}Such consideration for one like me...{05 05 05}Such kindness... I must strive to meet your expectations, my lord.{05 05 05}
+MSG-045-069	{#1}I am most honored. With this I'm unstoppable. Leave anything to me!{05 05 05}I am most honored. Now I know how much you expect of me, my lord!{05 05 05}I am most honored. No one can make better use of {02 29 65}{T} than me.{05 05 05}
+MSG-045-070	This is Red Hare, who runs a thousand li a day. How can I ever repay the gift of so fine a horse?{05 05 05}
+MSG-045-071	Isn't this the Seven Star Sword, heirloom of Lord Wang Yun's house? To receive such a thing...{05 05 05}
+MSG-045-072	{#1}In the next battle I'll bring back two or three enemy generals' heads!{05 05 05}With this I won't lose a duel!{05 05 05}With this I'll make it rain blood in the next battle.{05 05 05}
+MSG-045-073	With this horse I could ride through an army of a million as if through empty fields.{05 05 05}
+MSG-045-074	{#1*} for me... I accept. I return {02 2A 65}{T}.{#2*} for me? Understood. I return {02 2A 65}{T}.{05 05 05}Understood. I'll exchange it for {02 2A 65}{T}.{05 05 05}
+MSG-045-075	{#1}Ah, that's just what I wanted! Please, let's trade.{05 05 05}Oh, that's surely the legendary {02 29 65}{T}! I'm so grateful.{05 05 05}Eh, trade for this? That's {02 29 65}{T}! Please, let's trade.{05 05 05}
+MSG-045-076	Isn't this the {02 29 65}{T} I've been searching for...? You'll trade it to me?{05 05 05}
+MSG-045-077	Oh, that's the fine horse {02 29 65}{T}! Please, let's trade.{05 05 05}
+MSG-045-078	{#1}My lord wouldn't do this without reason. I know that, but...{05 05 05}
+MSG-045-079	Doesn't my lord know how much I cherish this {02 29 65}{T}...?{05 05 05}
+MSG-045-080	Who but me could make use of {02 29 65}{T}?{05 05 05}
+MSG-045-081	Yes, I gratefully accept this post. Expect great things.{05 05 05}
+MSG-045-082	Hmm, why dismissed... Did I make some mistake...?{05 05 05}
+MSG-045-083	Leave it to me. I will not fail your expectations, my lord.{05 05 05}
+MSG-045-084	Hmm, why dismissed... Did I make some mistake...?{05 05 05}
+MSG-045-085	I will not fail your expectations, my lord.{05 05 05}
+MSG-045-086	Hmm, why dismissed... Did I make some mistake...?{05 05 05}
+MSG-045-087	The general rank of officers already deployed cannot be changed.{05 05 05}

@@ -1,0 +1,71 @@
+# block 61: title encyclopedia (first line = title name, then description; description wrapped by msgwrap)
+MSG-061-m001	Emperor\nThe highest authority in the state. Created by the First Emperor of Qin to mark his unification of the realm, taking one character each from the legendary Three Sovereigns and Five Emperors.{05 05 05}
+MSG-061-m002	King\nThe noble rank below Emperor. It dates back to the Shang and Zhou, and many warlords claimed it in the Warring States era. The First Emperor created the title of Emperor to stand above it.{05 05 05}
+MSG-061-m003	Duke\nThe rank Cao Cao assumed. As the Later Han had only two noble ranks, King and Marquis, it was revived from the five Zhou ranks to stand above Marquis.{05 05 05}
+MSG-061-m004	Chancellor\nThe highest office at court. Abolished under the Former Han, it was taken again by Dong Zhuo when he controlled Emperor Xian, and later formally restored by Cao Cao.{05 05 05}
+MSG-061-m005	Grand Marshal\nSupreme commander of the army. Merged into Grand Commandant early in the Later Han, it was revived in its final years and ranked above Grand Commandant.{05 05 05}
+MSG-061-m006	Grand Commandant\nFirst of the Three Excellencies, in charge of military affairs. Until the late Han revival of Chancellor and Grand Marshal, it was in effect the Chancellor. May open an office and appoint staff.{05 05 05}
+MSG-061-m007	Minister over the Masses\nOne of the Three Excellencies, in charge of civil affairs; an honorary post with little real power under the Later Han. Wang Yun, who had Dong Zhuo killed, held it.{05 05 05}
+MSG-061-m008	Minister of Works\nOne of the Three Excellencies, in charge of construction and flood control. Cao Cao took this post after yielding the title of General-in-Chief to Yuan Shao.{05 05 05}
+MSG-061-m009	Superintendent of the Imperial Household\nOne of the Nine Ministers. Head of the Emperor's bodyguard, commanding the palace guards and attendants.{05 05 05}
+MSG-061-m010	Bearer of the Golden Mace\nOne of the Nine Ministers, commanding the Northern Army. Responsible for security outside the palace. Jia Xu held it after he and Zhang Xiu surrendered to Cao Cao.{05 05 05}
+MSG-061-m011	Commandant of the Guards\nOne of the Nine Ministers, commanding the Southern Army. While the Golden Mace guarded the outside of the palace, this post guarded the inside.{05 05 05}
+MSG-061-m012	General of the Household of Five Offices\nServes under the Superintendent. Each such General commands a group of court gentlemen; this one leads those aged fifty and over.{05 05 05}
+MSG-061-m013	General of the Household of the Left\nServes under the Superintendent, leading court gentlemen under fifty. Also used in place of a general rank. Huangfu Song held it against the Yellow Turbans.{05 05 05}
+MSG-061-m014	General of the Household of the Right\nServes under the Superintendent, leading court gentlemen under fifty. Also used in place of a general rank. Zhu Jun held it against the Yellow Turbans.{05 05 05}
+MSG-061-m015	General of the Household of the South\nServes under the Superintendent. Created during the Yellow Turban Rebellion to make up for a lack of general ranks. Equal to Left and Right.{05 05 05}
+MSG-061-m016	General of the Household of the North\nServes under the Superintendent. Created during the Yellow Turban Rebellion to make up for a lack of general ranks. Lu Zhi held it.{05 05 05}
+MSG-061-m017	General of the Household Rapid as Tigers\nServes under the Superintendent, leading the Emperor's elite Tiger guards, a prestigious corps of brave warriors.{05 05 05}
+MSG-061-m018	General of the Feathered Forest\nServes under the Superintendent, leading the Emperor's personal guards, many of them from Liang and Bing provinces.{05 05 05}
+MSG-061-m019	Governor\nHead of an entire province. Created at Liu Yan's suggestion, since Inspectors lacked authority, with full powers of government and military command.{05 05 05}
+MSG-061-m020	Inspector\nA province's supervising official. Charged with overseeing Administrators but ranked below them, so often powerless. Gained civil and military powers in the late Han.{05 05 05}
+MSG-061-m021	General-in-Chief\nThe highest general rank, holding supreme military power. Equal to the Three Excellencies under the Later Han and above them in the Three Kingdoms era.{05 05 05}
+MSG-061-m022	General of Agile Cavalry\nA standing general rank commanding the central army, second only to the Chancellor. Like the Three Excellencies, may open an office and appoint staff.{05 05 05}
+MSG-061-m023	General of Chariots and Cavalry\nA standing general rank equal to Agile Cavalry. Under the Later Han, usually held by imperial in-laws. In Shu, Zhang Fei and Xiahou Ba held it.{05 05 05}
+MSG-061-m024	General of the Guards\nA standing general rank equal to Agile Cavalry. Held by Jiang Wei, who took control of Shu's army after Fei Yi's death.{05 05 05}
+MSG-061-m025	General Who Conquers the East\nOne of the Four Conquering Generals, created in the late Han; commander of the eastern front. In Wei, commander against Wu in Yang Province.{05 05 05}
+MSG-061-m026	General Who Conquers the South\nOne of the Four Conquering Generals, commander of the southern front. In Wei, commander against Wu and Shu in Jing Province.{05 05 05}
+MSG-061-m027	General Who Conquers the West\nOne of the Four Conquering Generals. Ma Teng held it in the late Han. In Wei, commander against Shu in Yong and Liang provinces.{05 05 05}
+MSG-061-m028	General Who Conquers the North\nOne of the Four Conquering Generals, commander of the northern front. In Wei, commander against the northern tribes.{05 05 05}
+MSG-061-m029	General Who Guards the East\nOne of the Four Guarding Generals, below the Conquering Generals. May open an office. Assists the General Who Conquers the East.{05 05 05}
+MSG-061-m030	General Who Guards the South\nOne of the Four Guarding Generals; assists the General Who Conquers the South. Zhang Lu received it after surrendering to Cao Cao.{05 05 05}
+MSG-061-m031	General Who Guards the West\nOne of the Four Guarding Generals; assists the General Who Conquers the West. Held by Han Sui, who rose with Ma Teng against Li Jue.{05 05 05}
+MSG-061-m032	General Who Guards the North\nOne of the Four Guarding Generals; assists the General Who Conquers the North. In Shu, Wei Yan held it while defending Hanzhong.{05 05 05}
+MSG-061-m033	General Who Pacifies the East\nOne of the Four Pacifying Generals, below the Guarding Generals, and limited to appointing lower staff. Assists the General Who Guards the East.{05 05 05}
+MSG-061-m034	General Who Pacifies the South\nOne of the Four Pacifying Generals; assists the southern Conquering and Guarding Generals. In Shu, Ma Zhong held it.{05 05 05}
+MSG-061-s000	General Who Pacifies the West\nOne of the Four Pacifying Generals; assists the western Conquering and Guarding Generals. In Wei, held by Xiahou Mao in 220 and Deng Ai in 255.{05 05 05}
+MSG-061-s001	General Who Pacifies the North\nOne of the Four Pacifying Generals; assists the northern Conquering and Guarding Generals. Wei created it in the Huangchu and Taihe eras.{05 05 05}
+MSG-061-s002	General Who Calms the East\nOne of the Four Calming Generals, below the Pacifying Generals. Until the mid-Han, all these regional ranks were minor titles.{05 05 05}
+MSG-061-s003	General Who Calms the South\nOne of the Four Calming Generals, in charge of the south. In Wei, Sima Jun held it in 262.{05 05 05}
+MSG-061-s004	General Who Calms the West\nOne of the Four Calming Generals, in charge of the west. Ma Chao received it when Liu Bei became King of Hanzhong.{05 05 05}
+MSG-061-s005	General Who Calms the North\nOne of the Four Calming Generals, in charge of the north. Held by Pan Zhang in Wu and Ma Dai in Shu.{05 05 05}
+MSG-061-s006	General of the Left\nA standing general rank below the Nine Ministers, first of the Left, Right, Front and Rear Generals. Defends the capital and the frontier. Famously held by Liu Bei.{05 05 05}
+MSG-061-s007	General of the Right\nA standing general rank below the General of the Left. Yue Jin received it when Cao Cao became King of Wei, and Xu Huang after Yue Jin's death.{05 05 05}
+MSG-061-s008	General of the Front\nA standing general rank below the General of the Right. Guan Yu received it when Liu Bei became King of Hanzhong; in Wei, Xiahou Dun held it.{05 05 05}
+MSG-061-s009	General of the Rear\nA standing general rank below the General of the Front. Huang Zhong received it with Liu Bei's rise to King of Hanzhong, when Ma Chao and Zhang Fei became Left and Right.{05 05 05}
+MSG-061-s010	General Who Conquers Barbarians\nA general rank below the General of the Rear. The first general rank given to Zhang Fei.{05 05 05}
+MSG-061-s011	General Who Guards the Army\nA general rank below Conquers Barbarians. Zhao Yun was demoted to it from Guards the East after the failure of the first northern campaign.{05 05 05}
+MSG-061-s012	General Who Pacifies the Distant\nA general rank below Guards the Army. Given by Cao Pi to Yu Jin on his return after being captured by Guan Yu.{05 05 05}
+MSG-061-s013	General Who Supports the State\nA general rank below Pacifies the Distant, meaning one who aids the state. Called Supports Han in Shu and Supports Wu in Wu.{05 05 05}
+MSG-061-s014	General Who Establishes Might\nA general rank found only in Wei and Wu in the Three Kingdoms era. In Wei, Jia Kui held it around the Battle of Shiting.{05 05 05}
+MSG-061-s015	General Who Establishes Martial Valor\nA general rank found only in Wei and Wu. Meng Da received it from Cao Pi after defecting to Wei.{05 05 05}
+MSG-061-s016	General Who Displays Might\nA general rank. Liu Zhang held it under the Later Han; in Wei, Wu Zhi received it after Cao Pi took the throne.{05 05 05}
+MSG-061-s017	General Who Displays Martial Valor\nA general rank found only in Wei in the Three Kingdoms era. Held by Liu Yao under the Han and by Sun Li in Wei.{05 05 05}
+MSG-061-s018	General of Inspiring Might\nA general rank held by Ju Shou (Han), Chen Tai and Man Chong (Wei), Ma Zhong (Shu), and Sun Yu, Zhou Tai and Lu Kang (Wu).{05 05 05}
+MSG-061-s019	General of Inspiring Martial Valor\nA general rank found only in Wei and Wu. Cao Cao claimed it himself when the alliance against Dong Zhuo was formed.{05 05 05}
+MSG-061-s020	General Who Exalts Might\nA general rank held by Zang Ba in Wei and Sun Shao in Wu.{05 05 05}
+MSG-061-s021	General Who Exalts Martial Valor\nA general rank. Zhang Xiu received it after surrendering to Cao Cao. In Shu, Deng Zhi held it during Zhuge Liang's first northern campaign.{05 05 05}
+MSG-061-s022	General Who Sweeps Away Bandits\nA general rank. Guan Yu held it after Liu Bei entered Shu. Many famous warriors held it: Zhang Liao and Zhang He in Wei, Cheng Pu and Jiang Qin in Wu.{05 05 05}
+MSG-061-s023	General of Brilliant Martial Valor\nA general rank found only in Wei and Wu. In Wei, Zhuge Dan received it in 243 together with the post of Inspector of Yang Province.{05 05 05}
+MSG-061-s024	General of Brilliant Letters\nA general rank found only in Shu. Yi Ji received it when Liu Bei became King of Hanzhong. The novel calls it Scholar of Brilliant Letters.{05 05 05}
+MSG-061-s025	General Who Attacks Rebels\nA general rank. Sun Ce received it in the late Han, and after his death Wu always left it vacant.{05 05 05}
+MSG-061-s026	General Who Destroys Barbarians\nA general rank. Sun Jian received it in the late Han, and after his death Wu always left it vacant.{05 05 05}
+MSG-061-s027	General Who Crosses the River\nA general rank commanding naval forces; Lu Su held it in Wu. Called Crosses the Sea in Wei; Shu had neither.{05 05 05}
+MSG-061-s028	General Who Pacifies the State\nA general rank meaning one who brings peace to the state. Called Pacifies Han in Shu; Wei had no such rank. In Wu, Zhu Zhi held it.{05 05 05}
+MSG-061-s029	Strategist General\nA temporary rank created by Liu Bei on entering Shu, combining the strategist who plans with the general who executes. Held by Zhuge Liang.{05 05 05}
+MSG-061-s030	General Who Awes the East\nA general rank equal to Awes the South and Awes the North.{05 05 05}
+MSG-061-s031	General Who Awes the South\nA general rank found only in Wu in the Three Kingdoms era. Xue Xu held it in 269.{05 05 05}
+MSG-061-s032	General Who Awes the West\nA general rank equal to Awes the South and Awes the North.{05 05 05}
+MSG-061-s033	General Who Awes the North\nA general rank found only in Wu in the Three Kingdoms era. Zhuge Ke held it in 237.{05 05 05}
+MSG-061-s034	Lieutenant General\nA minor general rank with no fixed number of holders, assisting the standing generals. Guan Yu received it from Emperor Xian while briefly serving Cao Cao.{05 05 05}
+MSG-061-s035	Adjutant General\nA minor general rank with no fixed number of holders, assisting the standing generals. Ranks below Lieutenant General.{05 05 05}

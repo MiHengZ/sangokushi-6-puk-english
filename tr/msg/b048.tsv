@@ -1,0 +1,69 @@
+# block 48: imperial court. @99:BB=026, @9C:BB=029 (how the Emperor addresses you)
+MSG-048-001	No warlord is in a city connected by supply lines.{05 05 05}
+MSG-048-002	Now %d gold and %d food.{05 05 05}
+MSG-048-003	Lord {02 01 65}{T}, an imperial envoy has come from {02 0B 65}{T}.{05 05 05}
+MSG-048-004	I have come today as imperial envoy.{05 05 05}
+MSG-048-005	An imperial envoy? What is your business?{05 05 05}
+MSG-048-006	{#1}By imperial decree, {02 01 65}{T} is enfeoffed as {02 3D 65}{T}.{05 05 05}
+MSG-048-007	{#1}By imperial decree, {02 01 65}{T} is enfeoffed as {02 3D 65}{T}.{05 05 05}
+MSG-048-008	By imperial decree, {02 01 65}{T} is appointed {02 3D 65}{T}.{05 05 05}
+MSG-048-009	{#1}Yes, I humbly receive the court's command.{#2*} humbly receives the imperial decree.{05 05 05}
+MSG-048-010	{#1}By imperial decree, {02 01 65}{T} is appointed {02 3D 65}{T}, and is further ordered to subjugate the rebel {02 15 66}{T}.{#2*}, you are appointed {02 3D 65}{T} and granted the edict to subjugate {02 15 66}{T}.{05 05 05}His Majesty appoints {02 01 65}{T} as {02 3D 65}{T} and commands you to strike down {02 15 66}{T}.{05 05 05}
+MSG-048-011	{#1}By imperial decree, {02 01 65}{T} is appointed {02 3D 65}{T}, and is further ordered to subjugate the rebel {02 15 66}{T}.{#2*}, you are appointed {02 3D 65}{T} and granted the edict to subjugate {02 15 66}{T}.{05 05 05}His Majesty appoints {02 01 65}{T} as {02 3D 65}{T} and commands you to strike down {02 15 66}{T}.{05 05 05}
+MSG-048-012	{#1}By imperial decree, {02 01 65}{T} is enfeoffed as {02 3D 65}{T}, and is further ordered to subjugate the rebel {02 15 66}{T}.{#2*}, you are enfeoffed as {02 3D 65}{T} and granted the edict to subjugate {02 15 66}{T}.{05 05 05}His Majesty enfeoffs {02 01 65}{T} as {02 3D 65}{T} and commands you to strike down {02 15 66}{T}.{05 05 05}
+MSG-048-013	{#1}Yes, I receive the court's command and will see to subjugating {02 15 66}{T} at once.{05 05 05}I humbly receive the decree and will prepare to strike {02 15 66}{T} at once.{05 05 05}I humbly receive the decree and will march against the rebel {02 15 66}{T}.{05 05 05}
+MSG-048-014	{#1}I see. His Majesty hopes you will work to uphold the Han house.{#2}I see. His Majesty will be pleased.{05 05 05}Ah, I see. Please continue to support His Majesty.{05 05 05}
+MSG-048-015	{#1*} - I am not yet worthy of such a rank, so I must humbly decline.{05 05 05}With respect, I must decline this time.{05 05 05}
+MSG-048-016	{#1}Hmph, this is surely {02 02 65}{T}'s scheme, borrowing the Emperor's name. Envoy, please leave.{05 05 05}Villain, using His Majesty! I won't fall for such a scheme.{05 05 05}
+MSG-048-017	{#1}What, refuse an imperial decree?! What shall I tell His Majesty?{05 05 05}What! This is an imperial decree! Are there no loyal servants left to aid His Majesty?{05 05 05}
+MSG-048-018	{#1}How dare you! You yourself will be branded an enemy of the court!{05 05 05}You refuse the decree...? Do you wish to become an enemy of the court?{05 05 05}
+MSG-048-019	Lord {02 02 65}{T}, {02 01 65}{T} has accepted the title.{05 05 05}
+MSG-048-020	{#1*} has been appointed {02 3D 65}{T}.{05 05 05}
+MSG-048-021	{#1*} has been appointed {02 3D 65}{T}.{05 05 05}
+MSG-048-022	{02 01 65}{T} has been enfeoffed as {02 3D 65}{T}.{05 05 05}
+MSG-048-023	Lord {02 02 65}{T}, {02 01 65}{T} has refused the title.{05 05 05}
+MSG-048-024	How is Your Majesty's health?{NL}{05 05 05}
+MSG-048-025	{#1}Yes, I am well. Your fame has reached even my ears, {@99:BB}. Bring peace to the world soon.{#2}Hm, {02 01 65}{T}... Why have you come? You have no business with me. Leave at once.{05 05 05}Ah, {@99:BB}. Every day is idle for me. It's peaceful here, unlike the old capital.{05 05 05}
+MSG-048-026	{#1}Your Majesty{#2*} King{#3*} Duke{#4}Chancellor{#5}
+MSG-048-027	{#1}I trust Your Majesty is in good health...{05 05 05}I am overjoyed to behold Your Majesty's face.{05 05 05}
+MSG-048-028	Ah, {@9C:BB}. You've come at just the right time.{05 05 05}
+MSG-048-029	{#1}Your Majesty{#2*} King{#3*} Duke{#4}Chancellor{#5}
+MSG-048-030	We long for the capital... Would you move your seat to {02 0B 65}{T}?{05 05 05}
+MSG-048-031	{#1}It's shameful to say, but We are short of gold. Could you spare %d?{05 05 05}In truth, We are in straits. Would you present %d gold to the court?{05 05 05}
+MSG-048-032	The people suffer from your strife with {02 15 66}{T}... Won't you make peace?{05 05 05}
+MSG-048-033	{#1*}'s {02 01 65}{T} has done remarkable work, We hear. How about granting the rank of {02 3D 65}{T}?{#2*}'s {02 01 65}{T} - why not appoint them {02 3D 65}{T} to seek reconciliation?{05 05 05}
+MSG-048-034	We long for the old capital... Will you build a palace in {02 0B 65}{T} and make it the imperial capital?{05 05 05}
+MSG-048-035	We cannot abide {02 01 65}{T}'s attitude toward Us. Do not keep such a person in your service!{05 05 05}
+MSG-048-036	We hear you hold the Imperial Seal. A subject secretly keeping the Seal... Bring it to Us at once.{05 05 05}
+MSG-048-037	Strike down the rebel {02 15 66}{T} and make the Han's glory shine!{05 05 05}
+MSG-048-038	{#1}We are bored... We wanted someone to talk to.{05 05 05}We were wondering how things stand in the realm these days.{05 05 05}
+MSG-048-039	I see. Then let me keep you company in conversation...{05 05 05}
+MSG-048-040	{#1}Understood. I will do so at once.{05 05 05}Understood. Then, at once...{05 05 05}As you command. Then...{05 05 05}
+MSG-048-041	{#1}Good, We rely on you.{NL}{#2*}, We are counting on you.{05 05 05}
+MSG-048-042	{#1}Imperial Uncle Liu, the fate of the Han rests on you. We are counting on you.{05 05 05}The only one We can rely on is you, Imperial Uncle Liu.{05 05 05}
+MSG-048-043	{#1*}, you are the only one We can rely on.{#2*}, the fate of the Han rests on you. We are counting on you.{05 05 05}The only one We can rely on is you, {02 01 65}{T}.{05 05 05}
+MSG-048-044	Good, We rely on you.{NL}{05 05 05}
+MSG-048-045	In reward for {02 01 65}{T}'s deeds, We hereby appoint {02 01 65}{T} as {02 3D 65}{T}.{05 05 05}
+MSG-048-046	{#1}Yes, thank you, Your Majesty.{05 05 05}Yes, I humbly accept the appointment.{05 05 05}
+MSG-048-047	{02 01 65}{T} was appointed {02 3D 65}{T} by {02 1F 65}{T}.{05 05 05}
+MSG-048-048	{#1}I cannot do that at present.{05 05 05}Such unreasonable demands trouble me.{05 05 05}
+MSG-048-049	{#1}I'm sorry. Though it is Your Majesty's wish...{05 05 05}Forgive me. Now is not the time.{05 05 05}
+MSG-048-050	{#1}Your Majesty, we too have our circumstances. Please consider them.{05 05 05}Your Majesty, we have our own circumstances. We can't always meet your demands.{05 05 05}Please consider your own position more.{05 05 05}
+MSG-048-051	{#1}Such unreasonable demands...{05 05 05}I'm sorry. Though it is Your Majesty's wish...{05 05 05}
+MSG-048-052	{#1}You trouble us with selfish demands. Please restrain yourself.{05 05 05}Your Majesty, your selfish demands trouble us.{05 05 05}Your Majesty, we have our own circumstances. We can't always meet your demands.{05 05 05}
+MSG-048-053	{#1}I-is that so... It can't be helped.{05 05 05}I see... Forgive Us for asking too much.{05 05 05}Hmm... I-is that so.{05 05 05}
+MSG-048-054	By {02 1F 65}{T}'s edict, the capital was moved to {02 0B 65}{T}.{05 05 05}
+MSG-048-055	As {02 1F 65}{T} commanded, %d gold was presented.{05 05 05}
+MSG-048-056	By {02 1F 65}{T}'s edict, an alliance was formed with {02 15 66}{T}.{05 05 05}
+MSG-048-057	{#1*}'s edict appointed {02 01 65}{T} to the rank of {02 3D 65}{T}.{05 05 05}
+MSG-048-058	{#1*}'s edict appointed {02 01 65}{T} to the rank of {02 3D 65}{T}.{05 05 05}
+MSG-048-059	By {02 1F 65}{T}'s edict, {02 01 65}{T} was enfeoffed as {02 3D 65}{T}.{05 05 05}
+MSG-048-060	By {02 1F 65}{T}'s edict, construction of an imperial capital began in {02 0B 65}{T}.{05 05 05}
+MSG-048-061	As {02 1F 65}{T} commanded, {02 01 65}{T} was dismissed.{05 05 05}
+MSG-048-062	As {02 1F 65}{T} commanded, the Imperial Seal was returned.{05 05 05}
+MSG-048-063	{02 1F 65}{T} has issued an edict to subjugate {02 15 66}{T}.{05 05 05}
+MSG-048-064	{02 1F 65}{T}'s demand was rejected.{05 05 05}
+MSG-048-065	I can no longer bear your many slights against His Majesty, my lord!{05 05 05}
+MSG-048-066	Lord {02 02 65}{T}, {02 01 65}{T} has left your service.{05 05 05}
+MSG-048-067	Lord {02 02 65}{T}, {02 01 65}{T} and others have left your service.{05 05 05}
+MSG-048-068	The capital was moved to {02 0B 65}{T}.{05 05 05}

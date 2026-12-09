@@ -1,0 +1,524 @@
+000月	00
+年	/
+月	
+出来事	Event
+%4d年	%4d
+%2d月	/%2d
+%s (%d年誕生)	%s (born %d)
+武将の親子関係を表す	Shows parent-child relations between officers
+親子関係を結んでいない新武将	New officers without parent-child relations
+親子関係を結ぶ	Link as parent and child
+親子関係を解消する	Remove the parent-child link
+血縁設定を変更しますか？	Save the relative settings?
+血縁設定を中止してもよろしいですか？	Stop editing relatives?
+選択対象外の項目です	This item cannot be selected
+既に５人の子供が設定されています	This officer already has 5 children
+誕生年が１６年以上離れていなくてはいけません	Birth years must be at least 16 years apart
+親子化判定：親=%s, 子=%s(%d生) => %s	Parent check: parent=%s, child=%s(born %d) => %s
+老仙	Old Sage
+南華	Nanhua
+文官	Official
+禅	 Shan
+劉	Liu
+三國志Ⅵ with パワーアップキット	Romance of the Three Kingdoms VI with Power Up Kit
+画面のﾌﾟﾛﾊﾟﾃｨで色数を256色以上に設定してください。\nERRORCODE[%x]	Please set the display to 256 colors or more.\nERRORCODE[%x]
+Windows NT4.0以降でないと動作しません。\nERRORCODE[%x]	Requires Windows NT 4.0 or later.\nERRORCODE[%x]
+Windows NT4.0以降でないと動作しません。\nERRORCODE[%x.%x]	Requires Windows NT 4.0 or later.\nERRORCODE[%x.%x]
+王	King
+公	Duke
+丞相	Chancellor
+大司馬	Grand Marshal
+太尉	Grand Commandant
+司徒	Minister over the Masses
+司空	Minister of Works
+光禄勲	Supt. of the Household
+執金吾	Bearer of the Golden Mace
+衛尉	Commandant of the Guards
+五官中郎将	Gen. of the Five Offices
+左中郎将	Gen. of the Left
+右中郎将	Gen. of the Right
+南中郎将	Gen. of the South
+北中郎将	Gen. of the North
+虎賁中郎将	Gen. Rapid as Tigers
+羽林中郎将	Gen. of the Feathered Forest
+州牧	Governor
+州刺史	Inspector
+・	, 
+漢中	Hanzhong
+%sが憤死しました	%s died in a fit of rage
+曹操と同盟を結ぶ	Ally with Cao Cao
+江夏の様子を探る	Scout Jiangxia
+孫権様、いかがなさいますか	Lord Sun Quan, what are your orders?
+同盟の使者を送らない	Send no envoy
+諸葛亮を使者として送る	Send Zhuge Liang as envoy
+関羽を使者として送る	Send Guan Yu as envoy
+張飛を使者として送る	Send Zhang Fei as envoy
+曹操と同盟する	Ally with Cao Cao
+劉備と同盟する	Ally with Liu Bei
+劉備様、いかがなさいますか	Lord Liu Bei, what are your orders?
+張松を処刑する	Execute Zhang Song
+張松を叩き出す	Throw Zhang Song out
+曹操様、いかがなさいますか	Lord Cao Cao, what are your orders?
+左慈	Zuo Ci
+徽	 Hui
+司馬	Sima
+陳留	Chenliu
+老人	Old Man
+の母	's Mother
+徐庶	Xu Shu
+侍女	Maid
+子供	Child
+童子	Boy
+嵩	 Song
+曹	Cao
+定	 Ding
+関	Guan
+佗	 Tuo
+華	Hua
+吉	 Ji
+于	Yu
+夫人	 (Lady)
+徐庶に偽手紙を送る	Send Xu Shu a forged letter
+徐庶に偽手紙を送らない	Do not send the letter
+%s様、徐庶に偽手紙を送りますか	Lord %s, send Xu Shu a forged letter?
+上昇人徳	Virtue Gain
+官爵選択	Select Title
+水計	Flood
+落石	Rocks
+落穴	Pitfall
+伏兵	Ambush
+北	N
+東	E
+南	S
+西	W
+生捕り	Capture
+一撃必殺	Deathblow
+側面攻撃	Flank
+必殺技	Special
+先制弓矢	First Arrow
+偽退却	Feint
+０	0
+１	1
+２	2
+３	3
+４	4
+５	5
+６	6
+７	7
+８	8
+９	9
+未	Ready
+済	Done
+男	Male
+女	Female
+武将バッファセットエラー	Officer buffer set error
+皇帝バッファセットエラー	Emperor buffer set error
+軍団バッファセットエラー	Corps buffer set error
+アイテムバッファセットエラー	Item buffer set error
+君主バッファセットエラー	Ruler buffer set error
+戦場バッファセットエラー	Battlefield buffer set error
+将軍バッファセットエラー	General buffer set error
+ｼﾅﾘｵバッファセットエラー	Scenario buffer set error
+都市バッファセットエラー	City buffer set error
+州バッファセットエラー	Province buffer set error
+ランクバッファセットエラー	Rank buffer set error
+軍団は出撃を中止できなかった	The corps could not cancel its sortie
+出陣都市選択	Select Sortie City
+COMP遠征中止 %s %s	CPU campaign cancelled %s %s
+援軍	Reinforcements
+都市攻略のための軍団	Corps to take a city
+都市救援のための軍団	Corps to relieve a city
+都市への軍団	Corps to a city
+救援可能な都市がありませんでした	There was no city that could send relief
+救援元都市選択	Select Relief City
+戦術シミュレーションモード用背景のセット失敗しました。	Failed to set the Tactical Simulation background.
+セットアップ画面のセット失敗しました。\nSETUP.S6があるか確認してください	Failed to set up the setup screen.\nPlease check that SETUP.S6 exists.
+ヘルプの初期化に失敗しました	Failed to initialize Help
+グラフィックデータの初期化に失敗しました\nﾒﾓﾘが不足しているか、またはﾃﾞｰﾀﾌｧｲﾙが破損している\nおそれがあります。他のｱﾌﾟﾘｹｰｼｮﾝを終了もしくはﾊｰﾄﾞ\nﾃﾞｨｽｸの空き容量を確認していただくか、再ｲﾝｽﾄｰﾙをし\nてみてください	Failed to initialize the graphics data.\nMemory may be low or a data file may be damaged.\nPlease close other applications, check the free\ndisk space, or reinstall the game.
+メインマップのロードに失敗しました	Failed to load the main map
+戦闘用グラフィックのロードに失敗しました	Failed to load the battle graphics
+ドキュメントの作成に失敗しました	Failed to create the document
+ゲームを終了しますか？	Exit the game?
+不満度を設定してください	Set the discontent
+未行動にする武将を選択してください	Select an officer to make ready
+殺す武将を選択してください	Select an officer to kill
+忠誠度を設定してください	Set the loyalty
+コンピュータに任せますが\nよろしいですか？	Let the computer play?
+全員コンピュータに任せますが\nよろしいですか？	Let the computer play for everyone?
+初期設定に戻ります\nよろしいですか？	Return to setup?
+新たにユーザー群雄を設定しますか？\nよろしいですか？	Set a new player ruler?
+終了(&X)	Close (&X)
+上書きしてもよろしいですか？	Overwrite?
+ロード	Load
+セーブ	Save
+未 使 用	Empty
+ううむ・・・	Hmm...
+在野登用	Recruit Free Officer
+承諾(&Y)	Accept (&Y)
+拒否(&N)	Refuse (&N)
+捕虜登用	Recruit Captive
+登用(&T)	Recruit (&T)
+斬首(&Z)	Execute (&Z)
+解放(&K)	Release (&K)
+%s様、捕虜の%sをどうしますか	Lord %s, what shall we do with the captive %s?
+%s付近	Near %s
+兵数	Troops
+将軍位選択	Select General Rank
+将軍位の設定を変更しますか？	Save the general rank settings?
+将軍位の設定が変更されています。\n変更を取り消して処理を中止しますが\nよろしいですか？	The general ranks have been changed.\nDiscard the changes and quit?
+叡	 Rui
+亮	 Liang
+諸葛	Zhuge
+髦	 Mao
+%sｼｮｳｸﾞﾝ	%s General
+戦場選択	Select Battlefield
+黄巾の乱	Yellow Turban Rebellion
+董卓の野望	Dong Zhuo's Ambition
+群雄割拠	Rival Warlords
+河北争乱	Strife in Hebei
+臥龍と鳳雛	Sleeping Dragon and Young Phoenix
+漢中王劉備	Liu Bei, King of Hanzhong
+星落五丈原	A Star Falls at Wuzhang
+義勇軍初陣	The Volunteers' First Battle
+呂布討伐戦	The Campaign against Lu Bu
+河北の統一	Unification of Hebei
+皇帝袁術	Emperor Yuan Shu
+赤壁の戦い	Battle of Chibi
+復讐の馬超	Ma Chao's Revenge
+出師の表	The Memorial on the Northern Campaign
+一騎討ち	Duel
+董太師誅殺	The Slaying of Grand Tutor Dong
+入蜀	Into Shu
+１０	10
+昭烈帝崩御	Death of Emperor Zhaolie
+白馬長史	The White Horse Chief Clerk
+小覇王強襲	The Little Conqueror Strikes
+袁家駆逐	Driving Out the Yuan
+１１	11
+北伐強行	The Forced Northern Expedition
+１２	12
+諸葛誕決起	Zhuge Dan's Uprising
+ＢＧＭサウンドオブジェクトの作成に失敗	Failed to create the BGM sound object
+ＢＧＭの初期化に失敗	Failed to initialize BGM
+ＳＥサウンドオブジェクトの作成に失敗	Failed to create the SE sound object
+効果音の初期化に失敗	Failed to initialize sound effects
+黎明	Dawn
+興亡の序	Prelude to Rise and Fall
+旅立	Departure
+流亡	Exile
+諸国繁栄	Prosperous States
+華北隆々	Glory of the North
+大河悠々	The Great River
+豊饒の地	Fertile Land
+使者来訪	The Envoy Arrives
+廟議	Court Council
+桃宴	Peach Garden Feast
+寂寥	Solitude
+衆議一決	Unanimous Decision
+竜攘虎搏	Dragon and Tiger Clash
+覇城攻略	Storming the Castle
+烈火雷風	Fire and Thunder
+水軍来襲	The Navy Attacks
+劣勢	Disadvantage
+策謀の砦	Fortress of Schemes
+聖なる戦	Holy War
+勝勢	Advantage
+散走	Scattered Flight
+回春	Rejuvenation
+城跡	Castle Ruins
+流星	Falling Star
+登場する	Appear
+登場しない	Don't Appear
+見る	Show
+見ない	Don't Show
+上級	Advanced
+初級	Beginner
+仮想	Fictional
+史実	Historical
+？人	?
+群雄は８人までです。	Up to 8 rulers can be chosen.
+新群雄...	New Ruler...
+選択可能な新武将が登録されていません。	No new officers are available.
+新武将が登録されていません。	No new officers are registered.
+選択群雄  %s人	Rulers: %s
+劉備	Liu Bei
+曹操	Cao Cao
+袁紹	Yuan Shao
+袁術	Yuan Shu
+孫権	Sun Quan
+馬超	Ma Chao
+諸葛亮	Zhuge Liang
+公孫{G:E000}	Gongsun Zan
+孫策	Sun Ce
+姜維	Jiang Wei
+諸葛誕	Zhuge Dan
+184年2月～184年7月（6ヶ月間）	184/2 - 184/7 (6 months)
+196年10月～198年9月（2年間）	196/10 - 198/9 (2 years)
+197年1月～199年12月（3年間）	197/1 - 199/12 (3 years)
+197年3月～201年2月（4年間）	197/3 - 201/2 (4 years)
+208年9月～209年8月（1年間）	208/9 - 209/8 (1 year)
+211年4月～212年3月（1年間）	211/4 - 212/3 (1 year)
+227年3月～230年2月（3年間）	227/3 - 230/2 (3 years)
+191年7月～193年6月（2年間）	191/7 - 193/6 (2 years)
+200年2月～202年1月（2年間）	200/2 - 202/1 (2 years)
+202年5月～204年4月（2年間）	202/5 - 204/4 (2 years)
+249年3月～252年2月（3年間）	249/3 - 252/2 (3 years)
+257年4月～260年3月（3年間）	257/4 - 260/3 (3 years)
+程遠志を戦場で捕らえて、斬る	Capture Cheng Yuanzhi in battle and execute him
+呂布を戦場で捕らえて、斬る	Capture Lu Bu in battle and execute him
+公孫{G:E000}を戦場で捕らえて、斬る	Capture Gongsun Zan in battle and execute him
+帝都を築き上げ、かつ、４都市を支配する	Build an imperial capital and control 4 cities
+江陵を支配する	Control Jiangling
+曹操を戦場で捕らえて、斬る	Capture Cao Cao in battle and execute him
+長安・漢中・成都を含む１２都市を支配する	Control 12 cities incl. Chang'an, Hanzhong, Chengdu
+烏丸を含む８都市を支配する	Control 8 cities including Wuhuan
+許昌を含む８都市を支配する	Control 8 cities including Xuchang
+袁譚、袁熙、袁尚が死亡する	Yuan Tan, Yuan Xi and Yuan Shang die
+長安、西涼、羌、成都を支配する	Control Chang'an, Xiliang, Qiang and Chengdu
+皇帝（曹髦）を擁立する	Install Emperor Cao Mao
+薊・南皮の地を得る	Take Ji and Nanpi
+小沛・下{G:E020}・寿春を含む１２都市を支配する	Control 12 cities incl. Xiaopei, Xiapi, Shouchun
+襄平・北平・薊・南皮・{G:E02D}・平原・北海・晋陽を	Xiangping, Beiping, Ji, Nanpi, Ye, Pingyuan, Beihai, Jinyang:
+長安・洛陽・許昌を支配する	Control Chang'an, Luoyang and Xuchang
+曹叡を戦場で捕らえて、斬る	Capture Cao Rui in battle and execute him
+騎兵と鉄騎兵の合計兵数を１０万人以上にする	Have 100,000+ cavalry and armored cavalry
+曹操を捕らえて、斬る	Capture Cao Cao and execute him
+２０都市を支配する	Control 20 cities
+１０都市を支配する	Control 10 cities
+支配する	all under your control
+司馬昭を捕らえて、斬る	Capture Sima Zhao and execute him
+司空以上の官爵を得る	Obtain the title of Minister of Works or higher
+劉備が死亡する	Liu Bei dies
+曹操が死亡する	Cao Cao dies
+袁紹が死亡する	Yuan Shao dies
+袁術が死亡する	Yuan Shu dies
+孫権が死亡する	Sun Quan dies
+馬超が死亡する	Ma Chao dies
+諸葛亮が死亡する	Zhuge Liang dies
+公孫{G:E000}が死亡する	Gongsun Zan dies
+孫策が死亡する	Sun Ce dies
+姜維が死亡する	Jiang Wei dies
+諸葛誕が死亡する	Zhuge Dan dies
+献帝を失う	Lose Emperor Xian
+成都が帝都でなくなる	Chengdu is no longer the imperial capital
+先に新群雄を設定してください。	Please set up the new ruler first.
+糜	Mi
+炎	 Yan
+定陶の戦い	Battle of Dingtao
+白馬の戦い	Battle of Baima
+官渡の戦い	Battle of Guandu
+潼関の戦い	Battle of Tong Pass
+荊州攻防戦	Battle for Jing Province
+エンディング	Ending
+牛渚攻防戦	Battle for Niuzhu
+江夏の戦い	Battle of Jiangxia
+濡須の戦い	Battle of Ruxu
+夷陵の戦い	Battle of Yiling
+博望坡の戦い	Battle of Bowang
+{G:E060}城攻防戦	Battle for Luo Castle
+定軍山の戦い	Battle of Mount Dingjun
+南蛮征討戦	Southern Campaign
+祁山の戦い	Battle of Qishan
+街亭の戦い	Battle of Jieting
+五丈原の戦い	Battle of Wuzhang Plains
+襄平包囲戦	Siege of Xiangping
+寿春攻囲戦	Siege of Shouchun
+呉討伐戦	Conquest of Wu
+次へ(&N)	Next (&N)
+もう一度(&A)	Again (&A)
+曹操編シナリオ選択	Cao Cao Campaign: Select Scenario
+孫策編シナリオ選択	Sun Ce Campaign: Select Scenario
+劉備編シナリオ選択	Liu Bei Campaign: Select Scenario
+司馬懿編シナリオ選択	Sima Yi Campaign: Select Scenario
+セーブしますか？	Save?
+前の選択に戻る	Back
+      未使用	      Empty
+ﾋﾞｯﾄﾏｯﾌﾟ ﾌｧｲﾙ (*.bmp)|*.bmp|全てのﾌｧｲﾙ (*.*)|*.*||	Bitmap files (*.bmp)|*.bmp|All files (*.*)|*.*||
+襄平	Xiangping
+北平	Beiping
+薊	Ji
+南皮	Nanpi
+平原	Pingyuan
+北海	Beihai
+晋陽	Jinyang
+下{G:E020}	Xiapi
+小沛	Xiaopei
+濮陽	Puyang
+許昌	Xuchang
+汝南	Runan
+河内	Henei
+洛陽	Luoyang
+長安	Chang'an
+天水	Tianshui
+安定	Anding
+西涼	Xiliang
+武都	Wudu
+梓潼	Zitong
+成都	Chengdu
+江州	Jiangzhou
+永安	Yong'an
+建寧	Jianning
+宛	Wan
+新野	Xinye
+襄陽	Xiangyang
+江陵	Jiangling
+長沙	Changsha
+零陵	Lingling
+武陵	Wuling
+桂陽	Guiyang
+江夏	Jiangxia
+建業	Jianye
+会稽	Kuaiji
+寿春	Shouchun
+廬江	Lujiang
+柴桑	Chaisang
+南海	Nanhai
+交趾	Jiaozhi
+烏丸	Wuhuan
+匈奴	Xiongnu
+羌	Qiang
+南蛮	Nanman
+ｼﾞｮｳﾍｲ	Xiangping
+ﾎｸﾍｲ	Beiping
+ﾅﾝﾋﾟ	Nanpi
+ｷﾞｮｳ	Ye
+ﾍｲｹﾞﾝ	Pingyuan
+ﾎｯｶｲ	Beihai
+ｼﾝﾖｳ	Jinyang
+ｼｮｳﾊｲ	Xiaopei
+ﾎﾞｸﾖｳ	Puyang
+ﾁﾝﾘｭｳ	Chenliu
+ｷｮｼｮｳ	Xuchang
+ｼﾞｮﾅﾝ	Runan
+ｶﾀﾞｲ	Henei
+ﾗｸﾖｳ	Luoyang
+ﾁｮｳｱﾝ	Chang'an
+ﾃﾝｽｲ	Tianshui
+ｱﾝﾃｲ	Anding
+ｾｲﾘｮｳ	Xiliang
+ｶﾝﾁｭｳ	Hanzhong
+ｼﾄﾞｳ	Zitong
+ｺｳｼｭｳ	Jiangzhou
+ｴｲｱﾝ	Yong'an
+ｹﾝﾈｲ	Jianning
+ｼﾞｮｳﾖｳ	Xiangyang
+ｺｳﾘｮｳ	Jiangling
+ﾁｮｳｻ	Changsha
+ﾚｲﾘｮｳ	Lingling
+ﾌﾞﾘｮｳ	Wuling
+ｹｲﾖｳ	Guiyang
+ｹﾝｷﾞｮｳ	Jianye
+ｶｲｹｲ	Kuaiji
+ｼﾞｭｼｭﾝ	Shouchun
+ｻｲｿｳ	Chaisang
+ﾅﾝｶｲ	Nanhai
+ｳｶﾞﾝ	Wuhuan
+ｷｮｳﾄﾞ	Xiongnu
+ｻﾝｴﾂ	Shanyue
+ﾅﾝﾊﾞﾝ	Nanman
+太守に任せる	Leave it to the Prefect
+軍事中心	Military focus
+朔北交易	Northern Trade
+南海交易	South Sea Trade
+ｼﾙｸﾛｰﾄﾞ交易	Silk Road Trade
+南中交易	Nanzhong Trade
+TData::SelTaishu 太守選択(%s) start 	TData::SelTaishu select prefect(%s) start 
+%s様、%sの太守を決めてください	Lord %s, please choose a Prefect for %s
+都市 (%s) 所属変更	City (%s) changed hands
+常駐	Resident
+徴兵可能兵科から外せません。	Cannot be removed from the draftable troop types.
+人口	Population
+最大人口	Max Population
+最大開発	Max Farming
+規模	Size
+気候	Climate
+空白	Empty
+次の都市	Next City
+隣接都市	Adjacent City
+可能兵科	Troop Types
+委任	Delegate
+洪水	Flood
+台風	Typhoon
+豊作	Good Harvest
+凶作	Poor Harvest
+ｲﾅｺﾞ	Locusts
+商人FLAG	Merchant FLAG
+補給	Supply
+集約	Concentrate
+商業都市	Trade City
+ｼﾙｸﾛｰﾄﾞ	Silk Road
+ﾅﾝﾁｭｳ	Nanzhong
+常駐商人	Resident Merchant
+ｼﾊﾞｷ	Shibaki
+在野数	Free Officers
+徴兵可能兵科	Draftable Types
+最大商業	Max Commerce
+都市特典	City Bonus
+距離	Distance
+商人	Merchant
+都市選択	Select City
+遅れずについて来い！！	Keep up with me!!
+絶対に勝つぞ！！	We will win!!
+がんばるぞぉ！	Let's do this!
+はぁはぁ、･･･待ってください	Huff, huff... wait for me
+%d年%2d月\n%s 中国全土を統一	%d / %2d\n%s unifies China
+新規武将の作成 (Alt+N)	Create a new officer (Alt+N)
+登録武将の変更 (Alt+E)	Edit a registered officer (Alt+E)
+登録武将の削除 (Alt+D)	Delete a registered officer (Alt+D)
+親子関係の設定 (Alt+K)	Set parent-child relations (Alt+K)
+登録されている武将のリスト	Registered officers
+登録武将データのセーブに失敗しました	Failed to save the registered officer data
+新武将登録を中止してもよろしいですか？	Stop registering officers?
+初めてゲームを始める\nまとめ	First game\nSummary
+人事	Personnel
+任免	Appoint
+計略	Schemes
+特別	Special
+戦闘	Battle
+あなたは，十分戦いました	You have fought well enough.
+武将所属エラー(%d:%s)(%d:%s)(君主)	Officer affiliation error(%d:%s)(%d:%s)(ruler)
+人口流出:(%s)->(%s) %d	Population moved:(%s)->(%s) %d
+収入 金(%d:%s)	Income gold(%d:%s)
+説得する	Persuade them
+金を与える	Give them gold
+鎮圧する	Suppress them
+%s様、どうなさいますか?	Lord %s, what will you do?
+金%uを払いますか？\n(所持金:%u)	Pay %u gold?\n(Gold on hand: %u)
+シルクロード交易	Silk Road Trade
+\n%-6s金%-5d%s	\n%-6s Gold %-5d%s
+埋伏戻り(%s)	Infiltrator returns(%s)
+捕虜登用:%s:%s	Captive recruited:%s:%s
+捕虜返還:%s:%s	Captive returned:%s:%s
+捕虜斬首:%s:%s	Captive executed:%s:%s
+捕虜脱走:%s:%s	Captive escaped:%s:%s
+華佗	Hua Tuo
+許劭	Xu Shao
+于吉	Yu Ji
+管輅	Guan Lu
+上人	Sage
+紫虚	Zixu
+海賊	Pirates
+黄巾賊	Yellow Turbans
+山賊	Bandits
+賊	Bandits
+黄巾	Yellow Turbans
+開発 up(%2d) 	Farming up(%2d) 
+商業 up(%2d) 	Commerce up(%2d) 
+治安 up(%2d) 	Order up(%2d) 
+初めてゲームを始める	First game
+略奪できません	Cannot plunder
+すでに同盟関係にあります	Already allied
+すでに従属関係にあります	Already a vassal
+後漢皇帝を擁していません	You do not hold the Han Emperor
+実行できません	Cannot be done
+与えられる将軍位がありません	There is no general rank to give
+ｼｮｰﾄｼﾅﾘｵ%d	Short Scenario %d
+ｼｮｰﾄｼﾅﾘｵ%s	Short Scenario %s
+  ｼﾅﾘｵ%d  	  Scenario %d  
+  ｼﾅﾘｵ%s  	  Scenario %s  
+%s\u3000%3d年 %2d月\u3000%-8s\u3000%s人 %02d/%02d/%02d %02d:%02d:%02d	%s  %3d/%2d  %-8s  %s ruler(s) %02d/%02d/%02d %02d:%02d:%02d
+このセーブデータは使用できません	This save data cannot be used
+罠を仕掛けます	Set traps
+増援を送る正規軍を決めてください	Choose the regular army to reinforce
+描画ｵﾌﾞｼﾞｪｸﾄリストの二重作成要求!	Draw object list created twice!
+アプリケーションの初期化ができません	Cannot initialize the application

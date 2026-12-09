@@ -1,0 +1,510 @@
+# block 8: officer life history (ambitions, historical events, service, battles, titles)
+MSG-008-001	{#1}{T}Loses the ambition they once held{05 05 05}
+MSG-008-002	Newly resolves to become a pillar of the state{05 05 05}
+MSG-008-003	Newly resolves to live for the cause of righteousness{05 05 05}
+MSG-008-004	Newly resolves to put their talents to use for the world{05 05 05}
+MSG-008-005	Newly resolves to claim supremacy in this age of chaos{05 05 05}
+MSG-008-006	Newly resolves to greatly expand their own power{05 05 05}
+MSG-008-007	Newly resolves to carve out a domain as one of the great heroes{05 05 05}
+MSG-008-008	Newly resolves to carve out a domain as one of the realm's great heroes{05 05 05}
+MSG-008-009	Newly resolves to devote themselves to keeping their rank and power{05 05 05}
+MSG-008-010	Newly resolves simply to survive this age of chaos{05 05 05}
+MSG-008-011	Newly resolves to lay down their life for their lord if need be{05 05 05}
+MSG-008-012	Grieves for the troubled age and newly resolves to become a recluse{05 05 05}
+MSG-008-013	Pacifies the land and unifies the realm{05 05 05}
+MSG-008-014	Takes the Han Emperor under their protection{05 05 05}
+MSG-008-015	The Han Emperor under their protection escapes{05 05 05}
+MSG-008-016	Accepts {02 02 65}{T}'s invitation and enters their service{05 05 05}
+MSG-008-017	{#1*}{T} discovers them, and they enter {02 03 65}{T}'s service{05 05 05}
+MSG-008-018	Discovered by {02 02 65}{T}, enters service{05 05 05}
+MSG-008-019	Discovered by {02 02 65}{T}, but declines to serve{05 05 05}
+MSG-008-020	Persuaded by {02 02 65}{T} to serve {02 03 65}{T}{05 05 05}
+MSG-008-021	Becomes {02 02 65}{T}'s successor{05 05 05}
+MSG-008-022	Rebels against {02 02 65}{T}, fails and flees{05 05 05}
+MSG-008-023	Rebels successfully and declares independence from {02 02 65}{T}{05 05 05}
+MSG-008-024	Seizes the empty city of {02 0B 65}{T} and makes it their base{05 05 05}
+MSG-008-025	Rises in revolt against their lord {02 02 65}{T}{05 05 05}
+MSG-008-026	Seizes {02 0B 65}{T} and declares independence from {02 02 65}{T}{05 05 05}
+MSG-008-027	The revolt fails; leaves service with their comrades{05 05 05}
+MSG-008-028	Infiltrates {02 0B 65}{T} for {02 02 65}{T}'s army{05 05 05}
+MSG-008-029	Returns from infiltrating {02 0B 65}{T}{05 05 05}
+MSG-008-030	Yields to {02 02 65}{T}'s intimidation and enters their service{05 05 05}
+MSG-008-031	Becomes {02 02 65}{T}'s vassal ally and joins their banner{05 05 05}
+MSG-008-032	Breaks off vassalage to {02 02 65}{T}{05 05 05}
+MSG-008-033	Plunders {02 0B 65}{T}{05 05 05}
+MSG-008-034	{02 01 65}{T} takes the imperial throne{05 05 05}
+MSG-008-035	{02 01 65}{T} becomes King{05 05 05}
+MSG-008-036	{02 01 65}{T} is enfeoffed as King{05 05 05}
+MSG-008-037	{02 01 65}{T} is enfeoffed as King by {02 02 65}{T}{05 05 05}
+MSG-008-038	{02 01 65}{T} is enfeoffed as Duke{05 05 05}
+MSG-008-039	{02 01 65}{T} is enfeoffed as Duke by {02 02 65}{T}{05 05 05}
+MSG-008-040	Appointed {02 33 65}{T} by {02 02 65}{T}{05 05 05}
+MSG-008-041	Appointed General-in-Chief by {02 02 65}{T}{05 05 05}
+MSG-008-042	Appointed General of Agile Cavalry by {02 02 65}{T}{05 05 05}
+MSG-008-043	Appointed General of Chariots and Cavalry by {02 02 65}{T}{05 05 05}
+MSG-008-044	Appointed General of the Guards by {02 02 65}{T}{05 05 05}
+MSG-008-045	Appointed General Who Conquers the East by {02 02 65}{T}{05 05 05}
+MSG-008-046	Appointed General Who Conquers the South by {02 02 65}{T}{05 05 05}
+MSG-008-047	Appointed General Who Conquers the West by {02 02 65}{T}{05 05 05}
+MSG-008-048	Appointed General Who Conquers the North by {02 02 65}{T}{05 05 05}
+MSG-008-049	Appointed General Who Guards the East by {02 02 65}{T}{05 05 05}
+MSG-008-050	Appointed General Who Guards the South by {02 02 65}{T}{05 05 05}
+MSG-008-051	Appointed General Who Guards the West by {02 02 65}{T}{05 05 05}
+MSG-008-052	Appointed General Who Guards the North by {02 02 65}{T}{05 05 05}
+MSG-008-053	Kills He Jin in the palace{05 05 05}
+MSG-008-054	Assassinated by the Ten Attendants in the palace{05 05 05}
+MSG-008-055	Kills the eunuchs of the Ten Attendants{05 05 05}
+MSG-008-056	Killed by Yuan Shao, Cao Cao and others after He Jin's murder{05 05 05}
+MSG-008-057	Marches on the capital after He Jin and the Ten Attendants fall{05 05 05}
+MSG-008-058	Deposes Emperor Shao and places Prince Xie on the throne{05 05 05}
+MSG-008-059	Opposes Dong Zhuo's deposing of Emperor Shao{05 05 05}
+MSG-008-060	Killed by Lu Bu, bribed by Dong Zhuo{05 05 05}
+MSG-008-061	Bribed with the Red Hare, assassinates Ding Yuan{05 05 05}
+MSG-008-062	Fearing Dong Zhuo's might, flees to Ji{05 05 05}
+MSG-008-063	Escapes an attempt on their life by Cao Cao{05 05 05}
+MSG-008-064	Fails to assassinate Dong Zhuo and flees{05 05 05}
+MSG-008-065	Raises volunteers and takes up arms{05 05 05}
+MSG-008-066	Rushes to join Cao Cao's uprising{05 05 05}
+MSG-008-067	Forms the alliance against Dong Zhuo and becomes its leader{05 05 05}
+MSG-008-068	Forms the alliance against Dong Zhuo to oppose him{05 05 05}
+MSG-008-069	Joins the alliance against Dong Zhuo{05 05 05}
+MSG-008-070	On Li Ru's advice, burns Luoyang and moves the capital{05 05 05}
+MSG-008-071	Advises Dong Zhuo to move the capital to Chang'an{05 05 05}
+MSG-008-072	Opposes moving the capital to Chang'an{05 05 05}
+MSG-008-073	Sends the singer Diaochan to serve Dong Zhuo{05 05 05}
+MSG-008-074	Takes Diaochan, Wang Yun's adopted daughter, as a concubine{05 05 05}
+MSG-008-075	Meets Diaochan in secret at Fengyi Pavilion{05 05 05}
+MSG-008-076	Receives an edict of abdication from an imperial envoy{05 05 05}
+MSG-008-077	Delivers an edict of abdication to Dong Zhuo as imperial envoy{05 05 05}
+MSG-008-078	Killed by Lu Bu, ending a turbulent life{05 05 05}
+MSG-008-079	Kills Dong Zhuo in the palace{05 05 05}
+MSG-008-080	Killed for their ties to Dong Zhuo{05 05 05}
+MSG-008-081	Learning of Dong Zhuo's death, flees to the frontier{05 05 05}
+MSG-008-082	Rises up in {02 0B 65}{T} to avenge their lord{05 05 05}
+MSG-008-083	Their father, Cao Song, is killed by Tao Qian's escort{05 05 05}
+MSG-008-084	Kills Cao Song, steals his valuables and flees{05 05 05}
+MSG-008-085	Marches to the aid of Tao Qian in Xu{05 05 05}
+MSG-008-086	Follows Liu Bei to the aid of Xu{05 05 05}
+MSG-008-087	Attacks Xu to avenge their father{05 05 05}
+MSG-008-088	Attacked by Cao Cao because of Zhang Kai{05 05 05}
+MSG-008-089	Leaves a will ceding all of Xu to Liu Bei{05 05 05}
+MSG-008-090	Governs Xu in place of Tao Qian, who died of illness{05 05 05}
+MSG-008-091	Takes refuge with Liu Bei and is given the castle of Xiaopei{05 05 05}
+MSG-008-092	Gives Lu Bu the castle of Xiaopei{05 05 05}
+MSG-008-093	Takes Xiapi while Liu Bei is away{05 05 05}
+MSG-008-094	Gives Liu Bei the castle of Xiaopei to put him in their debt{05 05 05}
+MSG-008-095	Attacks Xiapi while Liu Bei is away{05 05 05}
+MSG-008-096	Xiapi is attacked by Lu Bu while they are away{05 05 05}
+MSG-008-097	Loses Xiapi to Lu Bu{05 05 05}
+MSG-008-098	Given the castle of Xiaopei by Lu Bu{05 05 05}
+MSG-008-099	Attacked by Lu Bu while guarding Xiapi{05 05 05}
+MSG-008-100	Too drunk to hold the defense, loses the castle{05 05 05}
+MSG-008-101	Uses the Emperor's bow and arrows at the Xutian hunt{05 05 05}
+MSG-008-102	Takes part in the royal hunt at Xutian{05 05 05}
+MSG-008-103	Receives a secret edict from Emperor Xian to destroy Cao Cao{05 05 05}
+MSG-008-104	Shows Liu Bei the secret edict from Emperor Xian{05 05 05}
+MSG-008-105	Is shown the secret edict to destroy Cao Cao by Dong Cheng{05 05 05}
+MSG-008-106	Invites Liu Bei to a banquet in the plum garden{05 05 05}
+MSG-008-107	Accepts Cao Cao's invitation to the plum garden banquet{05 05 05}
+MSG-008-108	Executes Dong Cheng's clan{05 05 05}
+MSG-008-109	The plot against Cao Cao is discovered; executed{05 05 05}
+MSG-008-110	Takes Guan Yu into service{05 05 05}
+MSG-008-111	Surrenders to Cao Cao to protect their lord's wives{05 05 05}
+MSG-008-112	Guan Yu leaves them{05 05 05}
+MSG-008-113	Leaves Cao Cao and heads for Liu Bei{05 05 05}
+MSG-008-114	Escapes from Yuan Shao{05 05 05}
+MSG-008-115	Is abandoned by Liu Bei{05 05 05}
+MSG-008-116	Is reunited with Zhang Fei{05 05 05}
+MSG-008-117	Is reunited with Guan Yu{05 05 05}
+MSG-008-118	Is reunited with their lord, Liu Bei{05 05 05}
+MSG-008-119	Is reunited with Guan Yu{05 05 05}
+MSG-008-120	Is reunited with Guan Yu and Zhang Fei{05 05 05}
+MSG-008-121	Meets Guan Yu at Mount Wolong and enters his service{05 05 05}
+MSG-008-122	Meets Guan Yu on his long journey and becomes his adopted son{05 05 05}
+MSG-008-123	Meets Zhao Yun again at Mount Wolong and makes him an officer{05 05 05}
+MSG-008-124	Meets Liu Bei again at Mount Wolong and enters his service{05 05 05}
+MSG-008-125	Fights Zhao Yun at Mount Wolong and is badly wounded{05 05 05}
+MSG-008-126	Afterwards, vanishes from the land...{05 05 05}
+MSG-008-127	Takes refuge with Liu Biao and is given the castle of Xinye{05 05 05}
+MSG-008-128	Gives Liu Bei the castle of Xinye{05 05 05}
+MSG-008-129	Enraged by Xu Gong's secret letter, executes him{05 05 05}
+MSG-008-130	Their secret letter to {02 02 65}{T} is discovered; executed{05 05 05}
+MSG-008-131	Attacked during a hunt by Xu Gong's retainers and badly wounded{05 05 05}
+MSG-008-132	Executes Yu Ji for leading the people astray{05 05 05}
+MSG-008-133	Growing worse, entrusts their affairs to their brother Sun Quan{05 05 05}
+MSG-008-134	Their brother Sun Ce entrusts his affairs to them before his death{05 05 05}
+MSG-008-135	Meets Xu Shu in town and invites him to join them{05 05 05}
+MSG-008-136	Serves Liu Bei as strategist{05 05 05}
+MSG-008-137	Dismisses Xu Shu{05 05 05}
+MSG-008-138	Learns of Zhuge Liang, the Sleeping Dragon, from Xu Shu{05 05 05}
+MSG-008-139	Leaves Liu Bei and heads for Cao Cao{05 05 05}
+MSG-008-140	Captures Xu Shu's mother to lure him into service{05 05 05}
+MSG-008-141	Advises Cao Cao on a scheme to win Xu Shu{05 05 05}
+MSG-008-142	Visits Zhuge Liang's hut{05 05 05}
+MSG-008-143	Visits Zhuge Liang's hut with Liu Bei{05 05 05}
+MSG-008-144	Leaves their hut of their own accord to serve Liu Bei{05 05 05}
+MSG-008-145	Takes Zhuge Liang on as an adviser{05 05 05}
+MSG-008-146	Shows their prowess at the Bronze Sparrow Tower and is rewarded{05 05 05}
+MSG-008-147	Falls ill and dies despite all treatment{05 05 05}
+MSG-008-148	The book of Heaven is taken from them by Nanhua Laoxian{05 05 05}
+MSG-008-149	Receives the Memorial on Dispatching the Troops from Zhuge Liang{05 05 05}
+MSG-008-150	Presents the Memorial on Dispatching the Troops and prepares to march{05 05 05}
+MSG-008-151	Presents the Memorial on Dispatching the Troops{05 05 05}
+MSG-008-152	Knowing Gan Ning's ambitions, lets him escape{05 05 05}
+MSG-008-153	Flees Jing to seek a new life in Wu{05 05 05}
+MSG-008-154	At a banquet, laments their idle thighs{05 05 05}
+MSG-008-155	Warns Liu Bei that Dilu is an ill-omened horse{05 05 05}
+MSG-008-156	As Prefect of {02 0B 65}{T}, finishes a hundred days' work in half a day{05 05 05}
+MSG-008-157	Recalled to headquarters on Liu Bei's orders{05 05 05}
+MSG-008-158	Receives a letter: "No match for the Lord of the Beautiful Beard"{05 05 05}
+MSG-008-159	Is urged by their lord to pursue learning{05 05 05}
+MSG-008-160	Is praised by their lord for mastering their studies{05 05 05}
+MSG-008-161	Named one of the Five Tiger Generals by Liu Bei{05 05 05}
+MSG-008-162	On Huang Hao's advice, removes Jiang Wei as Prefect of Wudu{05 05 05}
+MSG-008-163	Removed as Prefect after Huang Hao's slander{05 05 05}
+MSG-008-164	Slanders Jiang Wei out of personal motives{05 05 05}
+MSG-008-165	Pawns the Imperial Seal to Yuan Shu for troops{05 05 05}
+MSG-008-166	Advises Sun Ce to borrow troops from Yuan Shu{05 05 05}
+MSG-008-167	Lends Sun Ce troops and takes the Imperial Seal in return{05 05 05}
+MSG-008-168	Recommended by the court, becomes the first Emperor of Wei{05 05 05}
+MSG-008-169	Recommends {02 02 65}{T} as Emperor of Wei{05 05 05}
+MSG-008-170	Recommended by the court, becomes the first Emperor of Shu Han{05 05 05}
+MSG-008-171	Recommends {02 02 65}{T} as Emperor of Shu Han{05 05 05}
+MSG-008-172	Recommended by the court, becomes the first Emperor of Wu{05 05 05}
+MSG-008-173	Recommends {02 02 65}{T} as Emperor of Wu{05 05 05}
+MSG-008-174	Shows the Imperial Seal to the realm and proclaims themselves Emperor{05 05 05}
+MSG-008-175	Recommends Yuan Shu as Emperor{05 05 05}
+MSG-008-176	Opposes Yuan Shu's taking the throne{05 05 05}
+MSG-008-177	Becomes King of Wei{05 05 05}
+MSG-008-178	Becomes King of Hanzhong{05 05 05}
+MSG-008-179	Becomes King of Wu{05 05 05}
+MSG-008-180	Wins over Sun Quan by making him King of Wu{05 05 05}
+MSG-008-181	Rebels and proclaims themselves King of Yan{05 05 05}
+MSG-008-182	Executed for remonstrating against Gongsun Yuan's rebellion{05 05 05}
+MSG-008-183	Joins Gongsun Yuan's rebellion and enters his service{05 05 05}
+MSG-008-184	Opposing Cai Mao's moves, declares independence at Jiangxia{05 05 05}
+MSG-008-185	Quarrels with their elder brother, Liu Qi{05 05 05}
+MSG-008-186	Against Liu Biao's wishes, makes Liu Cong his successor{05 05 05}
+MSG-008-187	Takes Liu Qi's side in the Jing succession dispute{05 05 05}
+MSG-008-188	Takes Liu Cong's side in the Jing succession dispute{05 05 05}
+MSG-008-189	Marches south and forces Liu Cong to surrender{05 05 05}
+MSG-008-190	Pursues the fleeing Liu Bei at Changban{05 05 05}
+MSG-008-191	On Cai Mao's advice, surrenders to Cao Cao{05 05 05}
+MSG-008-192	After surrendering, is assassinated by Cao Cao's agents{05 05 05}
+MSG-008-193	Advises Liu Cong to surrender to Cao Cao{05 05 05}
+MSG-008-194	Joins Cao Cao when their lord Liu Cong surrenders{05 05 05}
+MSG-008-195	Abandons Xinye and flees to Jiangxia{05 05 05}
+MSG-008-196	Joins Liu Bei to overthrow Cao Cao{05 05 05}
+MSG-008-197	Receives a letter from Cao Cao announcing an attack on Jiangxia{05 05 05}
+MSG-008-198	Forms an alliance with Cao Cao{05 05 05}
+MSG-008-199	Posing as a mourning envoy, scouts Jiangxia{05 05 05}
+MSG-008-200	Sends an envoy to form an alliance between Liu Bei and Sun Quan{05 05 05}
+MSG-008-201	Serves as envoy for an alliance between Liu Bei and Sun Quan{05 05 05}
+MSG-008-202	Refutes the Wu ministers' arguments for surrender one after another{05 05 05}
+MSG-008-203	Their argument for surrender is refuted by Zhuge Liang{05 05 05}
+MSG-008-204	Allies with Cao Cao against Liu Bei of Jiangxia{05 05 05}
+MSG-008-205	Allies with Liu Bei and resolves to oppose Cao Cao{05 05 05}
+MSG-008-206	Forms an alliance with Sun Quan{05 05 05}
+MSG-008-207	Fails to form an alliance with Sun Quan{05 05 05}
+MSG-008-208	Fails to persuade Sun Quan{05 05 05}
+MSG-008-209	Brings about an alliance between Sun Quan and Liu Bei{05 05 05}
+MSG-008-210	Thanks to the envoy {02 02 65}{T}, forms an alliance with Sun Quan{05 05 05}
+MSG-008-211	Sends Zhang Song as envoy to Cao Cao{05 05 05}
+MSG-008-212	Executes Liu Zhang's envoy, Zhang Song{05 05 05}
+MSG-008-213	Has Liu Zhang's envoy, Zhang Song, beaten{05 05 05}
+MSG-008-214	Executed for speaking rudely to Cao Cao{05 05 05}
+MSG-008-215	Fails to form an alliance with Cao Cao{05 05 05}
+MSG-008-216	Gives Liu Bei a map of the lands of Western Shu{05 05 05}
+MSG-008-217	Forms an alliance with Liu Bei{05 05 05}
+MSG-008-218	Forms an alliance with Liu Zhang{05 05 05}
+MSG-008-219	On Han Hao's advice, adopts military farms{05 05 05}
+MSG-008-220	Advises {02 02 65}{T} to set up military farms{05 05 05}
+MSG-008-221	On Chen Qun's advice, establishes the Nine-Rank system{05 05 05}
+MSG-008-222	Advises {02 02 65}{T} to establish the Nine-Rank system{05 05 05}
+MSG-008-223	Moves tens of thousands of people from Yi to Yang{05 05 05}
+MSG-008-224	Advises {02 02 65}{T} to move the people of Yi to Yang{05 05 05}
+MSG-008-225	The mystic Zuo Ci asks for an audience{05 05 05}
+MSG-008-226	Zuo Ci appears at a banquet, shows his magic and leaves{05 05 05}
+MSG-008-227	Falls ill with an unknown sickness{05 05 05}
+MSG-008-228	Gives Lu Bu the Red Hare and welcomes him into service{05 05 05}
+MSG-008-229	Receives the Red Hare and enters {02 02 65}{T}'s service{05 05 05}
+MSG-008-230	On Xun Yu and Xun You's advice, takes Cheng Yu into service{05 05 05}
+MSG-008-231	Recommends {02 03 65}{T} to their lord {02 02 65}{T}{05 05 05}
+MSG-008-232	Accepts {02 02 65}{T}'s invitation and enters their service{05 05 05}
+MSG-008-233	On Cheng Yu's advice, takes Guo Jia into service{05 05 05}
+MSG-008-234	On Guo Jia's advice, takes Liu Ye into service{05 05 05}
+MSG-008-235	On Liu Ye's advice, takes Man Chong and Lu Qian into service{05 05 05}
+MSG-008-236	Recommends Man Chong and Lu Qian to their lord {02 02 65}{T}{05 05 05}
+MSG-008-237	On Man Chong and Lu Qian's advice, takes Mao Jie into service{05 05 05}
+MSG-008-238	On Lu Su's advice, takes Zhuge Jin into service{05 05 05}
+MSG-008-239	On Zhang Hong's advice, takes Gu Yong into service{05 05 05}
+MSG-008-240	On Yi Ji's advice, takes Ma Liang and Ma Su into service{05 05 05}
+MSG-008-241	Recommends the Ma brothers to their lord {02 02 65}{T}{05 05 05}
+MSG-008-242	Learns of the Sleeping Dragon and the Young Phoenix from Sima Hui{05 05 05}
+MSG-008-243	Visits Zhuge Liang's hut{05 05 05}
+MSG-008-244	Visits Zhuge Liang's hut with Liu Bei{05 05 05}
+MSG-008-245	Visits Zhuge Liang's hut again{05 05 05}
+MSG-008-246	Visits Zhuge Liang's hut again with Liu Bei{05 05 05}
+MSG-008-247	Visits Zhuge Liang's hut a third time and seeks his counsel{05 05 05}
+MSG-008-248	Makes Zhuge Liang their strategist{05 05 05}
+MSG-008-249	Visits Zhuge Liang's hut a third time with Liu Bei{05 05 05}
+MSG-008-250	After three visits, becomes {02 02 65}{T}'s strategist{05 05 05}
+MSG-008-251	A bronze sparrow statue is unearthed at Ye{05 05 05}
+MSG-008-252	Begins building the Bronze Sparrow Tower{05 05 05}
+MSG-008-253	Halts construction of the Bronze Sparrow Tower{05 05 05}
+MSG-008-254	The Bronze Sparrow Tower is completed at Ye{05 05 05}
+MSG-008-255	On Xiahou Dun's recommendation, takes Dian Wei into service{05 05 05}
+MSG-008-256	Finds Dian Wei chasing a tiger in the mountains{05 05 05}
+MSG-008-257	Is found while chasing a tiger{05 05 05}
+MSG-008-258	Impressed by Xu Chu's valor, takes him into service{05 05 05}
+MSG-008-259	Fights a fierce battle with Xu Chu{05 05 05}
+MSG-008-260	Submits to {02 02 65}{T} and enters their service{05 05 05}
+MSG-008-261	Recommended by the court, becomes Duke of Wei{05 05 05}
+MSG-008-262	Is recommended as Duke of Wei, but declines{05 05 05}
+MSG-008-263	Opposes {02 02 65}{T} becoming Duke of Wei{05 05 05}
+MSG-008-264	Opposes {02 02 65}{T} becoming Duke of Wei and takes their own life{05 05 05}
+MSG-008-265	Receives 3,000 bushels of grain from the Lu family, rich men of Huainan{05 05 05}
+MSG-008-266	Recruits the Two Zhangs of Jiangdong, Zhang Zhao and Zhang Hong{05 05 05}
+MSG-008-267	Answers {02 02 65}{T}'s personal invitation{05 05 05}
+MSG-008-268	On Zhou Yu's recommendation, takes Lu Su into service{05 05 05}
+MSG-008-269	Takes a fine horse from bandits and presents it to {02 02 65}{T}{05 05 05}
+MSG-008-270	Swears an oath of brotherhood with {02 02 65}{T}{05 05 05}
+MSG-008-271	Swears an oath as sworn siblings with {02 02 65}{T}{05 05 05}
+MSG-008-272	Swears an oath as sworn siblings with {02 02 65}{T}{05 05 05}
+MSG-008-273	Swears an oath of sisterhood with {02 02 65}{T}{05 05 05}
+MSG-008-274	Swears an oath of brotherhood with {02 02 65}{T}{05 05 05}
+MSG-008-275	Swears an oath as sworn siblings with {02 02 65}{T}{05 05 05}
+MSG-008-276	Swears an oath as sworn siblings with {02 02 65}{T}{05 05 05}
+MSG-008-277	Swears an oath of sisterhood with {02 02 65}{T}{05 05 05}
+MSG-008-278	Loses the fierce general Hua Xiong at Hulao Gate{05 05 05}
+MSG-008-279	Cut down by Guan Yu at Hulao Gate{05 05 05}
+MSG-008-280	Takes Hua Xiong's head at Hulao Gate{05 05 05}
+MSG-008-281	Cut down by Hua Xiong at Hulao Gate{05 05 05}
+MSG-008-282	Takes part in the Battle of Hulao Gate{05 05 05}
+MSG-008-283	Battle of Hulao Gate{05 05 05}
+MSG-008-284	Fights {02 02 65}{T}'s army at Jieqiao{05 05 05}
+MSG-008-285	Makes peace through Dong Zhuo's mediation{05 05 05}
+MSG-008-286	Makes peace between Yuan Shao and Gongsun Zan at Jieqiao{05 05 05}
+MSG-008-287	Attacks Tao Qian of Xu, claiming to avenge their father{05 05 05}
+MSG-008-288	Attacked by Cao Cao in Xu{05 05 05}
+MSG-008-289	Sends reinforcements to Xu to save Tao Qian{05 05 05}
+MSG-008-290	Garrisons Xiaopei at Tao Qian's request{05 05 05}
+MSG-008-291	Follows Liu Bei to Xu{05 05 05}
+MSG-008-292	Burns Wuchao at Guandu and wins a great victory{05 05 05}
+MSG-008-293	Wuchao is burned at Guandu; suffers a crushing defeat{05 05 05}
+MSG-008-294	Defects to Cao Cao and urges an attack on Wuchao{05 05 05}
+MSG-008-295	Crushed by Zhou Yu's fire attack at Chibi{05 05 05}
+MSG-008-296	Wins a great victory at Chibi{05 05 05}
+MSG-008-297	Joins Sun Quan's army in striking Cao Cao's at Chibi{05 05 05}
+MSG-008-298	Commands the navy at Chibi and burns Cao Cao's army{05 05 05}
+MSG-008-299	Aids Sun Quan's army as an adviser at Chibi{05 05 05}
+MSG-008-300	Guards the Huarong road during the Battle of Chibi{05 05 05}
+MSG-008-301	Crushed by Lu Xun's fire attack at Yiling{05 05 05}
+MSG-008-302	Wins a great victory at Yiling{05 05 05}
+MSG-008-303	Wins at Yiling with fire after a long stalemate{05 05 05}
+MSG-008-304	Surrounds Ma Su on the hill at Jieting and wins a great victory{05 05 05}
+MSG-008-305	Camps on the hill at Jieting, is cut off from water and crushed{05 05 05}
+MSG-008-306	Executed, held responsible for the defeat{05 05 05}
+MSG-008-307	Fails to see through Ma Su and brings about the defeat at Jieting{05 05 05}
+MSG-008-308	Faces Zhuge Liang's army at Wuzhang Plains{05 05 05}
+MSG-008-309	Holds firm and forces Zhuge Liang's army to withdraw{05 05 05}
+MSG-008-310	Faces Sima Yi's army at Wuzhang Plains{05 05 05}
+MSG-008-311	Falls ill from exhaustion and dies in camp{05 05 05}
+MSG-008-312	Inherits the art of war from the dying Zhuge Liang{05 05 05}
+MSG-008-313	Is entrusted with affairs by the dying Zhuge Liang{05 05 05}
+MSG-008-314	Shot dead by Gan Ning in battle at {02 0B 65}{T}{05 05 05}
+MSG-008-315	Shot dead by the enemy officer Gan Ning at {02 51 65}{T}{05 05 05}
+MSG-008-316	Shoots down the enemy officer Ling Cao with a single arrow{05 05 05}
+MSG-008-317	Is rescued by Gan Ning in battle at {02 0B 65}{T}{05 05 05}
+MSG-008-318	Is rescued by Gan Ning at {02 51 65}{T}{05 05 05}
+MSG-008-319	Meets Zhao Yun, then serving Gongsun Zan{05 05 05}
+MSG-008-320	Meets Liu Bei and comes to respect him{05 05 05}
+MSG-008-321	Routed in battle, their life is saved by {02 02 65}{T}{05 05 05}
+MSG-008-322	Saves their lord {02 02 65}{T} but dies on the battlefield{05 05 05}
+MSG-008-323	Saves their lord {02 02 65}{T} and returns safely{05 05 05}
+MSG-008-324	Saved by Gan Ning from execution after a defeat{05 05 05}
+MSG-008-325	Sentenced to death after a defeat{05 05 05}
+MSG-008-326	Pleads for the life of their benefactor, Su Fei{05 05 05}
+MSG-008-327	Pleads for the life of their benefactor, Su Fei, but is refused{05 05 05}
+MSG-008-328	Rejects Gan Ning's plea and executes Su Fei{05 05 05}
+MSG-008-329	Just before death, bitterly denounces Cao Cao{05 05 05}
+MSG-008-330	Refuses to beg for mercy and is executed{05 05 05}
+MSG-008-331	On their deathbed, urges moving the capital to Jianye{05 05 05}
+MSG-008-332	Moves the capital to Jianye as Zhang Hong advised on his deathbed{05 05 05}
+MSG-008-333	On their deathbed, entrusts their art of war to Jiang Wei{05 05 05}
+MSG-008-334	Names Jiang Wan and Fei Yi as their successors{05 05 05}
+MSG-008-335	Names Lu Su as their successor{05 05 05}
+MSG-008-336	Is entrusted with affairs by the dying Zhou Yu{05 05 05}
+MSG-008-337	As envoy to {02 02 65}{T}, brings about an alliance{05 05 05}
+MSG-008-338	Impressed by Deng Zhi, forms an alliance with {02 02 65}{T}{05 05 05}
+MSG-008-339	As envoy, delivers gifts to {02 02 65}{T}{05 05 05}
+MSG-008-340	As envoy, delivers gifts to {02 02 65}{T}{05 05 05}
+MSG-008-341	As envoy, delivers gifts to {02 02 65}{T}{05 05 05}
+MSG-008-342	As envoy to {02 02 65}{T}, brings about an alliance{05 05 05}
+MSG-008-343	Impressed by the envoy {02 02 65}{T}, allies with {02 03 65}{T}{05 05 05}
+MSG-008-344	Appointed Prefect of {02 0B 65}{T}{05 05 05}
+MSG-008-345	Becomes strategist of {02 02 65}{T}'s army{05 05 05}
+MSG-008-346	Banished from {02 02 65}{T}'s army and leaves service{05 05 05}
+MSG-008-347	Accepts {02 02 65}{T}'s invitation and leaves {02 03 65}{T}{05 05 05}
+MSG-008-348	Defeated in battle, enters {02 02 65}{T}'s service{05 05 05}
+MSG-008-349	Defeated in battle, captured by {02 02 65}{T}'s army{05 05 05}
+MSG-008-350	Defects to {02 02 65}{T}{05 05 05}
+MSG-008-351	Leaves {02 02 65}{T}'s service{05 05 05}
+MSG-008-352	Succeeds in recruiting {02 02 65}{T}{05 05 05}
+MSG-008-353	Receives an edict to destroy {02 02 65}{T}{05 05 05}
+MSG-008-354	An edict for their destruction is issued{05 05 05}
+MSG-008-355	As envoy to {02 02 65}{T}, concludes an alliance{05 05 05}
+MSG-008-356	As envoy to {02 02 65}{T}, arranges a joint attack{05 05 05}
+MSG-008-357	As envoy, safely delivers gifts to {02 02 65}{T}{05 05 05}
+MSG-008-358	As envoy to {02 02 65}{T}, negotiates a surrender{05 05 05}
+MSG-008-359	As envoy to {02 02 65}{T}, negotiates vassalage{05 05 05}
+MSG-008-360	As envoy to {02 02 65}{T}, negotiates the return of captives{05 05 05}
+MSG-008-361	{02 01 65}{T} becomes {02 3D 65}{T}{05 05 05}
+MSG-008-362	{02 01 65}{T} is appointed {02 3D 65}{T}{05 05 05}
+MSG-008-363	{02 01 65}{T} is appointed {02 3D 65}{T} by {02 02 65}{T}{05 05 05}
+MSG-008-364	{02 01 65}{T} is appointed Chancellor{05 05 05}
+MSG-008-365	{02 01 65}{T} is appointed Chancellor by {02 02 65}{T}{05 05 05}
+MSG-008-366	{02 01 65}{T} is appointed Grand Marshal{05 05 05}
+MSG-008-367	{02 01 65}{T} is appointed Grand Marshal by {02 02 65}{T}{05 05 05}
+MSG-008-368	{02 01 65}{T} is appointed Grand Commandant{05 05 05}
+MSG-008-369	{02 01 65}{T} is appointed Grand Commandant by {02 02 65}{T}{05 05 05}
+MSG-008-370	{02 01 65}{T} is appointed Minister over the Masses{05 05 05}
+MSG-008-371	{02 01 65}{T} is appointed Minister over the Masses by {02 02 65}{T}{05 05 05}
+MSG-008-372	{02 01 65}{T} is appointed Minister over the Masses{05 05 05}
+MSG-008-373	{02 01 65}{T} is appointed Minister over the Masses by {02 02 65}{T}{05 05 05}
+MSG-008-374	Marches on {02 0B 65}{T} as commander-in-chief{05 05 05}
+MSG-008-375	Marches on {02 0B 65}{T}{05 05 05}
+MSG-008-376	Attacks {02 0B 65}{T} as part of {02 02 65}{T}'s joint army{05 05 05}
+MSG-008-377	Marches to the relief of {02 0B 65}{T}{05 05 05}
+MSG-008-378	Marches to {02 51 65}{T} to intercept {02 02 65}{T}'s army{05 05 05}
+MSG-008-379	Marches out to meet {02 02 65}{T}'s army at {02 0B 65}{T}{05 05 05}
+MSG-008-380	Flees {02 0B 65}{T} as {02 02 65}{T}'s army attacks{05 05 05}
+MSG-008-381	Sets fire to {02 0B 65}{T} and flees as the enemy attacks{05 05 05}
+MSG-008-382	Defeats the enemy commander-in-chief, {02 02 65}{T}, at {02 51 65}{T}{05 05 05}
+MSG-008-383	Defeats the enemy corps commander, {02 02 65}{T}, at {02 51 65}{T}{05 05 05}
+MSG-008-384	Defeats the enemy officer {02 02 65}{T} at {02 51 65}{T}{05 05 05}
+MSG-008-385	At {02 51 65}{T}, defects to {02 02 65}{T}'s army as planned{05 05 05}
+MSG-008-386	At {02 51 65}{T}, defects to {02 02 65}{T}'s army as promised{05 05 05}
+MSG-008-387	Seizes the enemy's provisions at {02 51 65}{T}{05 05 05}
+MSG-008-388	Defeats {02 02 65}{T}'s army at {02 51 65}{T}{05 05 05}
+MSG-008-389	Defeats the enemy commander-in-chief, {02 02 65}{T}, at {02 0B 65}{T}{05 05 05}
+MSG-008-390	Defeats the enemy corps commander, {02 02 65}{T}, at {02 0B 65}{T}{05 05 05}
+MSG-008-391	Defeats the enemy officer {02 02 65}{T} at {02 0B 65}{T}{05 05 05}
+MSG-008-392	At {02 0B 65}{T}, defects to {02 02 65}{T}'s army as planned{05 05 05}
+MSG-008-393	At {02 0B 65}{T}, defects to {02 02 65}{T}'s army as promised{05 05 05}
+MSG-008-394	Seizes the enemy's provisions at {02 0B 65}{T}{05 05 05}
+MSG-008-395	Takes the keep in the battle at {02 0B 65}{T}{05 05 05}
+MSG-008-396	Defeats {02 02 65}{T}'s army at {02 0B 65}{T}{05 05 05}
+MSG-008-397	Slays {02 02 65}{T} in a duel at {02 51 65}{T}{05 05 05}
+MSG-008-398	Captures {02 02 65}{T} in a duel at {02 51 65}{T}{05 05 05}
+MSG-008-399	Loses a duel with {02 02 65}{T} at {02 51 65}{T}{05 05 05}
+MSG-008-400	Slays {02 02 65}{T} in a duel at {02 0B 65}{T}{05 05 05}
+MSG-008-401	Captures {02 02 65}{T} in a duel at {02 0B 65}{T}{05 05 05}
+MSG-008-402	Loses a duel with {02 02 65}{T} at {02 0B 65}{T}{05 05 05}
+MSG-008-403	Learns a new tactic while dueling {02 02 65}{T}{05 05 05}
+MSG-008-404	A{05 05 05}
+MSG-008-405	B{05 05 05}
+MSG-008-406	C{05 05 05}
+MSG-008-407	D{05 05 05}
+MSG-008-408	Appointed General Who Pacifies the East by {02 02 65}{T}{05 05 05}
+MSG-008-409	Appointed General Who Pacifies the South by {02 02 65}{T}{05 05 05}
+MSG-008-410	Appointed General Who Pacifies the West by {02 02 65}{T}{05 05 05}
+MSG-008-411	Appointed General Who Pacifies the North by {02 02 65}{T}{05 05 05}
+MSG-008-412	Appointed General Who Calms the East by {02 02 65}{T}{05 05 05}
+MSG-008-413	Appointed General Who Calms the South by {02 02 65}{T}{05 05 05}
+MSG-008-414	Appointed General Who Calms the West by {02 02 65}{T}{05 05 05}
+MSG-008-415	Appointed General Who Calms the North by {02 02 65}{T}{05 05 05}
+MSG-008-416	Appointed General of the Left by {02 02 65}{T}{05 05 05}
+MSG-008-417	Appointed General of the Right by {02 02 65}{T}{05 05 05}
+MSG-008-418	Appointed General of the Front by {02 02 65}{T}{05 05 05}
+MSG-008-419	Appointed General of the Rear by {02 02 65}{T}{05 05 05}
+MSG-008-420	Appointed General Who Conquers Barbarians by {02 02 65}{T}{05 05 05}
+MSG-008-421	Appointed General Who Guards the Army by {02 02 65}{T}{05 05 05}
+MSG-008-422	Appointed General Who Pacifies the Distant by {02 02 65}{T}{05 05 05}
+MSG-008-423	Appointed General Who Supports the State by {02 02 65}{T}{05 05 05}
+MSG-008-424	Removed as strategist of {02 02 65}{T}'s army{05 05 05}
+MSG-008-425	Appointed spy for {02 02 65}{T}'s army{05 05 05}
+MSG-008-426	Removed as spy for {02 02 65}{T}'s army{05 05 05}
+MSG-008-427	Receives {02 29 65}{T} from {02 02 65}{T}{05 05 05}
+MSG-008-428	{02 29 65}{T} is taken away by {02 02 65}{T}{05 05 05}
+MSG-008-429	As envoy to {02 02 65}{T}, fails to conclude an alliance{05 05 05}
+MSG-008-430	As envoy to {02 02 65}{T}, fails to arrange a joint attack{05 05 05}
+MSG-008-431	As envoy to {02 02 65}{T}, has their gifts refused{05 05 05}
+MSG-008-432	As envoy to {02 02 65}{T}, fails to negotiate a surrender{05 05 05}
+MSG-008-433	As envoy to {02 02 65}{T}, fails to negotiate vassalage{05 05 05}
+MSG-008-434	As envoy to {02 02 65}{T}, fails to negotiate the return of captives{05 05 05}
+MSG-008-435	While on a diplomatic mission, has their letter stolen by {02 02 65}{T}{05 05 05}
+MSG-008-436	Appointed General Who Establishes Might by {02 02 65}{T}{05 05 05}
+MSG-008-437	Appointed General Who Establishes Martial Valor by {02 02 65}{T}{05 05 05}
+MSG-008-438	Appointed General Who Displays Might by {02 02 65}{T}{05 05 05}
+MSG-008-439	Appointed General Who Displays Martial Valor by {02 02 65}{T}{05 05 05}
+MSG-008-440	Appointed General of Inspiring Might by {02 02 65}{T}{05 05 05}
+MSG-008-441	Appointed General of Inspiring Martial Valor by {02 02 65}{T}{05 05 05}
+MSG-008-442	Appointed General Who Exalts Might by {02 02 65}{T}{05 05 05}
+MSG-008-443	Appointed General Who Exalts Martial Valor by {02 02 65}{T}{05 05 05}
+MSG-008-444	Appointed General Who Sweeps Away Bandits by {02 02 65}{T}{05 05 05}
+MSG-008-445	Appointed General of Brilliant Martial Valor by {02 02 65}{T}{05 05 05}
+MSG-008-446	Appointed General of Brilliant Letters by {02 02 65}{T}{05 05 05}
+MSG-008-447	Appointed General Who Attacks Rebels by {02 02 65}{T}{05 05 05}
+MSG-008-448	Appointed General Who Destroys Barbarians by {02 02 65}{T}{05 05 05}
+MSG-008-449	Appointed General Who Crosses the River by {02 02 65}{T}{05 05 05}
+MSG-008-450	Appointed General Who Pacifies the State by {02 02 65}{T}{05 05 05}
+MSG-008-451	Appointed Strategist General by {02 02 65}{T}{05 05 05}
+MSG-008-452	Appointed General Who Awes the East by {02 02 65}{T}{05 05 05}
+MSG-008-453	Appointed General Who Awes the South by {02 02 65}{T}{05 05 05}
+MSG-008-454	Appointed General Who Awes the West by {02 02 65}{T}{05 05 05}
+MSG-008-455	Appointed General Who Awes the North by {02 02 65}{T}{05 05 05}
+MSG-008-456	Appointed Lieutenant General by {02 02 65}{T}{05 05 05}
+MSG-008-457	Appointed Adjutant General by {02 02 65}{T}{05 05 05}
+MSG-008-458	Appointed Supt. of the Household{05 05 05}
+MSG-008-459	Appointed Bearer of the Golden Mace{05 05 05}
+MSG-008-460	Appointed Commandant of the Guards{05 05 05}
+MSG-008-461	Appointed Gen. of the Five Offices{05 05 05}
+MSG-008-462	Appointed Gen. of the Left{05 05 05}
+MSG-008-463	Appointed Gen. of the Right{05 05 05}
+MSG-008-464	Appointed Gen. of the South{05 05 05}
+MSG-008-465	Appointed Gen. of the North{05 05 05}
+MSG-008-466	Appointed Gen. Rapid as Tigers{05 05 05}
+MSG-008-467	Appointed Gen. of the Feathered Forest{05 05 05}
+MSG-008-468	Receives the title of Supt. of the Household from {02 02 65}{T}{05 05 05}
+MSG-008-469	Receives the title of Bearer of the Golden Mace from {02 02 65}{T}{05 05 05}
+MSG-008-470	Receives the title of Commandant of the Guards from {02 02 65}{T}{05 05 05}
+MSG-008-471	Receives the title of Gen. of the Five Offices from {02 02 65}{T}{05 05 05}
+MSG-008-472	Receives the title of Gen. of the Left from {02 02 65}{T}{05 05 05}
+MSG-008-473	Receives the title of Gen. of the Right from {02 02 65}{T}{05 05 05}
+MSG-008-474	Receives the title of Gen. of the South from {02 02 65}{T}{05 05 05}
+MSG-008-475	Receives the title of Gen. of the North from {02 02 65}{T}{05 05 05}
+MSG-008-476	Receives the title of Gen. Rapid as Tigers from {02 02 65}{T}{05 05 05}
+MSG-008-477	Receives the title of Gen. of the Feathered Forest from {02 02 65}{T}{05 05 05}
+MSG-008-478	Drafts troops in {02 0B 65}{T}{05 05 05}
+MSG-008-479	Goes to search for talent in {02 0B 65}{T}{05 05 05}
+MSG-008-480	Returns from searching for talent{05 05 05}
+MSG-008-481	Learns a new dueling tactic from {02 02 65}{T} in {02 0B 65}{T}{05 05 05}
+MSG-008-482	Finds {02 02 65}{T} in {02 0B 65}{T} and recruits them{05 05 05}
+MSG-008-483	Finds {02 02 65}{T} in {02 0B 65}{T}{05 05 05}
+MSG-008-484	Placed in charge of farming in {02 0B 65}{T} from this month{05 05 05}
+MSG-008-485	Placed in charge of commerce in {02 0B 65}{T} from this month{05 05 05}
+MSG-008-486	Placed in charge of order in {02 0B 65}{T} from this month{05 05 05}
+MSG-008-487	Relieved of farming duty in {02 0B 65}{T} to go to war{05 05 05}
+MSG-008-488	Relieved of commerce duty in {02 0B 65}{T} to go to war{05 05 05}
+MSG-008-489	Relieved of order duty in {02 0B 65}{T} to go to war{05 05 05}
+MSG-008-490	Relieved of farming duty in {02 0B 65}{T} to move{05 05 05}
+MSG-008-491	Relieved of commerce duty in {02 0B 65}{T} to move{05 05 05}
+MSG-008-492	Relieved of order duty in {02 0B 65}{T} to move{05 05 05}
+MSG-008-493	Relieved of farming duty in {02 0B 65}{T} to search{05 05 05}
+MSG-008-494	Relieved of commerce duty in {02 0B 65}{T} to search{05 05 05}
+MSG-008-495	Relieved of order duty in {02 0B 65}{T} for a long search{05 05 05}
+MSG-008-496	Wins a promise from {02 02 65}{T} of {02 0B 65}{T} to defect{05 05 05}
+MSG-008-497	Persuades {02 02 65}{T}, Prefect of {02 0B 65}{T}, to revolt{05 05 05}
+MSG-008-498	Wins a promise from the people of {02 0B 65}{T} to rise from within{05 05 05}
+MSG-008-499	Spreads ill rumors about {02 02 65}{T} in {02 0B 65}{T}{05 05 05}
+MSG-008-500	Spreads false word that an army is about to attack {02 0B 65}{T}{05 05 05}
+MSG-008-501	Comes to serve {02 02 65}{T} anew{05 05 05}
+MSG-008-502	Recommends the Two Zhangs to their lord {02 02 65}{T}{05 05 05}
+MSG-008-503	Retreats as {02 0B 65}{T} falls to {02 02 65}{T}'s army{05 05 05}
+MSG-008-504	Captured by {02 02 65}{T}'s army when {02 0B 65}{T} falls{05 05 05}
+MSG-008-505	Captured, but soon released{05 05 05}
+MSG-008-506	Released after a year in captivity{05 05 05}
+MSG-008-507	Escapes from prison and returns home{05 05 05}
+MSG-008-508	Escapes from prison and leaves service{05 05 05}
+MSG-008-509	Has no choice but to serve {02 02 65}{T}{05 05 05}

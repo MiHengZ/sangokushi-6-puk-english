@@ -1,0 +1,129 @@
+# block 41: battle speech - wounds, fire, duels, provocation, false orders, sniping
+MSG-041-001	{#1}Ugh, don't panic! Regroup!{05 05 05}Silence! Calm down!{05 05 05}Stay calm! If we break formation, we play into their hands!{05 05 05}Don't be fooled by the enemy's moves! Stay calm!{05 05 05}
+MSG-041-002	{#1}Ugh, to think I'd be wounded...{05 05 05}Ngh, to think I couldn't dodge the enemy's blow...{05 05 05}Ugh, how careless! Wounded by the enemy...{05 05 05}
+MSG-041-003	{#1}Ugh, to think I, {02 01 65}{T}, would slip up...{05 05 05}Ngh, to think a foot soldier would wound me, {02 01 65}{T}... Well done!{05 05 05}Ngh, to think I, {02 01 65}{T}, couldn't dodge the enemy's blow...{05 05 05}
+MSG-041-004	{#1}Ngh, to think I couldn't dodge the enemy's blow...{05 05 05}Ugh, to think I'd be wounded...{05 05 05}Ugh, how careless! Wounded by the enemy...{05 05 05}
+MSG-041-005	{02 01 65}{T} has been killed in battle.{05 05 05}
+MSG-041-006	{02 01 65}{T} has been wounded.{05 05 05}
+MSG-041-007	{#1}Now! Set the fire!{05 05 05}That's the signal! Set the fire!{05 05 05}I've been waiting for this! All at once, set the fire!{05 05 05}
+MSG-041-008	{#1}{02 01 65}{T} is more than enough for the likes of you!{05 05 05}I'll take you on. Come at me!{05 05 05}Where are you looking?! Your opponent is {02 01 65}! Come, don't hold back!{05 05 05}Your opponent is {02 01 65}! Or are you too scared to move? Heh...{05 05 05}
+MSG-041-009	{#1}I alone am more than enough for the likes of you!{05 05 05}I'll take you on. Come at me!{05 05 05}Where are you looking?! Your opponent is right here! Come, don't hold back!{05 05 05}
+MSG-041-010	{#1}Very well. You'll be my first sacrifice.{05 05 05}Is that so? So eager to die? Then I'll grant your wish.{05 05 05}I can't stay silent after that! Wait right there - I'm coming!{05 05 05}
+MSG-041-011	{#1}Very well. I'll rise to your bait.{05 05 05}Perfect. I was just thinking of making you my first sacrifice.{05 05 05}If you insist, it can't be helped. I'll fight you as you wish.{05 05 05}
+MSG-041-012	{#1}Hmph, I have no time to deal with you.{05 05 05}No need to rush to your death.{05 05 05}Don't be hasty. I'll deal with you properly later.{05 05 05}
+MSG-041-013	{#1}I'm not one to fall for such obvious taunts.{05 05 05}No need to hurry. I'll deal with you at my leisure later.{05 05 05}If you want to provoke someone, do it better.{05 05 05}
+MSG-041-014	{#1}What! Retreat? ...Eh, now advance? What's going on...{05 05 05}Retreat, then advance... Ugh, which is it?!{05 05 05}What! So many messengers... What on earth is going on?!{05 05 05}
+MSG-041-015	{#1}Which messenger is real... Ngh... It seems we've fallen into the enemy's trap.{05 05 05}The enemy is sending false orders... Ugh, I can't tell which is real!{05 05 05}Which messenger is real... Ngh, to think I'd fall for an enemy plot... A blunder!{05 05 05}
+MSG-041-016	{#1}What... retreat? Hmph, I won't be fooled by such false orders.{05 05 05}That messenger is false! Don't be fooled!{05 05 05}You think such false orders can confuse me? Heh... What a waste!{05 05 05}Heh... sending false orders, are they? Such child's tricks won't work on me.{05 05 05}
+MSG-041-017	{02 01 65}{T} is confused by false orders spread by {02 02 65}{T}.{05 05 05}
+MSG-041-018	{02 02 65}{T} spread false orders, but {02 01 65}{T} shows no sign of confusion.{05 05 05}
+MSG-041-019	{02 01 65}{T} is confused by false orders spread by the enemy.{05 05 05}
+MSG-041-020	The enemy spread false orders, but {02 01 65}{T} shows no sign of confusion.{05 05 05}
+MSG-041-021	{02 01 65}{T}'s unit has been wiped out.{05 05 05}
+MSG-041-022	{#1}Ugh... A pity, but we retreat for today.{05 05 05}Hmm, having lost our troops, it can't be helped. We withdraw for now.{05 05 05}Ugh, we'll quietly withdraw for today, but next time it won't go so well for you!{05 05 05}
+MSG-041-023	{#1}I slipped today, but next time we'll see who is stronger!{05 05 05}I withdraw today, but this isn't settled. We'll meet again.{05 05 05}I slipped today, but next time it won't go so well. Wash your neck and wait!{05 05 05}
+MSG-041-024	{#1}Ugh, to think I'd be captured...{05 05 05}Ugh, captured... Has Heaven abandoned me?!{05 05 05}Struggling now won't help. I'll go quietly.{05 05 05}
+MSG-041-025	{#1}S-so bitter... To think I'd be taken prisoner...{05 05 05}A blunder! To think I, {02 01 65}{T}, would be taken prisoner...{05 05 05}I-is this a dream...? I can't have been captured!{05 05 05}
+MSG-041-026	{02 01 65}{T} has retreated.{05 05 05}
+MSG-041-027	{02 01 65}{T} was captured by {02 02 65}{T}.{05 05 05}
+MSG-041-028	{02 01 65}{T}, who was serving as adviser, has retreated.{05 05 05}
+MSG-041-029	{02 01 65}{T}, who was serving as adviser, was captured by {02 02 65}{T}.{05 05 05}
+MSG-041-030	The captive {02 01 65}{T} has been rescued.{05 05 05}
+MSG-041-031	{#1}Hm, that must be {02 02 65}{T}! Take this arrow!{05 05 05}There! I've found {02 02 65}{T}! Take this arrow!!{05 05 05}What luck! I've found {02 02 65}{T}! This arrow will finish them!{05 05 05}
+MSG-041-032	{#1}Hm, that must be an enemy general! Take this arrow!{05 05 05}There! I've found an enemy general! Take this arrow!!{05 05 05}What luck! I've found an enemy general! This arrow will finish them!{05 05 05}
+MSG-041-033	{#1}Everyone, that's the enemy general {02 02 65}! Fire together!{05 05 05}There! I've found {02 02 65}{T}! Men, shoot that one down!!{05 05 05}Men, that must be {02 02 65}{T}! Fire together!{05 05 05}
+MSG-041-034	{#1}Everyone, that must be an enemy general! Fire together!{05 05 05}There! I've found an enemy general! Men, shoot that one down!!{05 05 05}Men, that must be an enemy general! Fire together!{05 05 05}
+MSG-041-035	{#1}Ugh, {02 02 65}{T}... But a wound like this won't kill me!{05 05 05}Ngh, careless! {02 02 65}{T} has wounded me...{05 05 05}
+MSG-041-036	{#1}Ugh, {02 02 65}{T}... But this wound is nothing. I can still fight!{05 05 05}Curse you, {02 02 65}{T}... But this wound is no more than a mosquito bite!{05 05 05}
+MSG-041-037	{#1}Ugh, {02 02 65}{T}'s snipers... But a wound like this won't kill me!{05 05 05}Ugh... Wh-who shot this arrow...? But it missed my vitals.{05 05 05}
+MSG-041-038	{#1}Ugh, {02 02 65}{T}'s snipers... But this wound is nothing. I can still fight!{05 05 05}Ugh... Wh-who shot this arrow...? But this wound is no more than a mosquito bite!{05 05 05}
+MSG-041-039	{#1}Ngh, {02 02 65}{T}... An arrow from there... Ugh, so bitter!{05 05 05}Ugh, careless! To think I, {02 01 65}{T}, would fall to {02 02 65}{T}'s arrow...{05 05 05}
+MSG-041-040	Gah! Must I, the one they called the Young Phoenix, die in a place like this...?{05 05 05}
+MSG-041-041	{#1}Ugh, {02 02 65}{T}... Am I to die in a place like this...?{05 05 05}Curse you, {02 02 65}{T}... I'm not one to fall in a place like this...{05 05 05}
+MSG-041-042	{#1}Ugh... Wh-who shot this arrow...? {02 02 65}{T}'s men...? S-so bitter...{05 05 05}Ugh, careless! To think I, {02 01 65}{T}, would fall to a stray arrow...{05 05 05}
+MSG-041-043	{#1}Ugh, {02 02 65}{T}'s snipers... Am I to die in a place like this...?{05 05 05}Ugh... Wh-who shot this arrow...? I'm not one to fall in a place like this...{05 05 05}
+MSG-041-044	Because {02 01 65}{T}'s virtue is low, %s of the troops left in {02 0B 65}{T} have deserted.{05 05 05}
+MSG-041-045	{02 01 65}{T} took {02 02 65}{T}'s bait.{05 05 05}
+MSG-041-046	{02 01 65}{T} did not take {02 02 65}{T}'s bait.{05 05 05}
+MSG-041-047	{#1}No, no. I fell for {02 02 65}{T}'s taunts. I must stay calm...{#2*}'s taunts got to me... I lack composure...{05 05 05}I lost my temper and fell for {02 02 65}{T}'s taunts. I must stay calm...{05 05 05}
+MSG-041-048	{#1}What have I done, falling for {02 02 65}{T}'s taunts... I must stay calm.{05 05 05}That one such as I should fall for {02 02 65}{T}'s taunts...{05 05 05}To think I, {02 01 65}{T}, fell for {02 02 65}{T}'s taunts... But never again!{05 05 05}
+MSG-041-049	{#1}What have I done, getting held up in a place like this... I must hurry!{#2*}, getting in my way... But I won't be held up again!{05 05 05}I was held up a little, but no one gets in my way now!{05 05 05}
+MSG-041-050	{#1}What have I done, held up by the likes of {02 02 65}{T}! A blunder!{#2*} held me up - a blunder, but no more interference!{05 05 05}That one such as I should be held up by the likes of {02 02 65}{T}... Ugh, I must hurry!{05 05 05}
+MSG-041-051	{02 15 66}{T}'s army pressed on into {02 0B 65}{T}.{05 05 05}
+MSG-041-052	Is the destination on top of the castle wall?{05 05 05}
+MSG-041-053	Cannot move there.{05 05 05}
+MSG-041-054	There is no target unit there.{05 05 05}
+MSG-041-055	There is no unit there that can be made to defect.{05 05 05}
+MSG-041-056	Cannot set a fire there.{05 05 05}
+MSG-041-057	Please select an intact castle gate.{05 05 05}
+MSG-041-058	Please select a point you can retreat to.{05 05 05}
+MSG-041-059	{#1}Listen, men! Hold back {02 02 65}{T}'s unit!{#2*} - stop their advance! Go!{#3*}'s unit - hold them back! Men, go!{05 05 05}
+MSG-041-060	{#1}Trying to stop me is useless. Heh...{05 05 05}Do you really think you can hold me up?{05 05 05}Hmph, if you want to stop me, you'll have to beat me.{05 05 05}
+MSG-041-061	{#1*} - the likes of you can't stop me!{05 05 05}Heh... No one can stop me!{#2*}, trying to hold me up? Laughable!{05 05 05}
+MSG-041-062	{#1*}, coming at me?! Ugh, insolent!!{05 05 05}Ugh, {02 02 65}{T}'s unit blocks my way... Hmph, what a nuisance!{#2*}, you dare get in my way?! I'll scatter you!{05 05 05}
+MSG-041-063	{02 01 65}{T} could not hold back {02 02 65}{T}'s unit.{05 05 05}
+MSG-041-064	{02 02 65}{T} is being held back by {02 01 65}{T}'s unit.{05 05 05}
+MSG-041-065	The attackers have taken the main camp and secured the way into the castle. The attackers win.{05 05 05}
+MSG-041-066	The government office's defense has reached 0. The attackers win.{05 05 05}
+MSG-041-067	The duel between {02 01 65}{T} and {02 02 65}{T} ended in a draw.{05 05 05}
+MSG-041-068	Decide the fate of the officers captured by {02 15 66}{T}'s army.{05 05 05}
+MSG-041-069	{#1}Ugh... Out of food... How careless!{05 05 05}With our food gone, we must settle this in one stroke.{05 05 05}What is this?! Without food, the troops' morale will plummet...{05 05 05}Ugh, out of food... Advance, or withdraw? Time to decide.{05 05 05}
+MSG-041-070	The captive officers of {02 01 65}{T} have been released.{05 05 05}
+MSG-041-071	With corps commander {02 02 65}{T}'s unit gone, {02 01 65}{T}'s unit has begun to retreat.{05 05 05}
+MSG-041-072	{#1}Wh-what! The troops are retreating on their own! We can't fight like this...{05 05 05}Ugh, the troops are fleeing... Their spirit is broken...{05 05 05}What... The men are deserting one after another! We can't fight like this...{05 05 05}Ugh... The troops are fleeing... We have no choice but to withdraw.{05 05 05}
+MSG-041-073	Their spirit broken, {02 01 65}{T}'s unit has begun to rout.{05 05 05}
+MSG-041-074	(Mountains: favors Mountain and Shanyue troops){05 05 05}
+MSG-041-075	(Plains: favors Cavalry and Heavy Cavalry){05 05 05}
+MSG-041-076	(Lakes and marshes: favors Navy){05 05 05}
+MSG-041-077	{#1}What %s! The troops' morale seems to be falling in this unfamiliar climate.{05 05 05}What %s! The troops won't last. We must settle this quickly...{05 05 05}What %s... The troops are listless. We must settle this quickly.{05 05 05}What %s! Perhaps it's the unfamiliar climate, but morale has dropped further.{05 05 05}
+MSG-041-078	{02 01 65}{T} of {02 15 66}{T}'s army has defected to {02 16 66}{T}'s army. {02 01 65}{T} seems to have been {02 16 66}{T}'s %s.{05 05 05}
+MSG-041-079	{#1*}, give your unit its orders.{05 05 05}
+MSG-041-080	Very well, I'll give the unit its orders.{05 05 05}
+MSG-041-081	{#1}Don't panic!{#2}Calm down!{05 05 05}Waaah!{05 05 05}
+MSG-041-082	{#1}Calmly put out the fire!{#2}Hot! Put out the fire!{05 05 05}Waaah, fire!{05 05 05}
+MSG-041-083	{#1*}, unforgivable!{05 05 05}Curse you, {02 02 65}{T}!{05 05 05}
+MSG-041-084	No supper again tonight?{05 05 05}
+MSG-041-085	Hey, I'm starving...{05 05 05}
+MSG-041-086	So hungry...{05 05 05}
+MSG-041-087	Someone's calling...{05 05 05}
+MSG-041-088	Behold my strength!{05 05 05}
+MSG-041-089	Advance!{05 05 05}
+MSG-041-090	Charge on!{05 05 05}
+MSG-041-091	Stay sharp, advance!{05 05 05}
+MSG-041-092	Go, go!{05 05 05}
+MSG-041-093	Charge!{05 05 05}
+MSG-041-094	{02 02 65}{T}, fight me!{05 05 05}
+MSG-041-095	Stop {02 02 65}{T}!{05 05 05}
+MSG-041-096	Smash the gate!{05 05 05}
+MSG-041-097	Keep them out!{05 05 05}
+MSG-041-098	Hold the gate!{05 05 05}
+MSG-041-099	{#1}What will they do?{05 05 05}How long must we wait?{05 05 05}
+MSG-041-100	{#1}Hmph, try catching us!{05 05 05}No one outruns me!{05 05 05}
+MSG-041-101	{#1}Run!{05 05 05}Waaah, run!{05 05 05}
+MSG-041-102	{#1}Freezing...{05 05 05}So cold...{05 05 05}
+MSG-041-103	{#1}Hot...{05 05 05}So hot...{05 05 05}
+MSG-041-104	{#1}So muggy...{05 05 05}Too muggy...{05 05 05}
+MSG-041-105	A blessed rain.{05 05 05}
+MSG-041-106	What a downpour.{05 05 05}
+MSG-041-107	We're the strongest!{05 05 05}
+MSG-041-108	Mountain roads are tough.{05 05 05}
+MSG-041-109	Horses hate hills.{05 05 05}
+MSG-041-110	Waah, it's rocking!{05 05 05}
+MSG-041-111	Hang in there!{05 05 05}
+MSG-041-112	We'll get home alive!{05 05 05}
+MSG-041-113	{#1}We've reached our destination!{05 05 05}Hmm, we seem to have arrived.{05 05 05}Good, we've reached the target point!{05 05 05}Hmm, this is the target point.{05 05 05}
+MSG-041-114	{#1}Tch! {02 02 65}{T} got away...{05 05 05}Hmm, {02 02 65}{T} escaped me...{05 05 05}Ugh, {02 02 65}{T} got away!{05 05 05}Ngh, I let {02 02 65}{T} slip away...{05 05 05}
+MSG-041-115	{#1*}'s unit is wiped out!{05 05 05}Hmm, {02 02 65}{T}'s unit is wiped out.{05 05 05}Good, {02 02 65}{T}'s unit is annihilated!{05 05 05}Heh... {02 02 65}{T}'s unit is crushed!{05 05 05}
+MSG-041-116	{#1}Good, it caught fire!{05 05 05}Hmm, the fire attack worked.{05 05 05}Good, it worked!{05 05 05}Good, it seems to have caught.{05 05 05}
+MSG-041-117	{#1}Ugh, it won't catch...{05 05 05}Ngh, the fire attack failed...{05 05 05}Ugh, it didn't work...{05 05 05}Tch, it didn't catch...{05 05 05}
+MSG-041-118	{#1}Hmm, they won't take the bait...{05 05 05}Ngh, the taunt failed...{05 05 05}Ugh, it didn't work...{05 05 05}Hmm, cooler than I thought.{05 05 05}
+MSG-041-119	{#1}Good, the gate is open!{05 05 05}Hmm, the gate seems to be open.{05 05 05}We did it! The gate is open!{05 05 05}Good, the gate's open!{05 05 05}
+MSG-041-120	{#1}Ugh, they opened the gate...{05 05 05}Ngh, the gate...{05 05 05}Ugh, they've opened the gate!{05 05 05}Ngh, they opened the gate!{05 05 05}
+MSG-041-121	{#1}Right! Our unit will now go take the enemy commander!{05 05 05}Right! We'll now take the enemy commander's head!{05 05 05}Right! Next, the enemy commander's head!{05 05 05}
+MSG-041-122	{#1}Right! Our unit will now clear out nearby enemies!{05 05 05}Right! We'll now sweep away the enemies around us!{05 05 05}Right! Next, scatter the enemies nearby!{05 05 05}
+MSG-041-123	{#1}Right! Our unit will now guard the government office!{05 05 05}Right! We'll now defend the government office!{05 05 05}Right! Next, guard the government office!{05 05 05}
+MSG-041-124	{#1}Right! Our unit will now go seize the government office!{05 05 05}Right! Next target: the government office!{05 05 05}Right! Next, seize the government office!{05 05 05}
+MSG-041-125	{#1}Right! Our unit will now go seize the enemy's main camp!{05 05 05}Right! Next target: the enemy camp!{05 05 05}Right! Next, seize the enemy camp!{05 05 05}
+MSG-041-126	{#1}Right! Our unit will wait here for further orders!{05 05 05}Right! We'll hold here until further orders!{05 05 05}Right! We'll wait here for the next orders!{05 05 05}
+MSG-041-127	{02 01 65}{T} fled back into the castle.{05 05 05}
+MSG-041-128	{02 01 65}{T}, who was serving as adviser, fled back into the castle.{05 05 05}

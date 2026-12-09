@@ -1,0 +1,41 @@
+# block 53: discontent reports, new officer questionnaire
+MSG-053-001	{#1}My lord, {02 03 65}{T} in {02 0B 65}{T} has been causing trouble lately. Some discontent, perhaps?{05 05 05}My lord, word is that {02 03 65}{T} in {02 0B 65}{T} has grown short-tempered lately.{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} seems irritable lately. Why not have a talk with them?{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} has taken to criticizing everything.{05 05 05}
+MSG-053-002	{#1}My lord, I haven't felt myself lately. Am I working too hard?{05 05 05}My lord, ah... No, it's nothing...{05 05 05}My lord, an ailing heart is more troublesome than an ailing body. Sigh...{05 05 05}My lord, they say discontent makes one sigh more often. Is it true? Sigh...{05 05 05}
+MSG-053-003	{#1}My lord, {02 03 65}{T} and others in {02 0B 65}{T} are complaining, I hear. Why not hold an audience?{05 05 05}
+MSG-053-004	{#1}My lord, more and more people say they feel unwell. Actually, so do I...{05 05 05}My lord, there seem to be more grumblers lately... Come to think of it, I too...{05 05 05}
+MSG-053-005	The following officers seem increasingly discontent.{05 05 05}
+MSG-053-006	{#1}My lord, {02 03 65}{T} in {02 0B 65}{T} is unwell and asks to rest this month.{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} is in low spirits and asks to rest this month.{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} keeps finding reasons to skip work.{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} asks for leave this month, giving no reason.{05 05 05}
+MSG-053-007	My lord, {02 03 65}{T} and several others in {02 0B 65}{T} have requested leave without giving a reason.{05 05 05}
+MSG-053-008	The following officers have requested leave.{05 05 05}
+MSG-053-009	{#1}My lord, {02 03 65}{T} is now our vassal, so the expedition to {02 0B 65}{T} is called off.{05 05 05}
+MSG-053-010	Now that {02 03 65}{T} serves us, I'll call off the expedition to {02 0B 65}{T}.{05 05 05}
+MSG-053-011	Which of these do you value most?{05 05 05}
+MSG-053-012	Which of these animals do you like most?{05 05 05}
+MSG-053-013	Which of these birds do you like most?{05 05 05}
+MSG-053-014	Which of these colors do you like most?{05 05 05}
+MSG-053-015	Which of these times of day do you like most?{05 05 05}
+MSG-053-016	Which of the four seasons do you like most?{05 05 05}
+MSG-053-017	Which of these sacred beasts do you like most?{05 05 05}
+MSG-053-018	Which of these do you think is the best pastime?{05 05 05}
+MSG-053-019	Which of these do you think is the most important friend?{05 05 05}
+MSG-053-020	Which of these do you think matters most?{05 05 05}
+MSG-053-021	Which of these do you think is the most important relationship?{05 05 05}
+MSG-053-022	Which of these should you rely on in your heart?{05 05 05}
+MSG-053-023	Of these deeds, which do you think is most important?{05 05 05}
+MSG-053-024	Of the stars in the heavens, which do you like most?{05 05 05}
+MSG-053-025	When opinions divide at a war council, what do you do?{05 05 05}
+MSG-053-026	Which of these must you protect?{05 05 05}
+MSG-053-027	Which of these people should you rely on to grow?{05 05 05}
+MSG-053-028	If your lord made a grave mistake, what would you do?{05 05 05}
+MSG-053-029	What do you think matters most for a diplomatic envoy?{05 05 05}
+MSG-053-030	What do you think a state needs in order to be just?{05 05 05}
+MSG-053-031	Which of these is needed to rule the realm?{05 05 05}
+MSG-053-032	For the realm's sake, which of these must not happen?{05 05 05}
+MSG-053-033	To rule the realm, which path would you follow?{05 05 05}
+MSG-053-034	Which of these is needed to rule the realm?{05 05 05}
+MSG-053-035	Which of these is needed to rule the realm?{05 05 05}
+MSG-053-036	Which troop type do you think matters most on the battlefield?{05 05 05}
+MSG-053-037	What do you think matters most on the battlefield?{05 05 05}
+MSG-053-038	Had you been born in the age of the Shang-Zhou revolution, whom would you serve?{05 05 05}
+MSG-053-039	Had you been born in the age of the Han-Chu struggle, whom would you serve?{05 05 05}
+MSG-053-040	If you could have one of the Former Han's meritorious ministers as your vassal, whom would you choose?{05 05 05}

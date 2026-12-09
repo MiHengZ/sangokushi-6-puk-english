@@ -1,0 +1,264 @@
+﻿table,japanese,english
+PROV,幽州,You
+PROV,冀州,Ji
+PROV,青州,Qing
+PROV,{G:E024}州,Bing
+PROV,徐州,Xu
+PROV,{G:E00B}州,Yan
+PROV,豫州,Yu
+PROV,司隷,Sili
+PROV,雍州,Yong
+PROV,涼州,Liang
+PROV,益州,Yi
+PROV,荊州,Jing
+PROV,揚州,Yang
+PROV,交州,Jiao
+LOC,襄平１,Xiangping 1
+LOC,北平２,Beiping 2
+LOC,薊３,Ji 3
+LOC,薊４,Ji 4
+LOC,南皮５,Nanpi 5
+LOC,南皮７,Nanpi 7
+LOC,南皮８,Nanpi 8
+LOC,{G:E02D}８,Ye 8
+LOC,{G:E02D}９,Ye 9
+LOC,{G:E02D}14,Ye 14
+LOC,平原７,Pingyuan 7
+LOC,平原８,Pingyuan 8
+LOC,北海６,Beihai 6
+LOC,北海９,Beihai 9
+LOC,北海18,Beihai 18
+LOC,晋陽１,Jinyang 1
+LOC,晋陽12,Jinyang 12
+LOC,壺関,Hu Pass
+LOC,下{G:E020}11,Xiapi 11
+LOC,下{G:E020}５,Xiapi 5
+LOC,下{G:E020}19,Xiapi 19
+LOC,小沛６,Xiaopei 6
+LOC,小沛13,Xiaopei 13
+LOC,小沛14,Xiaopei 14
+LOC,定陶,Dingtao
+LOC,陳留２,Chenliu 2
+LOC,陳留14,Chenliu 14
+LOC,許昌８,Xuchang 8
+LOC,許昌13,Xuchang 13
+LOC,{G:E018}７,Qiao 7
+LOC,{G:E018}15,Qiao 15
+LOC,{G:E018}11,Qiao 11
+LOC,汝南５,Runan 5
+LOC,汝南７,Runan 7
+LOC,汝南18,Runan 18
+LOC,河内２,Henei 2
+LOC,河内14,Henei 14
+LOC,洛陽18,Luoyang 18
+LOC,虎牢関,Hulao Gate
+LOC,函谷関,Hangu Pass
+LOC,長安４,Chang'an 4
+LOC,武関,Wu Pass
+LOC,天水12,Tianshui 12
+LOC,安定３,Anding 3
+LOC,安定12,Anding 12
+LOC,狄道,Didao
+LOC,武都16,Wudu 16
+LOC,武都17,Wudu 17
+LOC,陽平関,Yangping Pass
+LOC,梓潼１,Zitong 1
+LOC,梓潼３,Zitong 3
+LOC,成都４,Chengdu 4
+LOC,綿竹関,Mianzhu Pass
+LOC,江州２,Jiangzhou 2
+LOC,江州14,Jiangzhou 14
+LOC,江州19,Jiangzhou 19
+LOC,永安16,Yong'an 16
+LOC,永安17,Yong'an 17
+LOC,建寧16,Jianning 16
+LOC,建寧17,Jianning 17
+LOC,宛２,Wan 2
+LOC,宛８,Wan 8
+LOC,宛９,Wan 9
+LOC,新野６,Xinye 6
+LOC,襄陽２,Xiangyang 2
+LOC,襄陽14,Xiangyang 14
+LOC,江陵15,Jiangling 15
+LOC,長沙６,Changsha 6
+LOC,長沙11,Changsha 11
+LOC,長沙19,Changsha 19
+LOC,零陵５,Lingling 5
+LOC,零陵９,Lingling 9
+LOC,武陵18,Wuling 18
+LOC,武陵20,Wuling 20
+LOC,桂陽12,Guiyang 12
+LOC,桂陽14,Guiyang 14
+LOC,桂陽13,Guiyang 13
+LOC,建業６,Jianye 6
+LOC,建業７,Jianye 7
+LOC,呉11,Wu 11
+LOC,呉18,Wu 18
+LOC,呉19,Wu 19
+LOC,会稽15,Kuaiji 15
+LOC,寿春６,Shouchun 6
+LOC,寿春９,Shouchun 9
+LOC,寿春18,Shouchun 18
+LOC,廬江７,Lujiang 7
+LOC,廬江19,Lujiang 19
+LOC,柴桑11,Chaisang 11
+LOC,南海12,Nanhai 12
+LOC,南海13,Nanhai 13
+LOC,南海20,Nanhai 20
+LOC,交趾19,Jiaozhi 19
+LOC,匈奴10,Xiongnu 10
+LOC,羌族10,Qiang 10
+LOC,山越３,Shanyue 3
+LOC,南蛮20,Nanman 20
+LOC,{G:E05A}族10,Di 10
+LOC,易京,Yijing
+LOC,界橋,Jieqiao
+LOC,白馬,Baima
+LOC,官渡,Guandu
+LOC,潼関,Tong Pass
+LOC,五丈原,Wuzhang Plains
+LOC,祁山,Mt. Qi
+LOC,街亭,Jieting
+LOC,斜谷,Xie Valley
+LOC,剣閣,Jiange
+LOC,博望坡,Bowang Slope
+LOC,当陽,Dangyang
+LOC,夷陵,Yiling
+LOC,西塞山,Mt. Xisai
+LOC,赤壁,Chibi
+LOC,濡須口,Ruxukou
+LOC,合肥,Hefei
+LOC,白狼山,Mt. Bailang
+RANK,大,General-in-Chief
+RANK,驃騎,General of Agile Cavalry
+RANK,車騎,General of Chariots and Cavalry
+RANK,衛,General of the Guards
+RANK,征東,General Who Conquers the East
+RANK,征南,General Who Conquers the South
+RANK,征西,General Who Conquers the West
+RANK,征北,General Who Conquers the North
+RANK,鎮東,General Who Guards the East
+RANK,鎮南,General Who Guards the South
+RANK,鎮西,General Who Guards the West
+RANK,鎮北,General Who Guards the North
+RANK,安東,General Who Pacifies the East
+RANK,安南,General Who Pacifies the South
+RANK,安西,General Who Pacifies the West
+RANK,安北,General Who Pacifies the North
+RANK,平東,General Who Calms the East
+RANK,平南,General Who Calms the South
+RANK,平西,General Who Calms the West
+RANK,平北,General Who Calms the North
+RANK,左,General of the Left
+RANK,右,General of the Right
+RANK,前,General of the Front
+RANK,後,General of the Rear
+RANK,征虜,General Who Conquers Barbarians
+RANK,鎮軍,General Who Guards the Army
+RANK,安遠,General Who Pacifies the Distant
+RANK,輔国,General Who Supports the State
+RANK,建威,General Who Establishes Might
+RANK,建武,General Who Establishes Martial Valor
+RANK,振威,General Who Displays Might
+RANK,振武,General Who Displays Martial Valor
+RANK,奮威,General of Inspiring Might
+RANK,奮武,General of Inspiring Martial Valor
+RANK,揚威,General Who Exalts Might
+RANK,揚武,General Who Exalts Martial Valor
+RANK,盪寇,General Who Sweeps Away Bandits
+RANK,昭武,General of Brilliant Martial Valor
+RANK,昭文,General of Brilliant Letters
+RANK,討逆,General Who Attacks Rebels
+RANK,破虜,General Who Destroys Barbarians
+RANK,横江,General Who Crosses the River
+RANK,安国,General Who Pacifies the State
+RANK,軍師,Strategist General
+RANK,威東,General Who Awes the East
+RANK,威南,General Who Awes the South
+RANK,威西,General Who Awes the West
+RANK,威北,General Who Awes the North
+RANK,偏,Lieutenant General
+RANK,裨,Adjutant General
+ITEM,孫子の兵法書,Sun Tzu's Art of War
+ITEM,兵法二十四編,Twenty-Four Chapters on War
+ITEM,春秋左氏伝,Zuo Commentary
+ITEM,六韜,Six Secret Teachings
+ITEM,孟徳新書,Mengde's New Book
+ITEM,史記,Records of the Historian
+ITEM,遁甲天書,Dunjia Heavenly Book
+ITEM,太平要術の書,Book of Taiping Arts
+ITEM,太平清領道,Taiping Qingling Dao
+ITEM,青嚢書,Blue Bag Book
+ITEM,西蜀地形図,Map of Western Shu
+ITEM,平蛮指掌図,Map of the Nanman
+ITEM,赤兎馬,Red Hare
+ITEM,的盧,Dilu
+ITEM,爪黄飛電,Flying Lightning
+ITEM,絶影,Shadow Runner
+ITEM,七星宝刀,Seven Star Sword
+ITEM,倚天の剣,Heaven Reliant Sword
+ITEM,青{G:E029}の剣,Qinggang Sword
+ITEM,方天画戟,Sky Piercer
+ITEM,青龍偃月刀,Green Dragon Blade
+ITEM,蛇矛,Serpent Spear
+ITEM,鉄脊蛇矛,Iron Serpent Spear
+ITEM,雌雄一対の剣,Twin Swords
+ITEM,古錠刀,Ancient Ingot Blade
+ITEM,三尖刀,Three-Pointed Blade
+ITEM,双鉄戟,Twin Iron Halberds
+ITEM,大斧,Great Axe
+ITEM,鉄鞭,Iron Whip
+ITEM,鉄{G:E059}藜骨朶,Iron Caltrop Mace
+ITEM,流星鎚,Meteor Hammer
+ITEM,短戟,Short Halberd
+ITEM,飛刀,Throwing Knives
+ITEM,手戟,Hand Halberd
+ITEM,袖箭,Sleeve Darts
+ITEM,玉璽,Imperial Seal
+ITEM,アイテム００,Item 00
+ITEM,アイテム０１,Item 01
+ITEM,アイテム０２,Item 02
+ITEM,アイテム０３,Item 03
+ITEM,アイテム０４,Item 04
+ITEM,アイテム０５,Item 05
+ITEM,アイテム０６,Item 06
+ITEM,アイテム０７,Item 07
+ITEM,アイテム０８,Item 08
+ITEM,アイテム０９,Item 09
+ITEM,アイテム１０,Item 10
+ITEM,アイテム１１,Item 11
+ITEM,アイテム１２,Item 12
+ITEM,アイテム１３,Item 13
+ITEM,アイテム１４,Item 14
+ITEM,アイテム１５,Item 15
+ITEM,アイテム１６,Item 16
+ITEM,アイテム１７,Item 17
+ITEM,アイテム１８,Item 18
+ITEM,アイテム１９,Item 19
+ITEM,アイテム２０,Item 20
+ITEM,アイテム２１,Item 21
+ITEM,アイテム２２,Item 22
+ITEM,アイテム２３,Item 23
+ITEM,アイテム２４,Item 24
+ITEM,アイテム２５,Item 25
+ITEM,アイテム２６,Item 26
+ITEM,アイテム２７,Item 27
+ITEM,アイテム２８,Item 28
+ITEM,アイテム２９,Item 29
+ITEM,アイテム３０,Item 30
+ITEM,アイテム３１,Item 31
+ITEM,アイテム３２,Item 32
+ITEM,アイテム３３,Item 33
+ITEM,アイテム３４,Item 34
+ITEM,アイテム３５,Item 35
+ITEM,アイテム３６,Item 36
+ITEM,アイテム３７,Item 37
+ITEM,アイテム３８,Item 38
+ITEM,アイテム３９,Item 39
+ITEM,アイテム４０,Item 40
+ITEM,アイテム４１,Item 41
+ITEM,アイテム４２,Item 42
+ITEM,アイテム４３,Item 43
+EMP,霊帝,Emperor Ling
+EMP,少帝,Emperor Shao
+EMP,献帝,Emperor Xian

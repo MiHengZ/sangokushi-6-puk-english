@@ -1,0 +1,144 @@
+# block 50: duels
+MSG-050-001	{#1}What's this? Getting ready to run already?{05 05 05}Surely you're not saying that's all?{05 05 05}It seems you've picked the wrong opponent.{05 05 05}Heh, is that all the strength you have?!{05 05 05}Heh, do you see how weak you are now?!{05 05 05}I'll show you what true terror is!{05 05 05}Got you! I'll settle this in one stroke!{05 05 05}
+MSG-050-002	{#1}What? Getting ready to run already?{#2}Surely you're not saying that's all?{05 05 05}It seems you've picked the wrong opponent.{05 05 05}
+MSG-050-003	{#1}How's that! You can't dodge my blade!{05 05 05}Heh, if you're going to run, now's your chance.{05 05 05}I'm only getting started!{05 05 05}Hyaaah!!{NL}{05 05 05}This is just the beginning!{NL}{05 05 05}Die, {02 02 65}{T}!{NL}{05 05 05}
+MSG-050-004	{#1}Now it begins, now!{NL}{05 05 05}Heh, if you're going to run, now's your chance.{05 05 05}I'm only getting started!{05 05 05}This is just the beginning!{NL}{05 05 05}
+MSG-050-005	{#1}How's that? I'm just getting started.{05 05 05}What's wrong?! Surely you don't think you've won?{05 05 05}Now you've made me serious!{05 05 05}
+MSG-050-006	{#1}Well? I'm only getting started.{05 05 05}It's too soon to think you've won.{05 05 05}
+MSG-050-007	{#1}Heh, is that all...{05 05 05}That's nothing at all!{05 05 05}Heh...{NL}{05 05 05}Didn't hurt.{NL}{05 05 05}Useless.{NL}{05 05 05}Waste of effort!{NL}{05 05 05}
+MSG-050-008	{#1}This... Ngh, this will be a tough fight.{05 05 05}Ugh, you're good.{05 05 05}Ugh... skilled.{NL}{05 05 05}
+MSG-050-009	{#1}Tch, you're good. I can't hold back either.{05 05 05}Better than I expected. Then I can't let my guard down.{05 05 05}Better than I thought. But how long can you last...{05 05 05}
+MSG-050-010	{#1}As expected of {02 02 65}{T}. Not one to go down easily.{05 05 05}I see. So this is your swordsmanship.{05 05 05}
+MSG-050-011	{#1}That, right away... A bit painful.{05 05 05}Damn! Not yet, it's not over yet!{05 05 05}
+MSG-050-012	{#1}That, right away... That one hurt.{05 05 05}Damn! Not yet, it's not over yet!{05 05 05}
+MSG-050-013	{#1}Time to finish this.{05 05 05}Got you! I'll end this in one stroke!{05 05 05}With skill like that, you're no match for {02 01 65}{T}.{05 05 05}What's wrong?! Or are you up to something?{05 05 05}You're no match.{NL}{05 05 05}Is this all you've got?!{05 05 05}
+MSG-050-014	{#1}Yes, that hit!{#2}How about that!{NL}{05 05 05}Not yet!{NL}{05 05 05}How's that!{NL}{05 05 05}Come on, come on!{NL}{05 05 05}Haah!{NL}{05 05 05}Still standing?!{NL}{05 05 05}Die!{NL}{05 05 05}
+MSG-050-015	{#1}I can do this!{NL}{05 05 05}It's not over!{05 05 05}With this blow!{NL}{05 05 05}
+MSG-050-016	{#1}I can do this!{NL}{05 05 05}Not yet, not yet!{NL}{05 05 05}It's not over!{05 05 05}With this blow!{NL}{05 05 05}Heh heh.{NL}{05 05 05}
+MSG-050-017	{#1}How about that?{NL}{05 05 05}Is that all?{NL}{05 05 05}That's it?{NL}{05 05 05}
+MSG-050-018	{#1}Not yet! This isn't decided!{05 05 05}Not yet! I won't give up!{05 05 05}How's that! It's not over yet!{05 05 05}I haven't given up yet!{05 05 05}Hmph, don't think you've won with that.{05 05 05}
+MSG-050-019	{#1}Too soft! Such skill won't do.{05 05 05}Is that all...{NL}{05 05 05}Heh, come at me for real!{05 05 05}Heh, so this is all you can do.{05 05 05}Just as I thought - that's all.{05 05 05}
+MSG-050-020	{#1}Is that all?!{NL}{05 05 05}Heh heh, come at me for real.{05 05 05}
+MSG-050-021	{#1}What was that?{NL}{05 05 05}Hmm, is that all?{NL}{05 05 05}What is this?{NL}{05 05 05}
+MSG-050-022	{#1}You're good. Now the real fight begins.{05 05 05}From here on, spirit decides the outcome.{05 05 05}Ugh, I must go on the attack now...{05 05 05}Tch! Not yet!{NL}{05 05 05}Ugh, better than I thought.{05 05 05}Ngh! But...{NL}{05 05 05}I'm being pushed back?{05 05 05}Ngh! You're good.{05 05 05}Tch, you got me.{NL}{05 05 05}
+MSG-050-023	{#1}You're good! Now the real fight begins!!{05 05 05}From here on, spirit decides the outcome.{05 05 05}Ugh, time to go on the attack...{05 05 05}Tch! Not yet!{NL}{05 05 05}Ugh, better than I thought.{05 05 05}Ngh! But...{NL}{05 05 05}I'm being pushed back...{05 05 05}Ngh! You're good.{05 05 05}Tch, you got me.{05 05 05}
+MSG-050-024	{#1}What strength! But not yet - it's not over!{05 05 05}Damn, I can't even dodge...{05 05 05}Damn, I-I'm cornered!{05 05 05}F...fast!{NL}{05 05 05}Ugh, truly strong.{05 05 05}
+MSG-050-025	{#1}Heh, it's over. How disappointing.{05 05 05}Heh, you're finished.{05 05 05}How's that!! It seems this is the end.{05 05 05}
+MSG-050-026	{#1}Stubborn!{NL}{05 05 05}Hyah, how about that!{05 05 05}Still not down?{05 05 05}Tch, still standing?{05 05 05}
+MSG-050-027	{#1}But at this rate...{05 05 05}I'll have to settle for a draw...{05 05 05}Not yeeet!{NL}{05 05 05}
+MSG-050-028	{#1}Persistent!{NL}{05 05 05}Ngh, you won't escape.{05 05 05}T-to the very end...{NL}{05 05 05}
+MSG-050-029	{#1}Ugh, that blow was harsh.{05 05 05}B-but I can't lose...{05 05 05}Me, in a place like this!{05 05 05}
+MSG-050-030	{#1}Ugh...{NL}{05 05 05}Damn, c-can't I do anything?{05 05 05}Tch!{NL}{05 05 05}
+MSG-050-031	{#1}Ugh... I won't run. I'll have your head without fail.{05 05 05}Heh, to die here would be my wish.{05 05 05}Not yet! I'll stake it all on one last blow!{05 05 05}I won't retreat. I'll take you with me!{05 05 05}It's not over. I'll land as many blows on you as I can!{05 05 05}
+MSG-050-032	{#1}Not yet! I'll stake it all on one last blow!{05 05 05}I won't retreat. I'll take you with me!{05 05 05}It's not over. I'll land as many blows on you as I can!{05 05 05}
+MSG-050-033	{#1}Tch, this was too much after all.{05 05 05}B-bad...{NL}{05 05 05}Impossible, like this...{NL}{05 05 05}Tch, it's tough after all.{05 05 05}Ugh, I can't hold out.{05 05 05}
+MSG-050-034	{#1}Can you dodge my {02 2B 65}{T}?{#2}You can't dodge this! Take it!!{05 05 05}Can you keep up with this?{05 05 05}You can't block this! Here I come!!{05 05 05}You can't evade this! Hyaaah!{05 05 05}Come on, how about this!{05 05 05}
+MSG-050-035	{#1}Ugh! You've scarred my face!!{#2}Ugh, a wound like this!!{05 05 05}Damn! M-my arm...{05 05 05}Ngh, careless. But this wound is nothing!!{05 05 05}Ugh, but one arm is enough for you!!{05 05 05}
+MSG-050-036	{#1}Ugh, a wound like this!!{05 05 05}Damn! M-my arm...{05 05 05}Ugh, careless. But this wound is nothing!!{05 05 05}
+MSG-050-037	{#1}Ugh, a fatal wound...{05 05 05}Damn! To think it would be fatal...{05 05 05}
+MSG-050-038	{#1}Hyaaaah!{NL}{05 05 05}Raaaah!{NL}{05 05 05}Take this!{NL}{05 05 05}Die!{NL}{05 05 05}Haaaah!{NL}{05 05 05}Yeeeah!{NL}{05 05 05}An opening!{NL}{05 05 05}
+MSG-050-039	{#1}Take this!{NL}{05 05 05}Got you!{NL}{05 05 05}Here I come!{NL}{05 05 05}There!{NL}{05 05 05}An opening!{NL}{05 05 05}
+MSG-050-040	{#1}Out of my way, brat!{#2}Out of my way, thief!!{#3}Out of my way, worm!{#4}Out of my way, cur!!{05 05 05}Out of my way, scum!!{05 05 05}
+MSG-050-041	{#1}Out of my way, girl!!{05 05 05}Out of my way, vixen!!{05 05 05}
+MSG-050-042	{#1}Eek!{NL}{#2}Whoa!{NL}{05 05 05}Gah!{NL}{05 05 05}
+MSG-050-043	{#1}Heh! The weakest dogs bark loudest.{05 05 05}Hmph, what nonsense.{NL}{05 05 05}Hmph! Do you think that will scare me?{05 05 05}Heh, howling suits you!{05 05 05}Tch, your voice at least is impressive.{05 05 05}Hmph, I'll soon stop your boasting.{05 05 05}Shut up! I'll silence you soon!!{05 05 05}
+MSG-050-044	{#1}Hmph! Do you think that will scare me?{05 05 05}
+MSG-050-045	{#1}What's that?{NL}{05 05 05}Hah, what are you saying?{NL}{05 05 05}
+MSG-050-046	{#1*} - let me show you another way to use it.{#2}I'll capture you without even using a weapon!{05 05 05}I'll capture you!{NL}{05 05 05}I'll capture you with ease.{05 05 05}I'll knock you off your horse!{05 05 05}I'll take you alive!{05 05 05}
+MSG-050-047	{#1}For the likes of you, I don't need a weapon.{05 05 05}I'll capture you with ease.{05 05 05}
+MSG-050-048	{#1}For someone like you, I don't need a weapon.{05 05 05}I'll capture you with ease.{05 05 05}
+MSG-050-049	{#1}Heh... I'm not that slow.{#2}Capture me?! Don't underestimate me!!{#3}Fool!! A waste of effort.{05 05 05}Heh, for your own sake, don't think of capturing me.{05 05 05}Don't mock me!!{NL}{05 05 05}You think you can capture me? You underestimate me.{05 05 05}Thinking like that, you'll never beat me.{05 05 05}Curse you! You mock me!{05 05 05}
+MSG-050-050	{#1}No way!{NL}{#2}What!{NL}{05 05 05}Whoa!{NL}{05 05 05}
+MSG-050-051	{#1}Can you dodge my {02 2B 65}{T}?{#2}Take this!{NL}{05 05 05}Can you dodge my {02 2B 65}{T}?{#3*} - can you dodge this?{05 05 05}
+MSG-050-052	{#1}C-coward!{NL}{05 05 05}Damn!! You were hiding that?!{05 05 05}What! Where were you hiding that?!!!{05 05 05}
+MSG-050-053	{#1}You thought that would work on me?!{05 05 05}Clever, but useless.{05 05 05}Hmph, cheeky.{05 05 05}
+MSG-050-054	{#1}Tch, such sneaky tricks! Fight fair!{05 05 05}Tch, dirty tricks!{05 05 05}
+MSG-050-055	{#1}You thought that would work on me?!{05 05 05}Clever, but useless.{05 05 05}
+MSG-050-056	{#1}What? Something's odd. Fleeing too easily.{#2}Strange... Fleeing too easily.{#3*}, stop the bad acting. You can still fight.{#4}Hm, that retreat... Something's up.{05 05 05}Odd... Too soon to flee.{05 05 05}Heh, did you think {02 01 65}{T} couldn't see through such a trick?{#5*} is plotting something.{05 05 05}Stop wasting effort. You can still fight.{05 05 05}
+MSG-050-057	{#1}Damn, then I'll cut you down no matter what!!{#2}Tch, you saw through it. Then no more tricks. Here I come!{05 05 05}Tch! Calmer than I thought.{05 05 05}Damn, I underestimated you. Then I'll beat you with my own hands.{05 05 05}I meant to take you alive, but it seems you want to die.{05 05 05}Oh, you saw through my plan... Interesting! Come on!{05 05 05}Tch, good. Then I'll cut you down with my own hands.{05 05 05}
+MSG-050-058	{#1}Heh heh, foolish. Now, men! Seize them!{05 05 05}Fool! You fell for it! Now, men, seize them!{05 05 05}
+MSG-050-059	Damn! You tricked me, {#1}
+MSG-050-060	Well done, men.{05 05 05}
+MSG-050-061	Phew... close. But it seems there weren't enough ambushers to catch {02 01 65}{T}.{05 05 05}
+MSG-050-062	Tch, to think I'd let them escape... I underestimated them.{05 05 05}
+MSG-050-063	{#1*}! Listen to me!!{#2*}, stop this pointless fight and listen to me!!{#3*}, clean out your ears and listen well!!{05 05 05}
+MSG-050-064	{#1}Rebel who torments the people for your own ambition! Have you no shame?!{#2*} - what good is serving them? Lay down your arms.{#3*}'s war has no just cause! If you have any sense, lay down your arms and withdraw.{#4*}! Lay down your arms. No more pointless fighting.{#5*} acts only for their own ambition - what does fighting for them mean?!{05 05 05}Does someone of your caliber truly find meaning in fighting under {02 05 65}{T}?!{05 05 05}
+MSG-050-065	We fight for the Han, unlike {02 05 65}{T}, who fights for ambition. You must feel it too.{05 05 05}
+MSG-050-066	{#1}Hmph! It can't be helped. I'll withdraw for now.{#2}Tch, no choice. I'll fall back for now.{05 05 05}Ugh, I'll fall back for now.{05 05 05}Ugh, {02 02 65}{T}! This fight is postponed!!{05 05 05}
+MSG-050-067	..........{05 05 05}
+MSG-050-068	Don't throw your life away, {#1}
+MSG-050-069	{#1}Understood. I will live and work for Lord {02 02 65}{T}.{05 05 05}Very well, {02 02 65}{T}. Take me to {02 05 65}{T}.{05 05 05}
+MSG-050-070	{#1}Impressive. Use that strength for me.{05 05 05}Impressive, {02 02 65}{T}. Use that strength for Lord {02 03 65}{T}.{05 05 05}
+MSG-050-071	{#1}Hmph, what drivel. You won't win me over that easily.{05 05 05}Heh, don't make me laugh. Come on!{05 05 05}Silence! I won't listen!!{05 05 05}Shut up! I'll silence you soon!{05 05 05}What are you babbling? Rather than talk, become rust on my blade!{05 05 05}
+MSG-050-072	{#1}Better than I thought. Wasted on {02 05 65}{T}.{#2*}! Quite good!{05 05 05}Skilled as the rumors say. {02 02 65}{T}'s arm hasn't weakened, it seems...{05 05 05}Fierce spirit. But it's useless now...{05 05 05}A splendid sight, {02 02 65}{T}! But to me it looks hollow...{05 05 05}
+MSG-050-073	{#1*}! Quite good!{05 05 05}Skilled as the rumors say. {02 02 65}{T}'s arm hasn't weakened, it seems...{05 05 05}
+MSG-050-074	{#1}Bluffing? You should just accept defeat.{05 05 05}Hmph! Is that all you have to say?{05 05 05}Hah, too late now! Instead of talking back, worry about yourself.{05 05 05}Nonsense! If you want to surrender, now's the time.{05 05 05}Heh, {02 02 65}{T}! What do you want to say?{05 05 05}
+MSG-050-075	{#1}Heh, {02 0B 65}{T} has fallen to our army. What are you doing here?{#2*}, {02 0B 65}{T} has fallen. You have no castle to return to!{#3*} is in our hands, yet you still fight?{05 05 05}
+MSG-050-076	What!{NL}{05 05 05}
+MSG-050-077	So you didn't know. But it's too late. Surrender quietly.{05 05 05}
+MSG-050-078	Damn! Curse you, {02 02 65}{T}! I'll leave your head on your shoulders for now!{05 05 05}
+MSG-050-079	{#1}Heh, enough nonsense. Become rust on my blade.{05 05 05}Hmph! Did you think {02 01 65}{T} would be fooled by such rumors?{05 05 05}Saying that because you can't win? I'll finish this quickly. Come!{05 05 05}
+MSG-050-080	{#1}Heh, enough nonsense. Become rust on my blade.{05 05 05}Hmph! {02 01 65}{T} won't be fooled by such rumors. Here I come!!{05 05 05}Stop such obvious lies! I'll shut your mouth.{05 05 05}
+MSG-050-081	{#1}I'll stake everything on this blow!!!{05 05 05}Take this blow with all my strength!!{05 05 05}One blow - I'll end it in one!{05 05 05}I'll finish you with one blow! Die!!{05 05 05}I'll end it with this swing! Die!!{05 05 05}I'll send you to the next world in one blow! Raaaaah!{05 05 05}
+MSG-050-082	{#1}I'll stake everything on this blow!!!{05 05 05}Take this blow with all my strength!!{05 05 05}One blow - I'll end it in one!{05 05 05}I'll finish you with one blow! Die!!{05 05 05}
+MSG-050-083	I'll cut you in two with one swing!!{05 05 05}
+MSG-050-084	{#1}One thrust for you!!{05 05 05}I'll skewer you in one blow.{05 05 05}
+MSG-050-085	I'll crack your skull in one blow.{05 05 05}
+MSG-050-086	{#1}Too soft, too soft.{NL}{05 05 05}Is that all...{NL}{05 05 05}Not so fast.{NL}{05 05 05}
+MSG-050-087	{#1}Tch, we struck together!!{05 05 05}So we aimed the same way.{05 05 05}We both aimed for it.{NL}{05 05 05}
+MSG-050-088	{#1}Ugh, so it seems.{05 05 05}Heh, so it seems.{05 05 05}
+MSG-050-089	{#1}Circle around here...{NL}{05 05 05}Take this!{NL}{05 05 05}Here!{NL}{05 05 05}Hyaah!{NL}{05 05 05}An opening! I'll skewer your flank!{05 05 05}
+MSG-050-090	{#1}Here...{NL}{05 05 05}Take this...{NL}{05 05 05}Circle around here...{NL}{05 05 05}Your flank is open! There!!{05 05 05}
+MSG-050-091	{#1}Heh, too bad.{05 05 05}Wrong!{NL}{05 05 05}Close, close.{NL}{05 05 05}Phew, so that was the aim...{05 05 05}
+MSG-050-092	{#1}Now! I've waited for this moment!!{05 05 05}I've already read your attack!!{05 05 05}I saw through your plan long ago.{05 05 05}Now! This is the moment!!{05 05 05}Now! Hyaaah!!{05 05 05}
+MSG-050-093	{#1}Damn it!{NL}{#2}Ngh... careless.{NL}{#3}Tch!{NL}{05 05 05}Ugh!{NL}{05 05 05}Damn.{NL}{05 05 05}Nnngh!{NL}{05 05 05}Here of all places...{NL}{05 05 05}Bad!{NL}{05 05 05}Damn!{NL}{05 05 05}Ugh.{NL}{05 05 05}Guh.{NL}{05 05 05}What, me...?{05 05 05}
+MSG-050-094	{#1}Ugh...{NL}{05 05 05}Tch!{NL}{05 05 05}Damn.{NL}{05 05 05}Nnngh!{NL}{05 05 05}Here of all places...{NL}{05 05 05}Bad!{NL}{05 05 05}Damn!{NL}{05 05 05}Tch.{NL}{05 05 05}Ugh, how could I...{05 05 05}Ow!{NL}{05 05 05}
+MSG-050-095	{#1}Whoever stands before {02 01 65}{T} will be cut down!{05 05 05}I'll give you something to take to the grave.{05 05 05}You've been fun. But this is the end.{05 05 05}Heaven! Grant me strength! I stake it all on this technique!{05 05 05}To make me use this technique...{05 05 05}Be proud you made me serious.{05 05 05}It's your fault for angering me!!{05 05 05}To push me this far!!{05 05 05}I'll stop your boasting.{05 05 05}I'll at least build you a grave.{#2*}! Curse your misfortune in the next world.{05 05 05}
+MSG-050-096	{#1}Whoever stands before {02 01 65}{T} will be cut down!{05 05 05}I'll give you something to take to the grave.{05 05 05}You've been fun. But this is the end.{05 05 05}Heaven! Grant me strength! I stake it all on this technique!{05 05 05}To make me use this technique...{05 05 05}
+MSG-050-097	{#1}Whoever stands before {02 01 65}{T} will be cut down!{05 05 05}You've been fun. But this is the end.{05 05 05}Heaven! Grant me strength! I stake it all on this technique!{05 05 05}To make me use this technique...{05 05 05}Be proud you made me serious.{05 05 05}It's your fault for angering me!!{05 05 05}To push me this far!!{05 05 05}I'll stop your boasting.{05 05 05}
+MSG-050-098	{#1}Whoever stands before {02 01 65}{T} will be cut down!{05 05 05}You've been fun. But this is the end.{05 05 05}Heaven! Grant me strength! I stake it all on this technique!{05 05 05}To make me use this technique...{05 05 05}Be proud you made me serious.{05 05 05}It's your fault for angering me!!{05 05 05}To push me this far!!{05 05 05}I'll stop your boasting.{05 05 05}
+MSG-050-099	{#1}I devised this for this very day! Here I come!{#2*}! You'll regret this! Here I come!{05 05 05}Come on! {02 02 65}{T}! Haaaah!{#3*}! Prepare yourself!! Nuooooh! Die!{05 05 05}Take thiiis! Uoooooh!!!{05 05 05}Die!! {02 02 65}{T}! Haaaah!{05 05 05}
+MSG-050-100	{#1}I devised this for this very day! Here I come!{#2*}! You'll regret this! Here I come!{05 05 05}Come on! {02 02 65}{T}! Haaaah!{#3*}! Prepare yourself!! Nuooooh!{05 05 05}Take thiiis! Uoooooh!!!{05 05 05}
+MSG-050-101	{#1}I devised this for this very day! Here I come - finishing blow!{#2*}! You'll regret this! Here I come!{05 05 05}Come on! {02 02 65}{T}! Haaaah!{#3*}! Prepare yourself!! Yaaaah!{05 05 05}
+MSG-050-102	{#1}Mountain-Toppling Dragon Claw!!{NL}{#2}Azure Dragon Rock Cleaver!!{NL}{#3}Tiger Wheel Shattering Assault!!{NL}{#4}Divine Spear Meteor Strike!!{NL}{#5}Peach Blossom Flash Dance!!{NL}{#6}Heaven-Defying Skull Blade!!{NL}{#7}Fierce Spear Azure Dragon!!{NL}{#8}Pierce! Leap! Sever!!{NL}{#9}Mighty Iron Mountain!!{NL}{#10}Evil Bringer's Frenzy!!{NL}{#11}Seven Star Divine Flash!!{NL}{#12}Cauldron Crusher!!{NL}{#13}Mighty Axe Whirlwind!!{NL}{#14}Swift Arrow World Breaker!!{NL}{#15}Void-Rending Slash!{NL}{#16}True Demon's Wail!!{NL}{#17}Explosive Burst!!{NL}{#18}Butterfly Mountain Thrust!!{NL}{#19}Soaring Spear Fang Flash!!{NL}{#20}Twin Shattering Jaws!!{NL}{#21}Halberd Crimson Dust Strike!!{NL}{#22}Tiger Claw Whirlwind!!{NL}{#23}True Black Shark of the Sea!!{NL}{#24}Secret Blade Flash!!{NL}{#25}Piercing Fork Assault!!{NL}{05 05 05}True Peerless Frenzy!!{NL}{05 05 05}Heaven's Cross Slash!!{NL}{05 05 05}Hell Dragon Breaker!!{NL}{05 05 05}
+MSG-050-103	{#1}Hyaaaah!{NL}{05 05 05}Deyaaah!{NL}{05 05 05}Taaaah!{NL}{05 05 05}Raaaaah!{NL}{05 05 05}Yaaaah!{NL}{05 05 05}Duryaaah!{NL}{05 05 05}
+MSG-050-104	{#1}Can you dodge my arrow?{05 05 05}Got you!{NL}{05 05 05}Now!{NL}{05 05 05}One arrow will do for you.{05 05 05}I'll put an arrow through your head.{05 05 05}Here's my greeting! Take this!{05 05 05}
+MSG-050-105	{#1}You fell for it! Dodge this!{05 05 05}Chasing me so cockily... Take this!{05 05 05}Fool, you fell for it! Take this arrow!{05 05 05}Heh, did you really think I was withdrawing?!{05 05 05}
+MSG-050-106	{#1}Heh, did you really think I was retreating?!{05 05 05}Fool! Your fault for being fooled!!{05 05 05}
+MSG-050-107	{#1}You fell for it! Dodge this!{05 05 05}Chasing me so cockily... Take this!{05 05 05}Got you. You're arrow fodder.{05 05 05}
+MSG-050-108	{#1}As if I couldn't dodge such an arrow.{05 05 05}An arrow like that won't hit me!{05 05 05}Don't mock me! Did you think an arrow like that could beat me?!{05 05 05}Did you think such a feeble arrow would hit me?!{05 05 05}
+MSG-050-109	{#1}Don't mock me! You think an arrow like that can beat me?{#2}I'm not slow enough to be hit by that!{05 05 05}An arrow like that won't hit me!{05 05 05}
+MSG-050-110	{#1}Ugh, this is going nowhere, {02 02 65}{T}. We'll settle this someday...{05 05 05}Tch, the retreat gong. {02 02 65}{T}, I'll withdraw today, but we'll fight again!{05 05 05}Ugh, withdraw? Orders are orders. We'll settle this another day.{05 05 05}
+MSG-050-111	{#1}Ugh, this is going nowhere, {02 02 65}{T}. We'll settle this someday...{05 05 05}Tch, the retreat gong. {02 02 65}{T}, I'll withdraw today, but we'll fight again!{05 05 05}Ugh, withdraw? Orders are orders. We'll settle this another day.{05 05 05}
+MSG-050-112	{#1}Ugh, out of time... This fight is a draw.{05 05 05}Tch, I couldn't finish the likes of you... A draw, sadly.{05 05 05}Ugh, that's all? It seems this won't be settled easily.{05 05 05}
+MSG-050-113	{#1}Very well. Then I'll withdraw.{05 05 05}Agreed. Anytime.{05 05 05}I'd like that too. But next time, without fail...{05 05 05}
+MSG-050-114	{#1}Very well, I'll withdraw for now.{05 05 05}Agreed. Anytime.{05 05 05}Heh, {02 02 65}{T}, you got lucky.{05 05 05}
+MSG-050-115	{#1}A draw... It can't be helped.{05 05 05}Hmm, so be it.{05 05 05}So it seems. I'll quietly withdraw.{05 05 05}
+MSG-050-116	{#1}Well done, for an enemy. But next time won't go so well.{05 05 05}I'll settle this another day! Remember that!{05 05 05}Tch, I'm no match. {02 02 65}{T}! I'll leave your head on for now!{05 05 05}Ugh, what have I done... I'll fall back for now.{05 05 05}Th-this is my limit... Wiser to withdraw.{05 05 05}Ngh! Bad!! The odds are against me. Sadly, I must retreat.{05 05 05}Ugh, I'll fall back for now. {02 02 65}{T}, this fight is postponed!!{05 05 05}Galling, but the tide is against me... Time to withdraw.{05 05 05}
+MSG-050-117	{#1}Th-this is my limit... Wiser to withdraw.{05 05 05}Ngh! Bad!! The odds are against me. Sadly, I must retreat.{05 05 05}Ugh, I'll fall back for now. {02 02 65}{T}, this fight is postponed!!{05 05 05}Galling, but the tide is against me... Time to withdraw.{05 05 05}
+MSG-050-118	{#1}Well done, for an enemy. But next time won't go so well. Go, {#2}I'll settle this another day! Remember that! Go, {#3}Ugh, what have I done... I'll fall back for now. Please, {#4}Th-this is my limit... Wiser to withdraw. Please, {#5}Ugh, I'll fall back. {02 02 65}{T}, this fight is postponed! Go, {#6}Galling, but the tide is against me... Time to withdraw. Please, {#7}
+MSG-050-119	{#1}Well done, for an enemy. But next time won't go so well. Go, {#2}Th-this is my limit... Wiser to withdraw. Please, {#3}Ugh, I'll fall back. {02 02 65}{T}, this fight is postponed! Go, {#4}Galling, but the tide is against me... Time to withdraw. Please, {#5}
+MSG-050-120	Tch, with that wound you can't fight on. We'll settle this another day.{05 05 05}
+MSG-050-121	{#1}That was close.{NL}{05 05 05}I'll avenge this humiliation...{NL}{05 05 05}I'll wash away this shame.{05 05 05}
+MSG-050-122	{#1}Coward! Running away is cowardly!{05 05 05}Heh, fleeing before the enemy? I won't allow it!{05 05 05}Heh, all talk. But I won't just let you go.{05 05 05}What! Running away? Pathetic. I'll finish you!!{05 05 05}You turn your back on me? I won't let you escape!{05 05 05}Tch, you gutless wretch! You won't escape so easily!{05 05 05}If you'll run, don't come out at all! That softness will cost you your life!!{05 05 05}You won't escape after I've cornered you! Wait, {#2}
+MSG-050-123	{#1}Coward! Running away is cowardly! Go, {#2}Heh, fleeing before the enemy? I won't allow it. Go, {#3}What, running away? Pathetic. I'll finish you!!{05 05 05}You turn your back on me? I won't let you escape! Go, {#4}Tch, you gutless wretch! You won't escape so easily! Please, {#5}I've cornered you - you won't escape! Please, {#6}
+MSG-050-124	{#1}I have no time to deal with {02 02 65}{T} now.{05 05 05}I'll let you off for today.{05 05 05}
+MSG-050-125	{#1}Ugh, the one that got away is a big one...{#2}Damn, so close!{05 05 05}Tch! They got away...{05 05 05}Damn! Just one step away.{05 05 05}I let them slip... Careless.{05 05 05}
+MSG-050-126	That's {02 2A 65}{T} for you. I can't catch that horse.{05 05 05}
+MSG-050-127	{#1}Nnngh... In a place like this...{05 05 05}If I die on the battlefield, I have no regrets... perhaps.{05 05 05}Ugh... I was careless.{NL}{05 05 05}C...careless.{NL}{05 05 05}To think... like this...{05 05 05}
+MSG-050-128	...Brother... forgive me.{NL}{05 05 05}
+MSG-050-129	Guan Yu... Zhang Fei... forgive me.{NL}{05 05 05}
+MSG-050-130	Slain by the likes of you... Gah!{05 05 05}
+MSG-050-131	{#1}Nnngh... In a place like this...{05 05 05}Ugh... I was careless.{NL}{05 05 05}C...careless.{NL}{05 05 05}To think... like this...{05 05 05}
+MSG-050-132	{#1}I can see how this battle ends!{05 05 05}I've captured the enemy general {02 02 65}{T}!!{05 05 05}Men! I've captured the enemy general {02 02 65}{T}!{05 05 05}Now, men! Seize them!!{05 05 05}The strong win... That is the way of the world...{05 05 05}I, {02 01 65}{T}, have captured the enemy general {02 02 65}{T}!{05 05 05}
+MSG-050-133	{#1}Isn't there anyone tougher?!{05 05 05}Heh, I'll take you on as often as you like.{05 05 05}No hard feelings. You just picked the wrong opponent.{05 05 05}
+MSG-050-134	{#1}I have slain the enemy general {02 02 65}{T}!!!{05 05 05}I, {02 01 65}{T}, have slain the enemy general {02 02 65}{T}!{05 05 05}
+MSG-050-135	{#1}Heh, is that all...{05 05 05}Hmph, not worth the trouble.{05 05 05}Sorry... but such is the way of a chaotic age.{05 05 05}
+MSG-050-136	{#1}Heh, is that all...{05 05 05}Hmph, not worth the trouble.{05 05 05}Heh, no contest after all.{05 05 05}
+MSG-050-137	{#1}...That was a hard fight.{NL}{#2*}... A tough opponent.{#3*}... Someone I never want to fight again.{05 05 05}Without that blow, who knows how it would have gone.{05 05 05}
+MSG-050-138	{#1}I won't let you escape! Die!!{05 05 05}Call it cowardly if you like, I'll finish you! Take this!{05 05 05}A sore loser, eh? Very well, this arrow will finish you.{05 05 05}
+MSG-050-139	{#1}I won't let you escape!{05 05 05}Call it cowardly if you like, I'll finish you! Take this!{05 05 05}A sore loser? Very well, this arrow will finish you.{05 05 05}
+MSG-050-140	S...so bitter...{NL}{05 05 05}
+MSG-050-141	{#1}Wh-whoa, my horse!!{05 05 05}Wh-what, my horse!!{05 05 05}Damn!! My horse!!{05 05 05}
+MSG-050-142	{#1}Wh-whoa, {02 29 65}{T}!!{05 05 05}Wh-what, {02 29 65}{T}!!{05 05 05}Damn!! {02 29 65}{T}!!{05 05 05}
+MSG-050-143	{02 01 65}{T} has learned "%s".{05 05 05}

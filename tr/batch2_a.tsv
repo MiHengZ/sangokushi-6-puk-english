@@ -1,0 +1,321 @@
+－－	--
+ERROR!! [delete]は DestroyWindowを呼んでからにしましょう!!	ERROR!! Call DestroyWindow before [delete]!!
+太守	Prefect
+一般	Officer
+現役	Active
+在野	Free
+未発見	Undiscovered
+待機	Standby
+捕虜	Captive
+死亡	Dead
+捜索	Searching
+なし	None
+開発	Farming
+商業	Commerce
+治安	Order
+諜報	Espionage
+歩兵	Infantry
+騎兵	Cavalry
+山岳兵	Mountain
+水軍兵	Navy
+蛮族兵	Tribal
+鉄騎兵	Armored Cav.
+山越兵	Shanyue
+王佐	Royal Aide
+大義	Righteousness
+才幹	Talent
+覇権	Hegemony
+征服	Conquest
+出世	Advancement
+割拠	Independence
+維持	Preservation
+安全	Safety
+義侠	Chivalry
+隠遁	Seclusion
+神童	Prodigy
+麒麟児	Qilin Child
+通常	Normal
+早熟	Early Bloomer
+晩成	Late Bloomer
+兵法	Tactics
+内務	Administration
+交渉	Negotiation
+武勇	Valor
+都督	Viceroy
+良好	Good
+軽症	Ill
+重症	Critical
+－－－	---
+%s将軍	%s General
+(傑士:%s)	(Hero: %s)
+番号	No.
+名前	Name
+字	Style
+身分	Status
+状態	Status
+登場年	Debut
+誕生年	Born
+年齢	Age
+統率	LDR
+武力	WAR
+知力	INT
+政治	POL
+魅力	CHR
+忠誠	LOY
+仕官	Svc
+仕官埋伏	Svc (Infiltr.)
+血縁	Relatives
+親武将	Parent
+内務経験	Dom. Exp.
+軍務経験	Mil. Exp.
+従事	Task
+将軍位	Gen. Rank
+気力	VIG
+相性	Compat.
+不満度	Discontent
+夢	Dream
+埋伏期間	Infiltr. Time
+捕虜期間	Captive Time
+索敵期間	Search Time
+所在	Location
+所属	Force
+所属埋伏	Force (Infiltr.)
+所属索敵	Force (Search)
+軍団	Corps
+嫌いな武将	Disliked
+登場都市	Debut City
+次の武将	Next Officer
+義理	Duty
+野望	Ambition
+冷静	Composure
+勇猛	Bravery
+主戦	Hawkishness
+異民族	Tribe
+性別	Gender
+派閥	Faction
+健康	Health
+成長	Growth
+寿命	Lifespan
+謀反	Rebellion
+褒美	Reward
+長期	Long
+未行動	Ready
+配下	Under
+埋伏	Infiltrating
+出陣	Sortie
+索敵	Scouting
+修行	Training
+大喝	Roar
+生捕	Capture
+誘引	Lure
+交替	Switch
+説得	Persuade
+虚報	Bluff
+一撃	Deathblow
+側面	Flank
+必殺	Special
+先弓	1st Arrow
+偽退	Feint
+暗器	Hidden
+列伝1	Bio 1
+列伝2	Bio 2
+兵士最大	Max Troops
+ｱｲﾃﾑ	Items
+親分武将	Leader
+能力	Abilities
+作戦	Tactics
+その他	Other
+武将選択	Select Officer
+列伝はありません	No biography
+官爵データに群雄が入っていません	Title data contains no ruler
+官爵が重複しています	Duplicate title
+%8sが兵法がないのに誘引を持ってる	%8s has Lure without Tactics
+%8sが交渉がないのに説得を持ってる	%8s has Persuade without Negotiation
+%8sが諜報がないのに虚報を持ってる	%8s has Bluff without Espionage
+%8sが勇猛がないのに大喝を持ってる	%8s has Roar without Bravery
+%8sが勇猛がないのに必殺を持ってる	%8s has Special without Bravery
+%8sが都督がないのに交替を持ってる	%8s has Switch without Viceroy
+%8sが武器（暗器）がないのに暗器を持ってる	%8s has Hidden Weapon tactic without the item
+%8sが暗器を持っているのに作戦「暗器」を持っていない	%8s has the item but not the Hidden Weapon tactic
+%s様　あなたの番です	Lord %s, it is your turn
+武将はいません	No officers
+武将情報	Officer Info
+群雄武将情報	Ruler's Officers
+都市武将情報	City Officers
+軍団はありません	No corps
+軍団情報	Corps Info
+群雄がいません	No rulers
+群雄情報	Ruler Info
+都市がありません	No cities
+都市情報	City Info
+ｱｲﾃﾑがありません	No items
+アイテム情報	Item Info
+将軍がありません	No generals
+将軍情報	General Info
+官爵がありません	No titles
+官爵情報	Title Info
+傑士回顧録	Heroes' Memoirs
+異民族以外で都市がなかったため、本拠を[%s]に設定した	No non-tribal city found; base set to [%s]
+金 : %d	Gold : %d
+兵糧 : %d	Food : %d
+金	Gold
+兵糧	Food
+官爵	Title
+同盟	Alliance
+進物	Gift
+勧告	Demand
+従属勧告	Demand Vassalage
+CEventAnimeDlg2::OnInitDialog() 初期化に失敗しています	CEventAnimeDlg2::OnInitDialog() initialization failed
+初期の名前	Initial name
+初期メッセージ	Initial message
+アニメーションファイルの読み込みに失敗	Failed to load the animation file
+読み込みサイズが不正	Invalid read size
+名前HIDE	Name HIDE
+人徳	Virtue
+少帝	Emperor Shao
+献帝	Emperor Xian
+霊帝	Emperor Ling
+使者	Envoy
+武将	Officer
+兵士	Soldier
+貂蝉	Diaochan
+共同	Joint Attack
+破棄	Break Alliance
+書状を取り上げますか	Will you accept the letter?
+捕虜 敵対度で拒否(%u) < 80	Captive: refused by hostility (%u) < 80
+捕虜 敵対君主で拒否	Captive: refused, hostile ruler
+捕虜　敵対君主と同盟で拒否	Captive: refused, allied with a hostile ruler
+捕虜　夢と条件なしで拒否	Captive: refused, dream and no terms
+・・・ 	... 
+ヒープの作成に失敗しました	Failed to create the heap
+メッセージデータの初期化に失敗しました	Failed to initialize the message data
+「シナリオデータ」	"Scenario data"
+違うシナリオデータをロードしました\n処理を中止します	Different scenario data was loaded.\nAborting.
+「マップデータ」	"Map data"
+「登録武将データ」	"Registered officer data"
+「登録アイテムデータ」	"Registered item data"
+「セーブデータ」	"Save data"
+「ロードデータ」	"Load data"
+データのロードに失敗しました。初期設定に戻ります。	Failed to load the data. Returning to setup.
+保存しました	Saved
+すでに登録されていた！！	Already registered!!
+ユーザーになれる群雄がいません	There is no ruler the player can take
+これ以上ユーザーは設定できません	No more players can be set
+成功しました	Succeeded
+キャンセルしました	Cancelled
+読み込みに失敗しました	Failed to read
+書き込みに失敗しました	Failed to write
+存在しません	Does not exist
+ 作成に失敗しました。\n空き容量を確認してください。\n(WindowsNTをご使用の方はﾌｫﾙﾀﾞの\nｱｸｾｽ権等をご確認ください)	 could not be created.\nPlease check the free disk space.\n(On Windows NT, also check the folder\naccess rights.)
+メモリが足りません\n(ゲーム単体での動作を推奨しています)	Not enough memory.\n(Running the game alone is recommended.)
+データにエラーが見つかりました	An error was found in the data
+未定義のバージョン情報です。読み込みできません	Unknown version information. Cannot load.
+原因不明のエラーが発生しました	An unknown error occurred
+調査不可能のエラーが発生しました	An error that cannot be diagnosed occurred
+%sは%d年%d月中国全土を統一した	%s unified all of China in the year %d, month %d
+ムービーの再生に失敗しました	Failed to play the movie
+軍団長	Commander
+参軍	Staff
+種類	Type
+出陣都市	From
+遠征先	Target
+総兵数	Troops
+軍団選択	Select Corps
+要請を受諾する(&Y)	Accept the Request (&Y)
+要請を拒否する(&N)	Refuse the Request (&N)
+共同軍を派遣する(&Y)	Send a Joint Army (&Y)
+派遣を取り止める(&N)	Do Not Send (&N)
+%sの軍議	%s's War Council
+増援軍	Reinforcements
+正規軍	Regular Army
+救援できる都市がありません	There is no city that can send relief
+パレットファイルの読み込みに失敗しました	Failed to load the palette file
+GRPMGRがメモリの確保に失敗しました	GRPMGR failed to allocate memory
+GRPMGRが[%ld]Byteのメモリの確保に失敗しました	GRPMGR failed to allocate [%ld] bytes
+共同軍	Joint Army
+迎撃軍	Interceptors
+救援軍	Relief Army
+同盟軍	Allied Army
+%sの%s	%s's %s
+－－－－－－－－－	---------
+失敗しました	Failed
+携行兵糧/1ヶ月 %d	Food carried / month %d
+救援－出陣　(消費気力40)	Relief Sortie  (Vigor 40)
+共同軍－出陣　(消費気力40)	Joint Sortie  (Vigor 40)
+増援軍－出陣　(消費気力40)	Reinforcement Sortie  (Vigor 40)
+迎撃軍－出陣　(消費気力0)	Intercept  (Vigor 0)
+守城軍－出陣　(消費気力0)	Garrison  (Vigor 0)
+出陣武将選択	Select Sortie Officers
+参軍武将選択	Select Staff Officer
+取引(k:%s)(b:%s) (金:%u)(兵糧:%u)->	Trade(k:%s)(b:%s) (Gold:%u)(Food:%u)->
+%sの討伐令を承諾しますか？	Will you accept the edict to punish %s?
+%sに本拠を移転	Move base to %s
+金(%u)	Gold(%u)
+%sと同盟	Alliance with %s
+%sを%sに任命	Appoint %s as %s
+%sの帝都建設	Build the capital at %s
+%sの解雇	Dismiss %s
+%sの支配都市を６ヶ月以内に攻略	Take a city of %s within 6 months
+%sの要求\n「%s」\n%s様承諾しますか	%s demands:\n"%s"\nLord %s, do you accept?
+－－－－	----
+部隊	Unit
+部隊選択	Select Unit
+部隊長	Leader
+方針	Policy
+伝令	Messenger
+兵科	Type
+体力	Stamina
+所属軍団	Corps
+移動	Move
+弓矢	Arrows
+攻撃	Attack
+防御	Defense
+気勢	Morale
+山岳	Mountain
+水兵	Navy
+蛮兵	Tribal
+鉄騎	Arm. Cav.
+山越	Shanyue
+占拠	Occupy
+総討	All-Out
+殲滅	Annihilate
+守城	Defend
+追撃	Pursue
+突撃	Charge
+一騎	Duel
+足止	Hold
+火計	Fire
+挑発	Provoke
+城門	Gate
+退却	Retreat
+寝返り	Defect
+扇動	Incite
+偽伝令	False Orders
+罠捜索	Search Traps
+補佐	Assist
+混乱	Confused
+潰走	Routed
+放縦	Uncontrolled
+正常	Normal
+%s軍団	%s Corps
+猛進	Rush
+臨戦	Alert
+普通	Normal
+火矢	Fire Arrows
+狙撃	Snipe
+大将	Commander
+子分	Follower
+ﾎﾞﾀﾝ	Button
+%sの部隊への命令	Orders to %s's unit
+移動先が\n指定されていません！	No destination\nhas been set!
+追撃目標が\n指定されていません！	No pursuit target\nhas been set!
+火計ﾎﾟｲﾝﾄが\n指定されていません！	No fire point\nhas been set!
+水上の敵部隊	Enemy unit on water
+計略目標が\n指定されていません！	No scheme target\nhas been set!
+目標の門が\n指定されていません！	No target gate\nhas been set!
+%sの城門	%s's gate
+移動目標が\n指定されていません！	No move target\nhas been set!
+江夏付近	Near Jiangxia
+{G:E060}城	Luo Castle
+定軍山	Mount Dingjun
+建業付近	Near Jianye

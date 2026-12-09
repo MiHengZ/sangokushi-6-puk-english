@@ -1,0 +1,132 @@
+# provinces
+幽州	You
+冀州	Ji
+青州	Qing
+{G:E024}州	Bing
+徐州	Xu
+{G:E00B}州	Yan
+豫州	Yu
+司隷	Sili
+雍州	Yong
+涼州	Liang
+益州	Yi
+荊州	Jing
+揚州	Yang
+交州	Jiao
+# map locations (city + number entries are generated)
+壺関	Hu Pass
+定陶	Dingtao
+虎牢関	Hulao Gate
+函谷関	Hangu Pass
+武関	Wu Pass
+狄道	Didao
+陽平関	Yangping Pass
+綿竹関	Mianzhu Pass
+羌族10	Qiang 10
+{G:E05A}族10	Di 10
+易京	Yijing
+界橋	Jieqiao
+白馬	Baima
+官渡	Guandu
+潼関	Tong Pass
+五丈原	Wuzhang Plains
+祁山	Mt. Qi
+街亭	Jieting
+斜谷	Xie Valley
+剣閣	Jiange
+博望坡	Bowang Slope
+当陽	Dangyang
+夷陵	Yiling
+西塞山	Mt. Xisai
+赤壁	Red Cliffs
+濡須口	Ruxukou
+合肥	Hefei
+白狼山	Mt. Bailang
+# general ranks (scenario rank table holds only the prefix; the 将軍 suffix is dropped in the EXE)
+大	General-in-Chief
+驃騎	General of Agile Cavalry
+車騎	General of Chariots and Cavalry
+衛	General of the Guards
+征東	General Who Conquers the East
+征南	General Who Conquers the South
+征西	General Who Conquers the West
+征北	General Who Conquers the North
+鎮東	General Who Guards the East
+鎮南	General Who Guards the South
+鎮西	General Who Guards the West
+鎮北	General Who Guards the North
+安東	General Who Pacifies the East
+安南	General Who Pacifies the South
+安西	General Who Pacifies the West
+安北	General Who Pacifies the North
+平東	General Who Calms the East
+平南	General Who Calms the South
+平西	General Who Calms the West
+平北	General Who Calms the North
+左	General of the Left
+右	General of the Right
+前	General of the Front
+後	General of the Rear
+征虜	General Who Conquers Barbarians
+鎮軍	General Who Guards the Army
+安遠	General Who Pacifies the Distant
+輔国	General Who Supports the State
+建威	General Who Establishes Might
+建武	General Who Establishes Martial Valor
+振威	General Who Displays Might
+振武	General Who Displays Martial Valor
+奮威	General of Inspiring Might
+奮武	General of Inspiring Martial Valor
+揚威	General Who Exalts Might
+揚武	General Who Exalts Martial Valor
+盪寇	General Who Sweeps Away Bandits
+昭武	General of Brilliant Martial Valor
+昭文	General of Brilliant Letters
+討逆	General Who Attacks Rebels
+破虜	General Who Destroys Barbarians
+横江	General Who Crosses the River
+安国	General Who Pacifies the State
+軍師	Strategist General
+威東	General Who Awes the East
+威南	General Who Awes the South
+威西	General Who Awes the West
+威北	General Who Awes the North
+偏	Lieutenant General
+裨	Adjutant General
+# items
+孫子の兵法書	Sun Tzu's Art of War
+兵法二十四編	Twenty-Four Chapters on War
+春秋左氏伝	Zuo Commentary
+六韜	Six Secret Teachings
+孟徳新書	Mengde's New Book
+史記	Records of the Historian
+遁甲天書	Dunjia Heavenly Book
+太平要術の書	Book of Taiping Arts
+太平清領道	Taiping Qingling Dao
+青嚢書	Blue Bag Book
+西蜀地形図	Map of Western Shu
+平蛮指掌図	Map of the Nanman
+赤兎馬	Red Hare
+的盧	Dilu
+爪黄飛電	Flying Lightning
+絶影	Shadow Runner
+七星宝刀	Seven Star Sword
+倚天の剣	Heaven Reliant Sword
+青{G:E029}の剣	Qinggang Sword
+方天画戟	Sky Piercer
+青龍偃月刀	Green Dragon Blade
+蛇矛	Serpent Spear
+鉄脊蛇矛	Iron Serpent Spear
+雌雄一対の剣	Twin Swords
+古錠刀	Ancient Ingot Blade
+三尖刀	Three-Pointed Blade
+双鉄戟	Twin Iron Halberds
+大斧	Great Axe
+鉄鞭	Iron Whip
+鉄{G:E059}藜骨朶	Iron Caltrop Mace
+流星鎚	Meteor Hammer
+短戟	Short Halberd
+飛刀	Throwing Knives
+手戟	Hand Halberd
+袖箭	Sleeve Darts
+玉璽	Imperial Seal

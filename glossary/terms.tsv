@@ -1,0 +1,355 @@
+category	japanese	english	short	source	notes
+Stats	統率	Leadership	LDR	Koei	RTK X+ abbreviation set LDR/WAR/INT/POL/CHR
+Stats	武力	War	WAR	Koei	
+Stats	知力	Intelligence	INT	Koei	
+Stats	政治	Politics	POL	Koei	
+Stats	魅力	Charisma	CHR	Koei	
+Officer	名前	Name	Name	Koei	
+Officer	ルビ	Reading	Read	new	Japanese pronunciation column; may become pinyin/sort key
+Officer	字	Style	Style	Koei	courtesy name
+Officer	身分	Status	Status	Koei	
+Officer	所属	Force	Force	Koei	faction the officer serves
+Officer	所在	Location	Loc.	Koei	
+Officer	忠誠	Loyalty	LOY	Koei	
+Officer	年齢	Age	Age	Koei	
+Officer	仕官	Service	Svc	new	years in current service
+Officer	従事	Task	Task	new	current domestic assignment
+Officer	健康	Health	Health	Koei	
+Officer	夢	Dream	Dream	new	RTK VI personal goal
+Officer	気力	Vigor	VIG	new	RTK VI action energy (消費気力 = Vigor cost)
+Officer	行動	Action	Act.	new	未 = ready, 済 = done
+Officer	未行動	Ready	Ready	new	list column: has not acted this turn
+Officer	未	Ready	Ready	new	in 行動 field
+Officer	済	Done	Done	new	in 行動 field
+Officer	軍経	Mil. Exp.	MilXP	new	short of 軍務経験
+Officer	内経	Dom. Exp.	DomXP	new	short of 内務経験
+Officer	軍務経験	Military Experience	MilXP	new	
+Officer	内務経験	Domestic Experience	DomXP	new	
+Officer	相性	Compatibility	Compat.	Koei	
+Officer	義理	Duty	Duty	new	hidden trait
+Officer	野望	Ambition	Ambition	Koei	hidden trait
+Officer	冷静	Composure	Composure	new	hidden trait
+Officer	勇猛	Bravery	Bravery	Koei	hidden trait
+Officer	血縁	Relatives	Relatives	new	
+Officer	列伝	Biography	Bio	Koei	
+Officer	寿命	Lifespan	Lifespan	new	
+Officer	性別	Gender	Gender	Koei	
+Officer	男	Male	M	Koei	
+Officer	女	Female	F	Koei	
+Officer	将軍位	General Rank	Gen. Rank	new	
+Officer	アイテム	Item	Item	Koei	also ｱｲﾃﾑ
+Officer	成長	Growth	Growth	new	growth type
+Status	君主	Ruler	Ruler	Koei	
+Status	群雄	Ruler	Ruler	Koei	RTK VI calls rulers 群雄 (warlords); shown as officer status
+Status	太守	Prefect	Prefect	Koei	
+Status	一般	Officer	Officer	Koei	
+Status	在野	Free Officer	Free	Koei	
+Status	現役	Active	Active	new	
+Status	未発見	Undiscovered	Undisc.	new	
+Status	待機	Standby	Standby	new	officer not yet available
+Status	捕虜	Captive	Captive	Koei	
+Status	死亡	Dead	Dead	Koei	
+Status	捜索	Searching	Search	new	
+Health	良好	Good	Good	Koei	
+Health	軽症	Ill	Ill	new	
+Health	重症	Critical	Critical	new	
+Task	なし	None	None	Koei	
+Task	開発	Farming	Farm	Koei	city stat 開発 too
+Task	商業	Commerce	Comm.	Koei	
+Task	治安	Order	Order	Koei	public order
+Task	諜報	Espionage	Espion.	new	
+Dream	王佐	Royal Aide	Royal Aide	new	to serve a great ruler
+Dream	大義	Righteousness	Righteous	new	
+Dream	才幹	Talent	Talent	new	to prove one's ability
+Dream	覇権	Hegemony	Hegemony	new	
+Dream	征服	Conquest	Conquest	new	
+Dream	出世	Advancement	Advance	new	
+Dream	割拠	Independence	Indep.	new	to hold one's own territory
+Dream	維持	Preservation	Preserve	new	
+Dream	安全	Safety	Safety	new	
+Dream	義侠	Chivalry	Chivalry	new	
+Dream	隠遁	Seclusion	Seclusion	new	
+Growth	神童	Prodigy	Prodigy	new	
+Growth	麒麟児	Qilin Child	Qilin	new	exceptional youth
+Growth	通常	Normal	Normal	new	
+Growth	早熟	Early Bloomer	Early	new	
+Growth	晩成	Late Bloomer	Late	new	
+Aptitude	兵法	Tactics	Tactics	Koei	
+Aptitude	内務	Administration	Admin.	new	
+Aptitude	交渉	Negotiation	Negot.	Koei	
+Aptitude	武勇	Valor	Valor	new	
+Aptitude	都督	Viceroy	Viceroy	Koei	
+Troops	歩兵	Infantry	Inf.	Koei	
+Troops	騎兵	Cavalry	Cav.	Koei	
+Troops	山岳兵	Mountain Troops	Mtn.	new	battle short form 山岳
+Troops	水軍兵	Navy	Navy	Koei	battle short form 水兵
+Troops	蛮族兵	Tribal Troops	Tribal	new	battle short form 蛮兵
+Troops	鉄騎兵	Armored Cavalry	Arm.Cav	new	battle short form 鉄騎
+Troops	山越兵	Shanyue Troops	Shanyue	new	battle short form 山越
+Troops	兵科	Troop Type	Type	new	
+Troops	兵士	Troops	Troops	Koei	
+Troops	兵数	Troops	Troops	Koei	
+Troops	総兵	Total Troops	Troops	Koei	
+Troops	総兵力	Total Troops	Troops	Koei	
+Duel	一騎討ち	Duel	Duel	Koei	
+Duel	一騎討ち習得作戦	Duel Tactics Learned	Duel Tactics	new	group box title
+Duel	大喝	Roar	Roar	new	
+Duel	生捕り	Capture	Capture	Koei	
+Duel	誘引	Lure	Lure	new	
+Duel	交替	Switch	Switch	new	
+Duel	説得	Persuade	Persuade	Koei	
+Duel	虚報	Bluff	Bluff	new	
+Duel	一撃必殺	Deathblow	Deathblow	new	
+Duel	側面攻撃	Flank Attack	Flank	new	
+Duel	必殺技	Special Attack	Special	new	
+Duel	先制弓矢	First Arrow	First Arrow	new	
+Duel	偽退却	Feigned Retreat	Feint	new	
+Duel	暗器	Hidden Weapon	Hidden	new	
+Command	内政	Domestic	Domestic	Koei	command category
+Command	軍事	Military	Military	Koei	
+Command	移動	Move	Move	Koei	
+Command	外交	Diplomacy	Diplomacy	Koei	
+Command	人事	Personnel	Personnel	Koei	
+Command	任免	Appoint	Appoint	new	appointments and dismissals
+Command	計略	Schemes	Schemes	Koei	
+Command	特別	Special	Special	new	
+Command	戦闘	Battle	Battle	Koei	
+Command	評定	Council	Council	Koei	
+Command	徴兵	Draft	Draft	Koei	
+Command	委任	Delegate	Delegate	Koei	
+Diplomacy	同盟	Alliance	Alliance	Koei	
+Diplomacy	共同	Joint Attack	Joint	Koei	
+Diplomacy	進物	Gift	Gift	Koei	
+Diplomacy	勧告	Demand Surrender	Demand	new	
+Diplomacy	従属勧告	Demand Vassalage	Vassalage	new	
+Diplomacy	破棄	Break Alliance	Break	new	
+Diplomacy	同盟力	Alliance Strength	All. Str.	new	
+Diplomacy	敵対心	Hostility	Hostility	Koei	
+Diplomacy	使者	Envoy	Envoy	Koei	
+Army	軍団	Corps	Corps	Koei	
+Army	軍団長	Corps Commander	Cmdr	Koei	
+Army	参軍	Staff Officer	Staff	new	
+Army	軍師	Strategist	Strategist	Koei	
+Army	部隊	Unit	Unit	Koei	
+Army	部隊長	Unit Leader	Leader	new	
+Army	大将	Commander	Cmdr	Koei	
+Army	副将	Deputy	Deputy	Koei	
+Army	正規軍	Regular Army	Regular	new	
+Army	増援軍	Reinforcements	Reinf.	new	
+Army	共同軍	Joint Army	Joint	new	
+Army	迎撃軍	Intercepting Army	Intercept	new	
+Army	救援軍	Relief Army	Relief	new	
+Army	同盟軍	Allied Army	Allied	new	
+Army	守城軍	Garrison	Garrison	new	
+Army	援軍	Reinforcements	Reinf.	Koei	
+Battle	占拠	Occupy	Occupy	new	unit order
+Battle	総討	All-Out Attack	All-Out	new	
+Battle	殲滅	Annihilate	Annihil.	new	
+Battle	守城	Defend Castle	Defend	new	
+Battle	追撃	Pursue	Pursue	new	
+Battle	突撃	Charge	Charge	Koei	
+Battle	足止	Hold	Hold	new	
+Battle	火計	Fire Attack	Fire	Koei	
+Battle	水計	Flood Attack	Flood	Koei	
+Battle	落石	Rockslide	Rocks	new	
+Battle	落穴	Pitfall	Pitfall	new	
+Battle	伏兵	Ambush	Ambush	Koei	
+Battle	挑発	Provoke	Provoke	Koei	
+Battle	城門	Attack Gate	Gate	new	
+Battle	退却	Retreat	Retreat	Koei	
+Battle	寝返り	Induce Defection	Defect	new	
+Battle	扇動	Incite	Incite	new	
+Battle	偽伝令	False Orders	False Ord.	new	
+Battle	罠捜索	Search for Traps	Traps	new	
+Battle	補佐	Assist	Assist	new	
+Battle	混乱	Confused	Confused	Koei	unit condition
+Battle	潰走	Routed	Routed	new	
+Battle	放縦	Uncontrolled	Uncontr.	new	
+Battle	正常	Normal	Normal	new	
+Battle	方針	Policy	Policy	new	
+Battle	伝令	Messenger	Msgr.	new	
+Battle	体力	Stamina	Stamina	new	
+Battle	気勢	Morale	Morale	Koei	
+Battle	攻撃	Attack	Attack	Koei	
+Battle	防御	Defense	Defense	Koei	
+Battle	弓矢	Arrows	Arrows	Koei	
+Battle	猛進	Reckless	Reckless	new	stance
+Battle	臨戦	Alert	Alert	new	stance
+Battle	火矢	Fire Arrows	Fire Arr.	Koei	
+Battle	狙撃	Snipe	Snipe	new	
+Item	地図	Map	Map	new	item category
+Item	武具	Weapon	Weapon	Koei	
+Item	兵書	Military Text	Mil. Text	new	
+Item	奇書	Mystic Text	Mystic	new	
+Item	玉璽	Imperial Seal	Seal	Koei	
+Item	名馬	Steed	Steed	Koei	
+Item	医書	Medical Text	Med. Text	new	
+Item	史書	History	History	new	
+Item	効果	Effect	Effect	Koei	
+Type	万能型	All-Rounder	All-Round	new	officer editor template
+Type	将軍型	General	General	new	
+Type	豪傑型	Warrior	Warrior	new	
+Type	知略型	Strategist	Strategist	new	
+Type	文官型	Civil Official	Civil	new	
+Type	任侠型	Chivalrous	Chivalrous	new	
+Type	親似型	Like Parent	Parent	new	stats modelled on a parent
+Type	国士無双	Peerless	Peerless	new	
+Title	官爵	Title	Title	Koei	court rank
+Title	皇帝	Emperor	Emperor	Koei	
+Title	王	King	King	Koei	
+Title	公	Duke	Duke	Koei	
+Title	丞相	Chancellor	Chancellor	Koei	
+Title	大司馬	Grand Marshal	Gr. Marshal	new	de Crespigny
+Title	太尉	Grand Commandant	Gr. Cmdt.	new	de Crespigny
+Title	司徒	Minister over the Masses	Min. Masses	new	de Crespigny
+Title	司空	Minister of Works	Min. Works	new	de Crespigny
+Title	光禄勲	Superintendent of the Imperial Household	Supt. Household	new	de Crespigny
+Title	執金吾	Bearer of the Golden Mace	Golden Mace	new	de Crespigny
+Title	衛尉	Commandant of the Guards	Cmdt. Guards	new	de Crespigny
+Title	五官中郎将	General of the Household of Five Offices	Gen. Five Off.	new	de Crespigny
+Title	左中郎将	General of the Household of the Left	Gen. Left	new	
+Title	右中郎将	General of the Household of the Right	Gen. Right	new	
+Title	南中郎将	General of the Household of the South	Gen. South	new	
+Title	北中郎将	General of the Household of the North	Gen. North	new	
+Title	虎賁中郎将	General of the Household Rapid as Tigers	Gen. Tigers	new	de Crespigny
+Title	羽林中郎将	General of the Feathered Forest	Gen. Feathered	new	de Crespigny
+Title	州牧	Governor	Governor	Koei	
+Title	州刺史	Inspector	Inspector	new	
+Title	人徳	Virtue	Virtue	new	ruler stat
+Title	偏将軍	Lieutenant General	Lt. General	new	general ranks: list to be completed from EXE dump
+City	都市	City	City	Koei	
+City	人口	Population	Pop.	Koei	
+City	最大人口	Max Population	Max Pop.	new	
+City	規模	Size	Size	new	
+City	気候	Climate	Climate	new	
+City	本拠	Base	Base	Koei	faction home city
+City	隣接都市	Adjacent City	Adjacent	new	
+City	補給	Supply	Supply	new	
+City	帝都	Imperial Capital	Capital	new	
+City	焦土	Scorched Earth	Scorched	new	
+City	商人	Merchant	Merchant	Koei	
+City	常駐商人	Resident Merchant	Merchant	new	
+City	朔北交易	Northern Trade	N. Trade	new	
+City	南海交易	South Sea Trade	S. Trade	new	
+City	シルクロード交易	Silk Road Trade	Silk Road	new	
+Disaster	洪水	Flood	Flood	Koei	
+Disaster	台風	Typhoon	Typhoon	new	
+Disaster	豊作	Good Harvest	Harvest+	new	
+Disaster	凶作	Poor Harvest	Harvest-	new	
+Disaster	イナゴ	Locusts	Locusts	Koei	also ｲﾅｺﾞ
+Disaster	疫病	Plague	Plague	Koei	
+Resource	金	Gold	Gold	Koei	
+Resource	兵糧	Food	Food	Koei	
+Terrain	平地	Plain	Plain	Koei	
+Terrain	草地	Grassland	Grass	new	
+Terrain	森	Forest	Forest	Koei	
+Terrain	道	Road	Road	Koei	
+Terrain	山	Mountain	Mountain	Koei	
+Terrain	進入不可	Impassable	Impass.	new	
+Terrain	水上	Water	Water	new	
+Terrain	湿地	Marsh	Marsh	Koei	
+Terrain	城壁	Wall	Wall	Koei	
+Terrain	城内	Castle Interior	Interior	new	
+Terrain	政庁	Keep	Keep	new	
+Terrain	田畑	Fields	Fields	new	
+Terrain	街	Town	Town	new	
+Terrain	門	Gate	Gate	Koei	
+Terrain	橋	Bridge	Bridge	Koei	
+UI	確認	OK	OK	Koei	
+UI	決定	OK	OK	Koei	confirm button
+UI	中止	Cancel	Cancel	Koei	
+UI	はい	Yes	Yes	Koei	
+UI	いいえ	No	No	Koei	
+UI	再試行	Retry	Retry	Koei	Windows standard
+UI	無視	Ignore	Ignore	Koei	Windows standard
+UI	ヘルプ	Help	Help	Koei	also ﾍﾙﾌﾟ
+UI	終了	Close	Close	Koei	(&X) dialogs; Exit in File menu
+UI	情報	Info	Info	Koei	
+UI	状態	Status	Status	Koei	tab
+UI	能力	Abilities	Abilities	Koei	tab
+UI	作戦	Tactics	Tactics	Koei	tab
+UI	その他	Other	Other	Koei	
+UI	番号	No.	No.	Koei	
+UI	ロード	Load	Load	Koei	also ﾛｰﾄﾞ
+UI	セーブ	Save	Save	Koei	also ｾｰﾌﾞ
+UI	年表	Chronology	Chronology	new	toolbar
+UI	傑士	Heroes	Heroes	new	toolbar (傑士回顧録 = Heroes' Memoirs)
+UI	属領	Territories	Territories	new	toolbar
+UI	承諾	Accept	Accept	Koei	
+UI	拒否	Refuse	Refuse	Koei	
+UI	登用	Recruit	Recruit	Koei	
+UI	斬首	Execute	Execute	Koei	
+UI	解放	Release	Release	Koei	
+Scenario	黄巾の乱	Yellow Turban Rebellion		Koei	scenario 1
+Scenario	董卓の野望	Dong Zhuo's Ambition		new	
+Scenario	群雄割拠	Rival Warlords		Koei	
+Scenario	河北争乱	Strife in Hebei		new	
+Scenario	臥龍と鳳雛	Sleeping Dragon and Young Phoenix		new	scenario 5 (207)
+Scenario	漢中王劉備	Liu Bei, King of Hanzhong		new	
+Scenario	星落五丈原	A Star Falls at Wuzhang		new	
+Scenario	義勇軍初陣	The Volunteers' First Battle		new	PUK scenario
+Scenario	呂布討伐戦	The Campaign against Lu Bu		new	
+Scenario	河北の統一	Unification of Hebei		new	
+Scenario	皇帝袁術	Emperor Yuan Shu		new	
+Scenario	赤壁の戦い	Battle of Chibi		Koei	Koei uses "Chi Bi"/"Red Cliffs"
+Scenario	復讐の馬超	Ma Chao's Revenge		new	
+Scenario	出師の表	The Memorial on the Northern Campaign		new	
+Scenario	董太師誅殺	The Slaying of Grand Tutor Dong		new	
+Scenario	入蜀	Into Shu		new	
+Scenario	昭烈帝崩御	Death of Emperor Zhaolie		new	Liu Bei's posthumous title
+Scenario	白馬長史	The White Horse Chief Clerk		new	Gongsun Zan
+Scenario	小覇王強襲	The Little Conqueror Strikes		new	Sun Ce
+Scenario	袁家駆逐	Driving Out the Yuan		new	
+Scenario	北伐強行	The Forced Northern Expedition		new	
+Scenario	諸葛誕決起	Zhuge Dan's Uprising		new	
+UI	武将	Officer	Officer	Koei	
+UI	武将選択	Select Officer	Select Officer	Koei	window title pattern: ○○選択 = Select ○○
+UI	武将情報	Officer Info	Officer Info	Koei	window title pattern: ○○情報 = ○○ Info
+UI	群雄情報	Ruler Info	Ruler Info	new	
+UI	軍団情報	Corps Info	Corps Info	new	
+UI	将軍情報	General Info	General Info	new	
+UI	官爵情報	Title Info	Title Info	new	
+UI	都市選択	Select City	Select City	Koei	
+UI	実行武将	Officer	Officer	new	officer carrying out a command (buttons: 実行武将(&B)...)
+UI	対象都市	Target City	Target	Koei	
+UI	目標都市	Target City	Target	Koei	
+UI	対象群雄	Target Ruler	Target	new	
+UI	交渉群雄	Ruler	Ruler	new	ruler being negotiated with
+UI	助言	Advice	Advice	Koei	
+UI	環境設定	Options	Options	Koei	File menu
+UI	コマンド	Command	Command	Koei	also ｺﾏﾝﾄﾞ
+UI	コンピュータ	Computer	CPU	Koei	also ｺﾝﾋﾟｭｰﾀ
+UI	ユーザー	Player	Player	new	also ﾕｰｻﾞｰ
+UI	キャンセル	Cancel	Cancel	Koei	also ｷｬﾝｾﾙ
+UI	表示	View	View	Koei	menu
+UI	更新	Update	Update	new	
+UI	条件	Conditions	Conditions	new	
+UI	種類	Type	Type	Koei	
+UI	編成	Organize	Organize	Koei	
+UI	未使用	Empty	Empty	Koei	save slot (未 使 用)
+UI	エンディング	Ending	Ending	Koei	
+UI	史実	Historical	Hist.	Koei	officer/scenario setting
+UI	仮想	Fictional	Fict.	Koei	
+Diplomacy	敵対度	Hostility	Hostility	new	
+Army	将軍	General	General	Koei	
+Army	可能兵科	Available Troop Types	Types	new	
+City	移転	Relocate	Relocate	new	move base
+Battle	定陶の戦い	Battle of Dingtao		new	Cao Cao campaign
+Battle	白馬の戦い	Battle of Baima		new	
+Battle	官渡の戦い	Battle of Guandu		Koei	
+Battle	潼関の戦い	Battle of Tong Pass		Koei	
+Battle	荊州攻防戦	Battle for Jing Province		new	
+Battle	牛渚攻防戦	Battle for Niuzhu		new	Sun campaign
+Battle	江夏の戦い	Battle of Jiangxia		new	
+Battle	濡須の戦い	Battle of Ruxu		Koei	
+Battle	夷陵の戦い	Battle of Yiling		Koei	
+Battle	博望坡の戦い	Battle of Bowang		Koei	Liu Bei campaign
+Battle	{G:E060}城攻防戦	Battle for Luo Castle		new	E060 = 雒
+Battle	定軍山の戦い	Battle of Mount Dingjun		Koei	
+Battle	南蛮征討戦	Southern Campaign		Koei	
+Battle	祁山の戦い	Battle of Qishan		Koei	Zhuge Liang campaign
+Battle	街亭の戦い	Battle of Jieting		Koei	
+Battle	五丈原の戦い	Battle of Wuzhang Plains		Koei	
+Battle	襄平包囲戦	Siege of Xiangping		new	Sima Yi campaign
+Battle	寿春攻囲戦	Siege of Shouchun		new	
+Battle	呉討伐戦	Conquest of Wu		new	

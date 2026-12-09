@@ -1,0 +1,24 @@
+# block 56: duel challenges
+MSG-056-001	{#1*}, let's settle this at last! Duel me!{#2*}, I've come to settle our last fight. I challenge you to a duel!{#3*}! I've heard of your valor and come to challenge you to a duel!{#4*}, stop hiding and fight me!!{05 05 05}Where are you, {02 02 65}{T}?! Fight me!!{05 05 05}Traitor {02 02 65}{T}! Come out!!{05 05 05}Is there no one to face {02 01 65}{T}?{05 05 05}Where is the enemy general?! {02 01 65}{T} will take you on!{05 05 05}Where is the enemy general? {02 01 65}{T} is your opponent!{05 05 05}You there, you must be {02 02 65}{T}! {02 01 65}{T} is your opponent!{#5*}! Will you duel me?!!{05 05 05}
+MSG-056-002	{02 01 65}{T} has accepted the duel on his own.{05 05 05}
+MSG-056-003	{#1}Yes, I'll take you on!{05 05 05}Perfect! I'll finish this quickly!{05 05 05}Yes, {02 01 65}{T} will take that head!!{05 05 05}Yes! As you wish, {02 01 65}{T} is here!{05 05 05}Yes, a worthy opponent!{05 05 05}Silence! I'll stop your boasting!{05 05 05}
+MSG-056-004	{#1}Yes, {02 01 65}{T} is here!{#2}Yes, just the rival I hoped for!{05 05 05}Insolent! {02 01 65}{T} will cut you down instead!{05 05 05}Beating you is the quickest way!{05 05 05}I've been waiting for this moment!!{05 05 05}Challenging {02 01 65}{T} alone... I'll at least praise your courage!{05 05 05}Yes, just what I wanted!{05 05 05}Very well, I'll take you on!{05 05 05}
+MSG-056-005	{#1}Ugh, with the troops in such confusion, I have no choice but to accept.{05 05 05}Damn! At a time like this! No choice. Then I'll face you!{05 05 05}Tch, the troops are shaken!! No choice. I'll cut you down instead!{05 05 05}
+MSG-056-006	{02 01 65}{T} has forced a duel.{05 05 05}
+MSG-056-007	Lord {02 02 65}{T}, consider your position... Ah, he's gone...{05 05 05}
+MSG-056-008	{#1}Hey! {02 02 65}{T}! Don't just... Ah, hopeless.{05 05 05}Wait! {02 02 65}{T}... No use stopping him...{05 05 05}
+MSG-056-009	{02 01 65}{T} has accepted the duel.{05 05 05}
+MSG-056-010	I won't stop you, but don't let your guard down.{05 05 05}
+MSG-056-011	{#1}Good! {02 02 65}{T}, show them your strength!{05 05 05}Permission granted. Go wild!{#2*}, I'm counting on you!{05 05 05}Good! Scatter them with ease!{05 05 05}Very well, go!{05 05 05}
+MSG-056-012	{#1}Knowing you, you won't listen if I stop you.{05 05 05}No use stopping you... Very well, go.{05 05 05}
+MSG-056-013	{#1}I'll scatter them without fail.{05 05 05}I'll bring back {02 02 65}{T}'s head without fail.{05 05 05}Watch closely. I'll slay {02 02 65}{T}.{#2*}'s head - I'll knock it off!{05 05 05}I'll slay {02 02 65}{T} before the troops.{05 05 05}
+MSG-056-014	{#1}I'll scatter them with ease.{#2*}'s neck - I'll snap it like a twig.{05 05 05}Watch closely. I'll silence {02 02 65}{T} at once.{#3*}'s head - I'll knock it off.{05 05 05}I'll slay {02 02 65}{T} before the troops.{05 05 05}
+MSG-056-015	{#1}I'll capture {02 02 65}{T} with ease.{#2*} - I'll capture them with ease.{05 05 05}I have a good plan. Leave it to me.{05 05 05}
+MSG-056-016	{#1}Yes, I'll fight you as you wish!!{#2}Yes, I'll take you on!{05 05 05}Perfect! I'll finish this quickly!{05 05 05}Insolent! {02 01 65}{T} will cut you down instead!{05 05 05}Challenging {02 01 65}{T} alone... I'll at least praise your courage!{#3*}'s head - I'll knock it off!{05 05 05}I'll slay {02 02 65}{T} before the troops!{05 05 05}
+MSG-056-017	{#1}I'll scatter you with ease.{#2*}'s neck - I'll snap it like a twig.{#3*}'s head - I'll knock it off.{05 05 05}
+MSG-056-018	{#1}I'll capture {02 02 65}{T} with ease.{#2*} - I'll capture them with ease!{05 05 05}
+MSG-056-019	{02 01 65}{T} refused the duel.{05 05 05}
+MSG-056-020	{#1}Fight you? I'd need more than one life.{#2}Heh, I won't fall for that.{05 05 05}I can't be bothered with you.{05 05 05}I have no time for the likes of you.{05 05 05}
+MSG-056-021	{#1}Heh, that's what they call reckless valor.{05 05 05}Heh, you rely too much on valor.{05 05 05}Don't lump me in with a boar of a warrior like you.{05 05 05}Battles are decided by formations. Duels are...{05 05 05}Now is not the time. We'll settle it later.{05 05 05}Hmph! I'll teach you that valor alone doesn't win wars.{05 05 05}Dueling so lightly - just like you.{05 05 05}
+MSG-056-022	{#1}Withdrawing my troops comes first. I can't bother with you.{#2}Withdrawing my troops comes first. I can't be bothered with you.{#3}Sadly, now is not the time. We'll fight another day.{#4}Tch, I have no time to deal with you now.{#5}This is no time for that! Men! Fall back!{#6}Eeeek! R-run!{05 05 05}Eeeek! Spare my life...{05 05 05}
+MSG-056-023	{#1*}, {02 01 65}{T} challenges you to a duel. Accept?{#2*}, {02 01 65}{T} challenges {02 02 65}{T} to a duel. Accept?{05 05 05}

@@ -1,0 +1,24 @@
+# Game executables: Koei's code (unpacked copy, test builds) - rebuildable, never shared
+*.exe
+work/
+
+# Microsoft fonts - not redistributable
+fonts/
+
+# Built game files
+MESSAGE.EN
+*.EN
+
+# Release packages go under GitHub Releases, not in the repo.
+# Only the source code of the current release is kept.
+release/*
+!release/San6WPK_EN_Patch_1.5/
+release/San6WPK_EN_Patch_1.5/*
+!release/San6WPK_EN_Patch_1.5/source/
+
+# System / Python clutter
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+

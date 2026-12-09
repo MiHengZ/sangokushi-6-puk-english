@@ -1,0 +1,62 @@
+# block 18: joint attacks, reinforcements, expeditions, plunder, traps
+MSG-018-001	{#1}My lord, the surrounding powers seem to be on the move.{05 05 05}My lord, things are stirring in the surrounding lands.{05 05 05}My lord, another power's army seems to have begun marching.{05 05 05}My lord, we hear another power has begun to march.{05 05 05}My lord, word has come that another power is advancing its troops.{05 05 05}My lord, word has come that a neighboring power has begun to march.{05 05 05}
+MSG-018-002	{#1}The surrounding powers seem to be on the move.{05 05 05}Another power's army seems to have begun marching.{05 05 05}Things are stirring in the surrounding lands.{05 05 05}A neighboring power seems to have begun marching.{05 05 05}
+MSG-018-003	{#1}My lord, despite promising to attack {02 0B 65}{T}, {02 03 65}{T} shows no sign of moving.{#2}{T}'s army shows no sign of moving. Surely they haven't forgotten their promise to attack {02 0B 65}{T}?{#3}{T}'s army doesn't seem to be heading for {02 0B 65}{T}. Surely they don't mean to break their word...{#4}{T} promised to attack {02 0B 65}{T}, yet shows no sign of setting out.{05 05 05}
+MSG-018-004	{#1}Curse you, {02 03 65}{T}! You promised to take {02 0B 65}{T} with us, yet you don't lift a finger!{05 05 05}Curse you, {02 03 65}{T}, still not moving? Surely you haven't forgotten our pact to attack {02 0B 65}{T}?{#2}{T}, all that fine talk of taking {02 0B 65}{T} together... So you'll just sit back and watch!{#3}{T} promised to attack {02 0B 65}{T}. Why is there no sign of them setting out?{05 05 05}
+MSG-018-005	{#1}My lord, {02 03 65}{T}'s army has set out for {02 0B 65}{T} as promised.{05 05 05}My lord, word has come that {02 03 65}{T}'s army is heading for {02 0B 65}{T} as planned.{05 05 05}My lord, {02 03 65}{T}'s army seems to have set out for {02 0B 65}{T} as the pact requires.{#2}{T} seems to be advancing on {02 0B 65}{T} as agreed.{05 05 05}
+MSG-018-006	{#1}We must not fall behind.{05 05 05}Reinforcements are reassuring indeed.{05 05 05}This brings us one step closer to victory.{05 05 05}This should raise our troops' morale further.{05 05 05}
+MSG-018-007	{#1}{T}'s army has headed for {02 0B 65}{T} as planned.{#2}{T}'s army has headed for {02 0B 65}{T} as agreed.{05 05 05}{02 03 65}{T} has advanced on {02 0B 65}{T} as promised. Impressive.{#3}{T}'s army has headed for {02 0B 65}{T} as promised.{05 05 05}
+MSG-018-008	{#1}Our army must not lose either.{05 05 05}Reinforcements are reassuring indeed.{05 05 05}Our victory is now all the more certain.{05 05 05}This should raise our troops' morale even more.{05 05 05}
+MSG-018-009	Cancelling this corps' expedition will also cancel the reinforcements led by {02 01 65}{T}. Cancel this corps' expedition?{05 05 05}
+MSG-018-010	Cancel this %s's expedition?{05 05 05}
+MSG-018-011	{#1}{T} seems to have troubles of his own. We can't expect reinforcements.{#2}{T}'s situation won't allow him to send troops. Better give up on the request.{#3}{T} is said to have his hands full governing his lands. He has no troops to spare.{#4}{T} is in no position to move. Let us think of another plan.{05 05 05}
+MSG-018-012	{#1}{T} agreeing readily? I can't imagine it.{#2}{T}: negotiating with him won't be easy.{#3}{T}: persuading him will be extremely difficult...{05 05 05}There is a sliver of hope, but moving {02 03 65}{T} will be extremely difficult.{05 05 05}
+MSG-018-013	{#1}{T} won't give a favorable answer easily...{#2}{T}: we can't expect much from these talks.{#3}{T} won't be easy to persuade.{#4}{T} will be hard to move, I must say.{05 05 05}
+MSG-018-014	{#1}{T}'s answer is a matter of luck.{#2}{T}: the talks could go either way.{#3}{T}: persuading him is fifty-fifty.{05 05 05}The answer will depend on {02 03 65}{T}'s mood.{05 05 05}
+MSG-018-015	{#1}In all likelihood {02 03 65}{T} will give a favorable answer.{#2}{T}: the talks will probably go well.{#3}{T} shouldn't be too hard to persuade.{05 05 05}Barring something unusual, {02 03 65}{T} will surely send reinforcements.{05 05 05}
+MSG-018-016	{#1}{T} will agree without hesitation.{#2}{T} of all people will not betray your expectations.{#3}{T} will surely give a favorable answer.{05 05 05}{02 03 65}{T} will certainly send reinforcements.{05 05 05}
+MSG-018-017	{#1}My lord, regrettably I could not persuade {02 03 65}{T}.{05 05 05}My lord, my apologies. I could not get a favorable answer from {02 03 65}{T}.{05 05 05}My lord, my apologies. {02 03 65}{T} gave me no opening at all.{05 05 05}My lord, my apologies. I argued as if my life depended on it, but {02 03 65}{T} only shook his head.{05 05 05}
+MSG-018-018	{#1}Curse you, {02 03 65}{T}! I bowed my head to you... You'll pay for this!{#2}{T}, turning down my offer... He's taking advantage of me!{#3}{T} turned on me and rejected my offer...{#4}{T} refused my offer even though I came myself!{05 05 05}
+MSG-018-019	{#1}My lord, {02 03 65}{T} says he will send reinforcements.{05 05 05}As expected of {02 03 65}{T}. He has promised to come to our aid.{#2}{T}, honoring his pact with you, gladly agreed to send aid.{05 05 05}My lord, rejoice! {02 03 65}{T} will send reinforcements.{05 05 05}
+MSG-018-020	{#1}We must not lose either.{05 05 05}If we work together, we have nothing to fear.{05 05 05}If we hold out until the reinforcements arrive, victory will be ours.{05 05 05}This should raise our troops' morale further.{05 05 05}
+MSG-018-021	{#1}{T} is sending reinforcements. Going there myself was worth it.{05 05 05}{02 03 65}{T} is a man to be trusted.{#2}{T}, I knew you would hear my request.{05 05 05}My ally {02 03 65}{T} would never refuse my request.{05 05 05}
+MSG-018-022	{#1}Now we can attack the enemy from both sides.{05 05 05}Now our defenses will be all the stronger.{05 05 05}Now we can halt the enemy's advance.{05 05 05}This should raise our troops' morale even more.{05 05 05}
+MSG-018-023	{#1}My lord, {02 15 65}{T} has asked for reinforcements.{05 05 05}My lord, {02 15 65}{T} is asking for reinforcements.{05 05 05}My lord, {02 15 65}{T} is seeking reinforcements.{05 05 05}My lord, a request for reinforcements from {02 15 65}{T}.{05 05 05}
+MSG-018-024	{#1}{T}: {02 16 66}{T}'s army is about to descend on it.{05 05 05}We hear {02 16 66}{T}'s army is heading for {02 0B 65}{T}...{#2}{T}'s army has begun marching on {02 0B 65}{T}.{#3}{T}'s army is closing in on {02 0B 65}{T}.{05 05 05}
+MSG-018-025	{#1}What! {02 15 65}{T} asks for reinforcements...{05 05 05}Hmm, {02 15 65}{T} is asking for reinforcements.{05 05 05}Oh? {02 15 65}{T} has come asking for help?{05 05 05}...So {02 15 65}{T} has come asking for reinforcements.{05 05 05}
+MSG-018-026	{#1}{T}: so {02 16 66}{T}'s army is about to descend on it...{#2}{T}'s army is heading for {02 0B 65}{T}, is it...{#3}{T}'s army has marched on {02 0B 65}{T}, has it?{#4}{T}'s army intends to invade {02 0B 65}{T}...{05 05 05}
+MSG-018-027	{#1}{T} is now our ally in name only.{#2}{T} must be quite indignant.{#3}{T}... How long will our relationship last?{05 05 05}You must have your own calculations, my lord.{05 05 05}
+MSG-018-028	{#1}{T} will understand our circumstances.{#2}{T} will understand your feelings, my lord.{#3}{T} must know full well it was an unreasonable request.{#4}{T} will not hold this against you, my lord.{05 05 05}
+MSG-018-029	{#1}{T}I hope {02 03 65}{T} doesn't read too much into this...{#2}{T}: take care not to leave bad feelings.{#3}{T} must be quite angry.{#4}{T}Don't forget to placate {02 03 65}{T}.{05 05 05}
+MSG-018-030	{#1}As leader of the alliance, you had to make a hard decision.{05 05 05}From now on let us work to restore your standing as alliance leader.{05 05 05}An alliance leader must be ready for anything.{#2}{T}, I'm sorry, but you'll have to endure this.{05 05 05}
+MSG-018-031	{#1}Please do not forget your position as alliance leader.{05 05 05}Protecting allies is also the leader's role.{05 05 05}My lord, your prestige as alliance leader has been shaken.{05 05 05}My lord, why did you refuse {02 03 65}{T}'s request?{05 05 05}
+MSG-018-032	{#1}My lord, word has come from {02 03 65}{T}: by our pact, we are to send troops to {02 0B 65}{T}.{05 05 05}My lord, {02 03 65}{T}'s army has headed for {02 0B 65}{T}. By our pact, we too should send troops.{05 05 05}My lord, {02 03 65}{T} requests a joint army. His forces have already left for {02 0B 65}{T}.{05 05 05}My lord, {02 03 65}{T}'s army has headed for {02 0B 65}{T}. By our pact, we should also march on {02 0B 65}{T}.{05 05 05}
+MSG-018-033	{#1}Hmm, so {02 03 65}{T}'s army has headed for {02 0B 65}{T}... The time to honor our pact has come.{05 05 05}Oh, {02 03 65}{T}'s army has begun marching on {02 0B 65}{T}... By our pact, we must set out too.{05 05 05}Oh, {02 03 65}{T}'s army has moved... I cannot break our pact to take {02 0B 65}{T}.{05 05 05}Hmm, if {02 03 65}{T} has advanced on {02 0B 65}{T}, we must set out too.{05 05 05}
+MSG-018-034	{#1}It can't be helped, but failing our pact with {02 03 65}{T} is troubling.{05 05 05}It may be unavoidable, but breaking our pact with {02 03 65}{T} will draw criticism...{05 05 05}While allied, we must always be ready to move troops.{#2}{T}: failing our pact with him will bring criticism down on us.{05 05 05}
+MSG-018-035	{#1}If we break the pact, we cannot escape criticism...{05 05 05}Repeat this and the people's hearts will turn from us.{05 05 05}We must avoid costly battles, but we cannot ignore the weight of a pact.{#2}{T}: breaking our pact with him would stain our name.{05 05 05}
+MSG-018-036	Select the city of the corps whose expedition will be cancelled.{05 05 05}
+MSG-018-037	Cancelling this corps' expedition will also cancel the reinforcements from {02 0B 65}{T}. Cancel this corps' expedition?{05 05 05}
+MSG-018-038	Cancel this corps' expedition?{05 05 05}
+MSG-018-039	Select the city to rescue.{05 05 05}
+MSG-018-040	Send a relief army to {02 0B 65}{T}?{05 05 05}
+MSG-018-041	Select the city that will send the relief army.{05 05 05}
+MSG-018-042	Send a relief army from {02 0B 65}{T}?{05 05 05}
+MSG-018-043	Select the city (force) to ask for help.{05 05 05}
+MSG-018-044	Ask {02 15 66}{T} for help?{05 05 05}
+MSG-018-045	{#1}{T}I will form a corps to attack {02 0B 65}{T} at once.{05 05 05}Understood. I'll begin preparing the attack on {02 0B 65}{T}.{05 05 05}I'll form the corps at once. I will take {02 0B 65}{T} without fail.{05 05 05}I'll prepare the expedition right away. You'll see {02 0B 65}{T} fall.{05 05 05}
+MSG-018-046	{#1}Prepare to march at once! With me in command, we cannot lose!{05 05 05}Men! We march! Prepare to attack {02 0B 65}{T} at once!{05 05 05}Right! We march on {02 0B 65}{T}! I will take overall command. Inform the officers at once!{05 05 05}
+MSG-018-047	{#1}Prepare to march at once! I will command the reinforcements myself!{#2}{T}I will head for {02 0B 65}{T} at once to reinforce the corps.{05 05 05}I'll prepare at once to reinforce {02 02 65}{T}'s corps.{05 05 05}Understood. I'll hurry so as not to fall behind {02 02 65}{T}'s corps.{05 05 05}
+MSG-018-048	{#1}{T}: I took %d gold and %d food from the people.{#2}{T}, I took %d gold and %d food from the people of {02 0B 65}{T}.{05 05 05}
+MSG-018-049	{#1}{T}: I took %s %d from the people.{#2}{T}, I took %s %d from the people of {02 0B 65}{T}.{05 05 05}
+MSG-018-050	Set a %s here?{05 05 05}
+MSG-018-051	%s has been set.{05 05 05}
+MSG-018-052	{#1}My lord, a strong elite force has gathered.{05 05 05}Rejoice! Hardy soldiers have gathered.{05 05 05}Strong soldiers to support our army have assembled.{05 05 05}I drafted only those who can fight right away.{05 05 05}As you ordered, my lord, I have hired new recruits.{05 05 05}
+MSG-018-053	{#1}Hardy soldiers have gathered under me.{05 05 05}Heh heh, reliable troops have gathered.{05 05 05}
+MSG-018-054	Moved from {02 0B 65}{T} to {02 0C 65}{T}.{05 05 05}
+MSG-018-055	Moved from {02 0B 65}{T} to {02 0C 65}{T}.{05 05 05}
+MSG-018-056	Moved between {02 0B 65}{T} and {02 0C 65}{T}.{05 05 05}
+MSG-018-057	[Fire] (grass, forest, bridge)\nTurns the whole area into a sea of flames.{05 05 05}
+MSG-018-058	[Flood] (water, bridge)\nDams the current and floods the area.{05 05 05}
+MSG-018-059	[Rockfall] (mountain)\nDrops rocks on the enemy's heads.{05 05 05}
+MSG-018-060	[Pitfall] (plains, grass)\nSets a pitfall.{05 05 05}
+MSG-018-061	[Ambush] (forest)\nHides troops in the forest for a surprise attack.{05 05 05}

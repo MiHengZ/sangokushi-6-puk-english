@@ -1,0 +1,104 @@
+# block 40: item descriptions (1-37, Item Info window) and envoy diplomacy dialogue (38-103)
+MSG-040-001	The secrets of war, written by Sun Wu, a great general of Wu in the Spring and Autumn era. Survives in Cao Cao's annotated edition.{05 05 05}
+MSG-040-002	The book of war that Zhuge Liang entrusted to Jiang Wei before his death. Said to cover military orders, formations and more.{05 05 05}
+MSG-040-003	Zuo Qiuming's commentary on Confucius's Spring and Autumn Annals. A favorite of Guan Yu and Du Yu.{05 05 05}
+MSG-040-004	A book of war said to have been compiled by Taigong Wang. Legend says Zhang Liang received it from an immortal.{05 05 05}
+MSG-040-005	A book of war said to have been written by Cao Cao. He burned it himself after Zhang Song mocked it.{05 05 05}
+MSG-040-006	The history written by Sima Qian of Han, covering the age of legend through the reign of Emperor Wu of Former Han.{05 05 05}
+MSG-040-007	A book of the immortals that the mystic Zuo Ci found in a stone wall on Mount Emei. Three volumes: Heaven, Earth and Man.{05 05 05}
+MSG-040-008	The heavenly book that Nanhua Laoxian gave to Zhang Jiao. It tells how to call up wind and rain.{05 05 05}
+MSG-040-009	A sacred book found by the immortal Yu Ji at the Quyang spring. It holds the arts of healing.{05 05 05}
+MSG-040-010	Hua Tuo's own book of medicine. It was kept in a blue bag, hence its name.{05 05 05}
+MSG-040-011	A map of Western Shu's 5 commanderies and 41 counties, drawn in secret by Zhang Song and presented to Liu Bei.{05 05 05}
+MSG-040-012	A picture map of the south drawn by Lu Kai, presented to Zhuge Liang during his southern campaign.{05 05 05}
+MSG-040-013	A horse eight feet tall and red as fire from head to tail. Said to run a thousand li (400 km) in a day.{05 05 05}
+MSG-040-014	"Dilu" refers to a marking on a horse. Horses bearing it were said to bring ill fortune to their riders.{05 05 05}
+MSG-040-015	Cao Cao's favorite horse. He rode it at the royal hunt at Xutian, to which he invited Emperor Xian.{05 05 05}
+MSG-040-016	Cao Cao's favorite horse. Its name means so fast it leaves no shadow behind. A Persian breed.{05 05 05}
+MSG-040-017	The treasured sword Cao Cao borrowed from Wang Yun to assassinate Dong Zhuo. Set with seven jewels.{05 05 05}
+MSG-040-018	Cao Cao's sword, paired with the Qinggang Sword. Its name means "piercing the heavens."{05 05 05}
+MSG-040-019	The partner of the Heaven Reliant Sword. Said to cut through iron like mud. Taken by Zhao Yun at Changban.{05 05 05}
+MSG-040-020	A halberd with crescent-shaped side blades on its head. Lu Bu's favorite weapon.{05 05 05}
+MSG-040-021	Guan Yu's great glaive, made by a smith when he first took up arms. It weighs 82 jin.{05 05 05}
+MSG-040-022	Zhang Fei's steel spear, made by a smith when he first took up arms. It is 18 feet long.{05 05 05}
+MSG-040-023	Cheng Pu's favorite spear, its blade twisted like a snake. He used it in battle against Cai Mao.{05 05 05}
+MSG-040-024	A pair of male and female swords worn by Liu Bei, made by a village smith when he first took up arms.{05 05 05}
+MSG-040-025	Sun Jian's favorite blade. He held it as he commanded in his battles against Dong Zhuo.{05 05 05}
+MSG-040-026	Ji Ling's great glaive. It weighs 50 jin and has a three-pronged blade.{05 05 05}
+MSG-040-027	Dian Wei's favorite halberds, weighing 80 jin each. Stolen by Hu Che'er in the fight against Zhang Xiu.{05 05 05}
+MSG-040-028	Xu Huang's favorite axe. With it he crossed blades with mighty warriors such as Xu Chu, Yan Liang and Guan Yu.{05 05 05}
+MSG-040-029	Huang Gai's iron whip. More of a long iron rod than a whip.{05 05 05}
+MSG-040-030	A variant of the spear with countless iron spikes on its head. The weapon of Shamoke, king of the Wuling tribes.{05 05 05}
+MSG-040-031	A thrown weapon: two iron weights joined by a rope. Wang Shuang's weapon.{05 05 05}
+MSG-040-032	A thrown weapon: a short halberd hurled like a throwing star. Dian Wei's weapon.{05 05 05}
+MSG-040-033	A thrown weapon: small knives made for throwing. Used by Lady Zhurong, Meng Huo's wife.{05 05 05}
+MSG-040-034	A thrown weapon: a halberd with a shortened shaft. Used by Sun Ce and Taishi Ci in the Romance.{05 05 05}
+MSG-040-035	A thrown weapon: a tube that fires short darts by spring power, hidden up the sleeve.{05 05 05}
+MSG-040-036	The seal the First Emperor had carved from the famed jade of Lantian. Regarded as proof of the throne.{05 05 05}
+MSG-040-037	A mysterious item.{05 05 05}
+MSG-040-038	{#1*}, I have come today on my lord's behalf.{05 05 05}I have come today with a matter to discuss with you, Lord {02 02 65}.{#2*}, I come today as {02 03 65}'s envoy.{#3*}, I have come with a request.{05 05 05}I have come with a proposal for you, Lord {02 02 65}.{05 05 05}I have come in place of my lord, {02 03 65}.{05 05 05}
+MSG-040-039	{#1}I have come with a proposal for you, Lord {02 02 65}.{#2*}, I have come to discuss a matter with you.{05 05 05}I have come to negotiate with you, Lord {02 02 65}.{#3*}, I have come to ask something of you.{05 05 05}
+MSG-040-040	{#1*}, what brings you here? Let us hear your business.{#2}Ah, Lord {02 02 65}. What is it? Some grave matter, I take it?{05 05 05}Ah, Lord {02 02 65}. What is your business?{05 05 05}
+MSG-040-041	{#1}I am busy with affairs of state. Please state your business at once.{#2}I am busy with affairs of state. State your business at once.{#3}I have nothing to discuss with you, but I will at least hear your errand.{05 05 05}I have nothing to discuss with you, but I will at least hear your errand.{05 05 05}
+MSG-040-042	{#1}Oh, Lord {02 02 65}! No need for ceremony. Speak freely.{05 05 05}Ah, Lord {02 02 65}. Come, why so formal? State your business.{05 05 05}Why so stiff? Speak your mind.{05 05 05}Well, well, Lord {02 02 65}. Thank you for your trouble.{05 05 05}
+MSG-040-043	{#1*}, is it? No need for ceremony. Speak freely.{#2*}, is it? Why so formal? No need for ceremony. State your business.{05 05 05}No need to be so stiff. What message does Lord {02 03 65} send?{05 05 05}Well, well, Lord {02 02 65}. Thank you for your trouble.{#3*}, welcome. No need for ceremony. Speak freely.{05 05 05}
+MSG-040-044	{#1*}, what brings you here? Let us hear your business.{05 05 05}
+MSG-040-045	To ride into my lands alone takes real nerve. Come, what is your business?{05 05 05}
+MSG-040-046	Lord {02 02 65}, welcome. No need for ceremony. Speak freely.{05 05 05}
+MSG-040-047	{#1}My lord {02 03 65} wishes to form an alliance with you, Lord {02 02 65}.{05 05 05}For the further good of us both, I have come to ask you to ally with us.{05 05 05}How would it be if we formed an alliance and divided the land between us?{05 05 05}My lord wishes to form an alliance with you, Lord {02 02 65}.{05 05 05}My lord wishes to ally with you, Lord {02 02 65}, so that we may aid one another.{05 05 05}
+MSG-040-048	{#1}Let us form an alliance and one day divide the land between us. What say you?{05 05 05}If we fight each other, we only please the other warlords. Why not ally and help one another?{05 05 05}If you and I join forces, no one in this land can stand against us. Well? Will you ally with us?{05 05 05}
+MSG-040-049	{#1}Very well. From now on Lord {02 03 65} is our ally... Tell him we shall fight side by side.{05 05 05}Very well. Tell Lord {02 03 65} we will gladly lend our aid.{05 05 05}I accept. Tell Lord {02 03 65} we will spare no effort to help.{05 05 05}Just what we hoped for! An alliance with Lord {02 03 65} is what I wanted too.{05 05 05}
+MSG-040-050	{#1}I accept. Talking with you today has been most worthwhile.{05 05 05}Good! With you on our side, I feel much stronger. Let us help one another.{05 05 05}Just what I hoped for! With you as an ally, I could not feel stronger.{#2*}, since you have come in person, I can hardly refuse.{05 05 05}
+MSG-040-051	{#1}That takes a weight off my shoulders. My lord will be delighted.{05 05 05}So my task is accomplished. What a relief.{05 05 05}Thank you. Now I can go home with my head held high.{05 05 05}Is that so? Good, good! At last, a weight off my shoulders.{05 05 05}Ah, such welcome words! I must tell my lord as soon as I can. I shall take my leave...{05 05 05}
+MSG-040-052	{#1}Thank you. It seems we will get along well from now on.{#2}Ah, I am glad. It was worth coming in person.{05 05 05}I am relieved to hear it. It was worth coming here.{05 05 05}
+MSG-040-053	{#1}No one can be trusted so easily in these troubled times. There will be no alliance.{#2}Please leave. Be grateful you go home alive.{#3}I refuse! Leave at once, and be grateful you go home alive.{#4}Please leave. An alliance with {02 03 65} is of no benefit to us.{05 05 05}I refuse! Go back and tell {02 03 65} that {02 01 65} has not sunk so low as to ally with such a one!{05 05 05}
+MSG-040-054	{#1}I refuse! Leave at once, and be grateful you go home alive.{#2}Please leave. Be grateful you go home alive.{#3}Ha! An alliance, you say? If you wish to ally with us, you must show proper respect.{05 05 05}If you were a person worth trusting, there would be no problem...{05 05 05}
+MSG-040-055	{#1}If only I had argued better, I might have won over Lord {02 02 65}...{#2}I see... It is a pity, but it cannot be helped. I will say no more.{05 05 05}What! Is that your answer? I cannot understand what you are thinking, Lord {02 02 65}.{05 05 05}We have been slighted. I will withdraw for now.{05 05 05}
+MSG-040-056	{#1}We humbled ourselves, and you grow arrogant! You will regret this when it is too late!{05 05 05}How rude! Such a reply shows the measure of your worth, Lord {02 02 65}.{05 05 05}Ha, Lord {02 02 65} cannot see what lies ahead. Still, I expected as much.{05 05 05}
+MSG-040-057	{#1}We have been slighted. I shall withdraw for now.{#2}We have been slighted. I will withdraw for now.{05 05 05}Even my words could not move you... It is galling, but it cannot be helped.{05 05 05}I came in person to persuade you, and yet... A pity, but it cannot be helped.{05 05 05}
+MSG-040-058	{#1}We ask you to send troops to join our attack on {02 0B 65}.{05 05 05}For our attack on {02 0B 65}, I have come to ask you to lend us your strength, Lord {02 02 65}.{05 05 05}When our army marches on {02 0B 65}, I have come to ask you to send troops as well, Lord {02 02 65}.{05 05 05}
+MSG-040-059	{#1}I will soon march on {02 0B 65}, and I would like your help.{05 05 05}We will soon attack {02 0B 65}, and we would like you to send troops as well.{05 05 05}
+MSG-040-060	{#1}Very well. When Lord {02 03 65} marches, we will help without reservation.{#2}Very well. Tell Lord {02 03 65} that we will spare no effort to help.{05 05 05}Very well. Tell Lord {02 03 65} we will join the attack on {02 0B 65}.{05 05 05}
+MSG-040-061	{#1}Very well. When you march, we will lend our aid.{05 05 05}Very well. When you march, we will help without reservation.{05 05 05}
+MSG-040-062	{#1}I am sorry, but we have no forces to spare right now.{05 05 05}I am sorry. We have no troops to spare at the moment.{05 05 05}
+MSG-040-063	{#1}I refuse! Asking for troops at a time like this is far too convenient!{05 05 05}Go back and tell {02 03 65}: we have troops to capture you, but none to help you!{05 05 05}
+MSG-040-064	I refuse! Asking for troops at a time like this is far too convenient!{05 05 05}
+MSG-040-065	{#1}My lord has appointed you {02 3D 65}, Lord {02 02 65}. Please accept.{05 05 05}My lord has recommended you to the throne as {02 3D 65}, Lord {02 02 65}. Please accept.{05 05 05}
+MSG-040-066	I appoint you {02 3D 65}. Please accept.{05 05 05}
+MSG-040-067	{#1}A small token from my lord. Please accept it.{05 05 05}My lord is always thinking of you, Lord {02 02 65}. It is only a token, but please accept it.{05 05 05}My lord, thinking of you, Lord {02 02 65}, has sent me. Please accept this.{05 05 05}
+MSG-040-068	{#1}It is only a small token. Please accept it.{#2}Please accept this as a sign of our friendship.{05 05 05}We always hear of your achievements. It is only a little, but please accept it.{05 05 05}
+MSG-040-069	{#1}Well, well! Tell Lord {02 03 65} I am grateful for Lord {02 03 65}'s kindness.{05 05 05}I accept. Please give Lord {02 03 65} my warmest regards.{05 05 05}I gratefully accept. I am grateful for Lord {02 03 65}'s kindness.{05 05 05}
+MSG-040-070	{#1}I gratefully accept. I thank you for your kindness.{05 05 05}Oh, this is too generous. I gratefully accept.{05 05 05}
+MSG-040-071	{#1}I am sorry, but I have no wish to accept charity from Lord {02 03 65}.{#2}I appreciate the thought, but I have no wish to accept such things.{05 05 05}I am sorry, but I have no wish to accept charity from Lord {02 03 65}.{05 05 05}
+MSG-040-072	{#1}You think you can win me over with this? Are you mocking me?!{05 05 05}Please leave. Anyone who tries to buy favor with such things is rotten to the core.{05 05 05}Envoy, tell Lord {02 03 65} that I am not one to be fooled by such things!{05 05 05}
+MSG-040-073	{#1}You think you can win me over with this? Are you mocking me?!{#2}You think you can win me over with this? Are you mocking me?!{05 05 05}Such a gift is an insult. I am displeased. Please leave.{05 05 05}
+MSG-040-074	{#1}Submit to us. My lord will treat you well.{05 05 05}I have come to urge you to become our vassal, Lord {02 02 65}. Please consider your answer carefully.{05 05 05}I come today as an envoy to urge you to submit. If you value the people's peace, there is only one answer.{05 05 05}Become a vassal of our force. Then the safety of your lands will be guaranteed.{05 05 05}
+MSG-040-075	{#1}I have come to urge you to submit. Join us and help me bring peace to the land. What say you?{#2}Submit to me. If you value the people's peace, it is your best choice.{#3}Submit to me. If you value the people's peace, it is your best choice.{05 05 05}I have come in person today to urge you to submit. I think it is not a bad offer for you either...{05 05 05}
+MSG-040-076	I have come to urge you to submit. Join us and help my lord unite the realm. What say you?{05 05 05}
+MSG-040-077	{#1}Why does the dragon hide in the depths of the pool... At times one must endure shame.{05 05 05}Very well. From now on, I shall look to Lord {02 03 65} as my overlord.{05 05 05}It is bitter, but I shall submit with good grace. My regards to Lord {02 03 65}...{05 05 05}
+MSG-040-078	{#1}Hmm, very well. I shall follow you.{05 05 05}Why does the dragon hide in the depths of the pool... At times one must endure shame... I shall follow you.{05 05 05}
+MSG-040-079	{#1}I cannot betray those who look up to me. Now, please leave.{#2}Our army can still fight. Tell Lord {02 03 65} there is no need for concern.{#3*}, tell them: if they want my land, I will face them anytime!{05 05 05}I cannot betray those who look up to me. Now, please leave.{05 05 05}
+MSG-040-080	{#1}Submit, you say? You mock me! I should have your head right now!{#2}Submit, you say? You mock me! I should have your head right now!{#3}So {02 01 65} is taken for a fool. Get out of my sight at once!{#4}Submit, you say? You mock me! I should send {02 03 65} your head right now!{05 05 05}So {02 01 65} is taken for a fool. Get out of my sight at once!{05 05 05}
+MSG-040-081	{#1}I have come to call on you to surrender. The wise course is to hand over your castle to us at once.{05 05 05}I have come to urge your surrender. Hand over your castle at once, and your people's lives will be spared.{05 05 05}Surrender to us at once, or we shall meet in battle. Think it over carefully before you decide.{05 05 05}I have come to urge you to surrender. Why go on fighting a useless war?{05 05 05}
+MSG-040-082	{#1}I guarantee your life. Surely it is your duty to surrender and keep your people safe.{#2}I guarantee your life. Surely it is your duty to surrender and keep your people safe.{05 05 05}Surrender to us at once, or we shall meet in battle. Think it over carefully before you decide.{05 05 05}
+MSG-040-083	{#1}...V-very well. I surrender.{05 05 05}I have no will left to fight... It cannot be helped.{05 05 05}Such is the way of this troubled age, but it is bitter...{05 05 05}
+MSG-040-084	{#1}I accept. In return, I ask that there be no plundering when you enter the city.{05 05 05}I accept. I will hand over the castle at once. In return, I ask that there be no plundering when you enter.{05 05 05}
+MSG-040-085	{#1*}, we may be your vassals, but we have no intention of becoming your subjects. Please leave.{#2*}, we may look to you as our overlord, but we will not surrender to you. Please leave.{05 05 05}
+MSG-040-086	{#1}We may be your vassals, but we have no intention of becoming your subjects. Please leave.{05 05 05}We may look to you as our overlord, but we have no intention of surrendering. Please leave.{05 05 05}
+MSG-040-087	{#1}Hmph, go back and tell Lord {02 03 65}: even if I surrender, I will never serve you!{#2}Hmph, go back and tell Lord {02 03 65}: even if I surrender, I will never serve a cur like you!{05 05 05}Don't make me laugh. I will not live in disgrace as Lord {02 03 65}'s subject.{05 05 05}
+MSG-040-088	You come in person to demand my surrender... I don't want your life, but I won't surrender either.{05 05 05}
+MSG-040-089	{#1}I have come to ask you to release {02 04 65} of our army.{05 05 05}I have come to ask for the return of a captive. I beg your generosity...{05 05 05}Would you hand over {02 04 65} of our army? I beg your indulgence.{05 05 05}
+MSG-040-090	{#1*}, I beg you. Please hand {02 04 65} over to us.{#2*}, would you return {02 04 65} of our army, who is now your captive?{#3*}, would you hand {02 04 65} over to us?{05 05 05}
+MSG-040-091	{#1}Very well. I will return Lord {02 04 65} at once. Give my regards to Lord {02 03 65}.{#2}Very well. I will return Lord {02 04 65} at once. Give my regards to Lord {02 03 65}.{05 05 05}Very well. I will return the captive. Tell Lord {02 03 65} that we have no wish to fight.{05 05 05}
+MSG-040-092	{#1}Very well. I will return Lord {02 04 65} at once.{#2}Very well. I will return Lord {02 04 65} at once.{05 05 05}Very well. For your sake, I will hand over the captive this time.{05 05 05}
+MSG-040-093	{#1}In honor of Lord {02 04 65}'s unwavering loyalty, I will let them go.{05 05 05}In honor of Lord {02 04 65}'s unwavering loyalty, I will let them go.{05 05 05}
+MSG-040-094	{#1}I will return them this time, but if they are ever our captive again, there will be no mercy.{#2}I will return them this time, but if they are ever our captive again, there will be no mercy.{05 05 05}Very well. But if we meet on the battlefield again, there will be no mercy. There will be no second chance.{05 05 05}
+MSG-040-095	{#1}Don't be absurd. I will not give them back so easily. Please leave.{#2*}, if you want them back, there is a proper way to ask. This is no way to talk.{05 05 05}A pity. I would not mind returning them, but Lord {02 04 65} says they do not wish to go back.{05 05 05}
+MSG-040-096	{#1}Then how about an exchange for {02 05 65}, whom you hold captive?{05 05 05}If it is an exchange for {02 05 65}, whom you hold captive, I will hand over Lord {02 04 65}.{05 05 05}
+MSG-040-097	{#1}Then how about an exchange for {02 05 65}, whom you hold captive?{05 05 05}If it is an exchange for {02 05 65}, whom you hold captive, I will hand over Lord {02 04 65}.{05 05 05}
+MSG-040-098	{#1}I understand. I am deeply grateful for your mercy, Lord {02 02 65}.{05 05 05}Very well. My lord will surely be pleased.{05 05 05}
+MSG-040-099	Very well. It was worth coming in person.{05 05 05}
+MSG-040-100	{#1}Ugh, I cannot decide this on my own. Let us forget this conversation...{05 05 05}Ha, that will not do. The talks have failed.{05 05 05}
+MSG-040-101	Is that so? Then I won't press you. I'll just have to take them by force.{05 05 05}
+MSG-040-102	{#1*}! You dare to make an enemy of me?!{#2*}, {02 03 65} has broken off our alliance. That one can no longer be trusted.{05 05 05}
+MSG-040-103	{#1*}! Have you forgotten all I have done for you?!{#2*}, {02 03 65} has declared independence. Such a person must not be trusted.{05 05 05}

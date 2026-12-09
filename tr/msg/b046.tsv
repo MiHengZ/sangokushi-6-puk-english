@@ -1,0 +1,422 @@
+# block 46: war council reports (odd = adviser, even = lord's own thoughts). Composite entries copied.
+MSG-046-054	{#1}{@D7:B3}{05 05 05}
+MSG-046-055	{@D8:B3}{05 05 05}
+MSG-046-056	{#1}{@D9:B3}{05 05 05}
+MSG-046-057	{@DA:B3}{05 05 05}
+MSG-046-062	{#1}{@D7:B3}{T}{0A}{@F1:B3}{T}{0A}{@F3:B3}{05 05 05}
+MSG-046-063	{@D8:B3}{T}{0A}{@F2:B3}{T}{0A}{@F5:B3}{05 05 05}
+MSG-046-064	{#1}{@D9:B3}{T}{0A}{@F1:B3}{T}{0A}{@F3:B3}{05 05 05}
+MSG-046-065	{@DA:B3}{T}{0A}{@F2:B3}{T}{0A}{@F5:B3}{05 05 05}
+MSG-046-079	{#1}{@D7:B3}{T}{0A}{@F1:B3}{T}{0A}{@02:B4}{05 05 05}
+MSG-046-080	{@D8:B3}{T}{0A}{@F2:B3}{T}{0A}{@03:B4}{05 05 05}
+MSG-046-081	{#1}{@D9:B3}{T}{0A}{@F1:B3}{T}{0A}{@02:B4}{05 05 05}
+MSG-046-082	{@DA:B3}{T}{0A}{@F2:B3}{T}{0A}{@03:B4}{05 05 05}
+MSG-046-091	{#1}{@D7:B3}{T}{0A}{@F1:B3}{T}{0A}{@0E:B4}{05 05 05}
+MSG-046-092	{@D8:B3}{T}{0A}{@F2:B3}{T}{0A}{@0F:B4}{05 05 05}
+MSG-046-093	{#1}{@D9:B3}{T}{0A}{@F1:B3}{T}{0A}{@0E:B4}{05 05 05}
+MSG-046-094	{@DA:B3}{T}{0A}{@F2:B3}{T}{0A}{@0F:B4}{05 05 05}
+MSG-046-097	{#1}{@D7:B3}{T}{0A}{@F1:B3}{05 05 05}
+MSG-046-098	{@D8:B3}{T}{0A}{@F2:B3}{05 05 05}
+MSG-046-099	{#1}{@D9:B3}{T}{0A}{@F1:B3}{05 05 05}
+MSG-046-100	{@DA:B3}{T}{0A}{@F2:B3}{05 05 05}
+MSG-046-101	{#1}{@18:B4}{T}{0A}{@F3:B3}{05 05 05}
+MSG-046-102	{@19:B4}{T}{0A}{@F5:B3}{05 05 05}
+MSG-046-103	{#1}{@1A:B4}{T}{0A}{@F3:B3}{05 05 05}
+MSG-046-104	{@1B:B4}{T}{0A}{@F5:B3}{05 05 05}
+MSG-046-113	{#1}{@18:B4}{T}{0A}{@02:B4}{05 05 05}
+MSG-046-114	{@19:B4}{T}{0A}{@03:B4}{05 05 05}
+MSG-046-115	{#1}{@1A:B4}{T}{0A}{@02:B4}{05 05 05}
+MSG-046-116	{@1B:B4}{T}{0A}{@03:B4}{05 05 05}
+MSG-046-121	{#1}{@18:B4}{T}{0A}{@0E:B4}{05 05 05}
+MSG-046-122	{@19:B4}{T}{0A}{@0F:B4}{05 05 05}
+MSG-046-123	{#1}{@1A:B4}{T}{0A}{@0E:B4}{05 05 05}
+MSG-046-124	{@1B:B4}{T}{0A}{@0F:B4}{05 05 05}
+MSG-046-125	{#1}{@18:B4}{05 05 05}
+MSG-046-126	{@19:B4}{05 05 05}
+MSG-046-127	{#1}{@1A:B4}{05 05 05}
+MSG-046-128	{@1B:B4}{05 05 05}
+MSG-046-129	{#1}{@34:B4}{T}{0A}{@F3:B3}{05 05 05}
+MSG-046-130	{@35:B4}{T}{0A}{@F5:B3}{05 05 05}
+MSG-046-131	{#1}{@36:B4}{T}{0A}{@F3:B3}{05 05 05}
+MSG-046-132	{@37:B4}{T}{0A}{@F5:B3}{05 05 05}
+MSG-046-141	{#1}{@34:B4}{T}{0A}{@02:B4}{05 05 05}
+MSG-046-142	{@35:B4}{T}{0A}{@03:B4}{05 05 05}
+MSG-046-143	{#1}{@36:B4}{T}{0A}{@02:B4}{05 05 05}
+MSG-046-144	{@37:B4}{T}{0A}{@03:B4}{05 05 05}
+MSG-046-149	{#1}{@34:B4}{T}{0A}{@0E:B4}{05 05 05}
+MSG-046-150	{@35:B4}{T}{0A}{@0F:B4}{05 05 05}
+MSG-046-151	{#1}{@36:B4}{T}{0A}{@0E:B4}{05 05 05}
+MSG-046-152	{@37:B4}{T}{0A}{@0F:B4}{05 05 05}
+MSG-046-153	{#1}{@34:B4}{05 05 05}
+MSG-046-154	{@35:B4}{05 05 05}
+MSG-046-155	{#1}{@36:B4}{05 05 05}
+MSG-046-156	{@37:B4}{05 05 05}
+MSG-046-157	{#1}{@4E:B4}{T}{0A}{@F3:B3}{05 05 05}
+MSG-046-158	{@4F:B4}{T}{0A}{@F5:B3}{05 05 05}
+MSG-046-161	{#1}{@4E:B4}{T}{0A}{@FC:B3}{05 05 05}
+MSG-046-162	{@4F:B4}{T}{0A}{@FD:B3}{05 05 05}
+MSG-046-163	{#1}{@4E:B4}{T}{0A}{@02:B4}{05 05 05}
+MSG-046-164	{@4F:B4}{T}{0A}{@03:B4}{05 05 05}
+MSG-046-165	{#1}{@4E:B4}{T}{0A}{@08:B4}{05 05 05}
+MSG-046-166	{@4F:B4}{T}{0A}{@09:B4}{05 05 05}
+MSG-046-167	{#1}{@4E:B4}{T}{0A}{@0E:B4}{05 05 05}
+MSG-046-168	{@4F:B4}{T}{0A}{@0F:B4}{05 05 05}
+MSG-046-169	{#1}{@4E:B4}{05 05 05}
+MSG-046-170	{@4F:B4}{05 05 05}
+MSG-046-171	{#1}{@F3:B3}{05 05 05}
+MSG-046-172	{@F5:B3}{05 05 05}
+MSG-046-173	{#1}{@FC:B3}{05 05 05}
+MSG-046-174	{@FD:B3}{05 05 05}
+MSG-046-175	{#1}{@02:B4}{05 05 05}
+MSG-046-176	{@03:B4}{05 05 05}
+MSG-046-177	{#1}{@08:B4}{05 05 05}
+MSG-046-178	{@09:B4}{05 05 05}
+MSG-046-179	{#1}{@0E:B4}{05 05 05}
+MSG-046-180	{@0F:B4}{05 05 05}
+MSG-046-181	{#1}{@66:B4}{05 05 05}
+MSG-046-182	{@6B:B4}{05 05 05}
+MSG-046-193	{#1}{@72:B4}{T}{0A}{@75:B4}{T}{0A}{@77:B4}{T}{0A}{@79:B4}{05 05 05}
+MSG-046-194	{@73:B4}{T}{0A}{@76:B4}{T}{0A}{@78:B4}{T}{0A}{@7A:B4}{05 05 05}
+MSG-046-204	{#1}{@72:B4}{T}{0A}{@75:B4}{T}{0A}{@77:B4}{T}{0A}{@7D:B4}{05 05 05}
+MSG-046-205	{@73:B4}{T}{0A}{@76:B4}{T}{0A}{@78:B4}{T}{0A}{@7E:B4}{05 05 05}
+MSG-046-208	{#1}{@72:B4}{T}{0A}{@75:B4}{T}{0A}{@77:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-209	{@73:B4}{T}{0A}{@76:B4}{T}{0A}{@78:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-212	{#1}{@72:B4}{T}{0A}{@75:B4}{T}{0A}{@77:B4}{05 05 05}
+MSG-046-213	{@73:B4}{T}{0A}{@76:B4}{T}{0A}{@78:B4}{05 05 05}
+MSG-046-214	{#1}{@72:B4}{T}{0A}{@75:B4}{T}{0A}{@87:B4}{T}{0A}{@79:B4}{05 05 05}
+MSG-046-215	{@73:B4}{T}{0A}{@76:B4}{T}{0A}{@88:B4}{T}{0A}{@7A:B4}{05 05 05}
+MSG-046-218	{#1}{@72:B4}{T}{0A}{@75:B4}{T}{0A}{@87:B4}{T}{0A}{@7D:B4}{05 05 05}
+MSG-046-219	{@73:B4}{T}{0A}{@76:B4}{T}{0A}{@88:B4}{T}{0A}{@7E:B4}{05 05 05}
+MSG-046-220	{#1}{@72:B4}{T}{0A}{@75:B4}{T}{0A}{@87:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-221	{@73:B4}{T}{0A}{@76:B4}{T}{0A}{@88:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-222	{#1}{@72:B4}{T}{0A}{@75:B4}{T}{0A}{@87:B4}{05 05 05}
+MSG-046-223	{@73:B4}{T}{0A}{@76:B4}{T}{0A}{@88:B4}{05 05 05}
+MSG-046-224	{#1}{@72:B4}{T}{0A}{@75:B4}{05 05 05}
+MSG-046-225	{@73:B4}{T}{0A}{@76:B4}{05 05 05}
+MSG-046-226	{#1}{@72:B4}{T}{0A}{@93:B4}{T}{0A}{@79:B4}{05 05 05}
+MSG-046-227	{@73:B4}{T}{0A}{@94:B4}{T}{0A}{@7A:B4}{05 05 05}
+MSG-046-230	{#1}{@72:B4}{T}{0A}{@93:B4}{T}{0A}{@7D:B4}{05 05 05}
+MSG-046-231	{@73:B4}{T}{0A}{@94:B4}{T}{0A}{@7E:B4}{05 05 05}
+MSG-046-232	{#1}{@72:B4}{T}{0A}{@93:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-233	{@73:B4}{T}{0A}{@94:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-234	{#1}{@72:B4}{T}{0A}{@93:B4}{05 05 05}
+MSG-046-235	{@73:B4}{T}{0A}{@94:B4}{05 05 05}
+MSG-046-236	{#1}{@72:B4}{T}{0A}{@9D:B4}{T}{0A}{@79:B4}{05 05 05}
+MSG-046-237	{@73:B4}{T}{0A}{@9E:B4}{T}{0A}{@7A:B4}{05 05 05}
+MSG-046-240	{#1}{@72:B4}{T}{0A}{@9D:B4}{T}{0A}{@7D:B4}{05 05 05}
+MSG-046-241	{@73:B4}{T}{0A}{@9E:B4}{T}{0A}{@7E:B4}{05 05 05}
+MSG-046-242	{#1}{@72:B4}{T}{0A}{@9D:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-243	{@73:B4}{T}{0A}{@9E:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-244	{#1}{@72:B4}{T}{0A}{@9D:B4}{05 05 05}
+MSG-046-245	{@73:B4}{T}{0A}{@9E:B4}{05 05 05}
+MSG-046-246	{#1}{@72:B4}{05 05 05}
+MSG-046-247	{@73:B4}{05 05 05}
+MSG-046-248	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@B1:B4}{T}{0A}{@77:B4}{T}{0A}{@79:B4}{05 05 05}
+MSG-046-249	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@B2:B4}{T}{0A}{@78:B4}{T}{0A}{@7A:B4}{05 05 05}
+MSG-046-260	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@B1:B4}{T}{0A}{@77:B4}{T}{0A}{@7D:B4}{05 05 05}
+MSG-046-261	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@B2:B4}{T}{0A}{@78:B4}{T}{0A}{@7E:B4}{05 05 05}
+MSG-046-262	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@B1:B4}{T}{0A}{@77:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-263	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@B2:B4}{T}{0A}{@78:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-264	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@B1:B4}{T}{0A}{@77:B4}{05 05 05}
+MSG-046-265	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@B2:B4}{T}{0A}{@78:B4}{05 05 05}
+MSG-046-266	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@B1:B4}{T}{0A}{@87:B4}{T}{0A}{@79:B4}{05 05 05}
+MSG-046-267	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@B2:B4}{T}{0A}{@88:B4}{T}{0A}{@7A:B4}{05 05 05}
+MSG-046-268	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@B1:B4}{T}{0A}{@87:B4}{T}{0A}{@7D:B4}{05 05 05}
+MSG-046-269	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@B2:B4}{T}{0A}{@88:B4}{T}{0A}{@7E:B4}{05 05 05}
+MSG-046-270	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@B1:B4}{T}{0A}{@87:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-271	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@B2:B4}{T}{0A}{@88:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-272	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@B1:B4}{T}{0A}{@87:B4}{05 05 05}
+MSG-046-273	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@B2:B4}{T}{0A}{@88:B4}{05 05 05}
+MSG-046-274	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@B1:B4}{05 05 05}
+MSG-046-275	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@B2:B4}{05 05 05}
+MSG-046-276	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@93:B4}{T}{0A}{@79:B4}{05 05 05}
+MSG-046-277	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@94:B4}{T}{0A}{@7A:B4}{05 05 05}
+MSG-046-278	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@93:B4}{T}{0A}{@7D:B4}{05 05 05}
+MSG-046-279	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@94:B4}{T}{0A}{@7E:B4}{05 05 05}
+MSG-046-280	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@93:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-281	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@94:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-282	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@93:B4}{05 05 05}
+MSG-046-283	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@94:B4}{05 05 05}
+MSG-046-284	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@9D:B4}{T}{0A}{@79:B4}{05 05 05}
+MSG-046-285	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@9E:B4}{T}{0A}{@7A:B4}{05 05 05}
+MSG-046-286	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@9D:B4}{T}{0A}{@7D:B4}{05 05 05}
+MSG-046-287	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@9E:B4}{T}{0A}{@7E:B4}{05 05 05}
+MSG-046-288	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@9D:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-289	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@9E:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-290	{#1}{@AA:B4}{T}{0A}{@AF:B4}{T}{0A}{@9D:B4}{05 05 05}
+MSG-046-291	{@AD:B4}{T}{0A}{@B0:B4}{T}{0A}{@9E:B4}{05 05 05}
+MSG-046-292	{#1}{@AA:B4}{T}{0A}{@AF:B4}{05 05 05}
+MSG-046-293	{@AD:B4}{T}{0A}{@B0:B4}{05 05 05}
+MSG-046-294	{#1}{@DD:B4}{T}{0A}{@DF:B4}{05 05 05}
+MSG-046-295	{@DE:B4}{T}{0A}{@E0:B4}{05 05 05}
+MSG-046-296	{#1}{@E1:B4}{T}{0A}{@DF:B4}{05 05 05}
+MSG-046-297	{@E2:B4}{T}{0A}{@E0:B4}{05 05 05}
+MSG-046-299	{@E4:B4}{05 05 05}
+MSG-046-300	{@E3:B4}{05 05 05}
+MSG-046-310	{#1}{@DD:B4}{T}{0A}{@E7:B4}{05 05 05}
+MSG-046-311	{@DE:B4}{T}{0A}{@E8:B4}{05 05 05}
+MSG-046-314	{#1}{@DD:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-315	{@DE:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-316	{#1}{@DD:B4}{T}{0A}{@ED:B4}{05 05 05}
+MSG-046-317	{@DE:B4}{T}{0A}{@EE:B4}{05 05 05}
+MSG-046-320	{#1}{@E1:B4}{T}{0A}{@E7:B4}{05 05 05}
+MSG-046-321	{@E2:B4}{T}{0A}{@E8:B4}{05 05 05}
+MSG-046-322	{#1}{@E1:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-323	{@E2:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-324	{#1}{@E1:B4}{T}{0A}{@ED:B4}{05 05 05}
+MSG-046-325	{@E2:B4}{T}{0A}{@EE:B4}{05 05 05}
+MSG-046-326	{#1}{@DD:B4}{T}{0A}{@F7:B4}{05 05 05}
+MSG-046-327	{@DE:B4}{T}{0A}{@F8:B4}{05 05 05}
+MSG-046-331	{@DE:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-332	{@DD:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-334	{#1}{@DD:B4}{T}{0A}{@FF:B4}{05 05 05}
+MSG-046-335	{@DE:B4}{T}{0A}{@00:B5}{05 05 05}
+MSG-046-338	{#1}{@E1:B4}{T}{0A}{@F7:B4}{05 05 05}
+MSG-046-339	{@E2:B4}{T}{0A}{@F8:B4}{05 05 05}
+MSG-046-341	{@E2:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-342	{@E1:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-344	{#1}{@E1:B4}{T}{0A}{@FF:B4}{05 05 05}
+MSG-046-345	{@E2:B4}{T}{0A}{@00:B5}{05 05 05}
+MSG-046-347	{@DE:B4}{T}{0A}{@0C:B5}{05 05 05}
+MSG-046-351	{@DE:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-352	{@DD:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-355	{@DE:B4}{05 05 05}
+MSG-046-356	{@DD:B4}{05 05 05}
+MSG-046-358	{#1}{@E1:B4}{T}{0A}{@0B:B5}{05 05 05}
+MSG-046-359	{@E2:B4}{T}{0A}{@0C:B5}{05 05 05}
+MSG-046-361	{@E2:B4}{T}{0A}{@82:B4}{05 05 05}
+MSG-046-362	{@E1:B4}{T}{0A}{@81:B4}{05 05 05}
+MSG-046-365	{@E2:B4}{05 05 05}
+MSG-046-366	{@E1:B4}{05 05 05}
+MSG-046-369	{@E4:B4}{05 05 05}
+MSG-046-370	{@E3:B4}{05 05 05}
+MSG-046-373	{#1}{@26:B5}{T}{0A}{@77:B4}{05 05 05}
+MSG-046-374	{@27:B5}{T}{0A}{@78:B4}{05 05 05}
+MSG-046-377	{#1}{@26:B5}{T}{0A}{@87:B4}{05 05 05}
+MSG-046-378	{@27:B5}{T}{0A}{@88:B4}{05 05 05}
+MSG-046-379	{#1}{@26:B5}{05 05 05}
+MSG-046-380	{@27:B5}{05 05 05}
+MSG-046-391	{#1}{@38:B5}{T}{0A}{@3A:B5}{05 05 05}
+MSG-046-392	{@39:B5}{T}{0A}{@3B:B5}{05 05 05}
+MSG-046-397	{#1}{@38:B5}{T}{0A}{@3E:B5}{05 05 05}
+MSG-046-398	{@39:B5}{T}{0A}{@3F:B5}{05 05 05}
+MSG-046-401	{#1}{@38:B5}{T}{0A}{@42:B5}{05 05 05}
+MSG-046-402	{@39:B5}{T}{0A}{@43:B5}{05 05 05}
+MSG-046-405	{#1}{@46:B5}{T}{0A}{@3A:B5}{05 05 05}
+MSG-046-406	{@47:B5}{T}{0A}{@3B:B5}{05 05 05}
+MSG-046-409	{#1}{@46:B5}{T}{0A}{@3E:B5}{05 05 05}
+MSG-046-410	{@47:B5}{T}{0A}{@3F:B5}{05 05 05}
+MSG-046-411	{#1}{@46:B5}{T}{0A}{@42:B5}{05 05 05}
+MSG-046-412	{@47:B5}{T}{0A}{@43:B5}{05 05 05}
+MSG-046-415	{#1}{@E3:B4}{05 05 05}
+MSG-046-416	{@E4:B4}{05 05 05}
+MSG-046-037	{#1}me{05 05 05}you{05 05 05}
+MSG-046-001	{#1}I'll head out now to relieve {02 0B 65}{T}.{05 05 05}I'll go to the relief of {02 0B 65}{T} at once.{05 05 05}I'll hurry to {02 0B 65}{T}. Leave it to me.{05 05 05}
+MSG-046-002	{#1}I'll head out now to relieve {02 0B 65}{T}.{05 05 05}Let's go to the relief of {02 0B 65}{T} at once!{05 05 05}I'll go to relieve {02 0B 65}{T} myself.{05 05 05}
+MSG-046-003	{#1}I'll head for {02 0B 65}{T} now. I'll help {02 15 66}{T}'s army and win results without fail!{05 05 05}I'll head for {02 0B 65}{T} at once. I'll give my all to meet your expectations, my lord.{05 05 05}I'll hurry to {02 0B 65}{T}. I'll help {02 15 66}{T}'s army and bring back good news without fail!{05 05 05}
+MSG-046-004	{#1}Good, let's go! I'll help {02 15 66}{T}'s army and take {02 0B 65}{T} without fail!{05 05 05}Good, let's fight alongside {02 15 66}{T}'s army!{05 05 05}Our target is {02 0B 65}!{05 05 05}Let's head for {02 0B 65}{T} at once and fight alongside {02 15 66}{T}'s army!{05 05 05}
+MSG-046-005	Choose an action.{05 05 05}
+MSG-046-006	{#1*} and %d cities in all are under threat from enemy forces, we hear.{05 05 05}
+MSG-046-007	Hmm, enemy forces are heading for {02 0B 65}{T} and %d cities in all...{05 05 05}
+MSG-046-008	{#1}Word has come that enemy forces are heading for {02 0B 65}{T}.{05 05 05}
+MSG-046-009	Hmm, enemy forces are heading for {02 0B 65}{T}...{05 05 05}
+MSG-046-010	{#1}It seems other corps besides ours are also marching on {02 0B 65}{T}.{05 05 05}
+MSG-046-011	Hmm, it seems other corps besides ours are also marching on {02 0B 65}{T}.{05 05 05}
+MSG-046-012	{#1}As far as we know, no corps is about to attack {02 0B 65}{T}.{05 05 05}
+MSG-046-013	Hmm, it seems no corps is about to attack {02 0B 65}{T}.{05 05 05}
+MSG-046-014	{#1}As far as we know, no corps is about to attack any of our cities.{05 05 05}
+MSG-046-015	Hmm, it seems no corps is about to attack any of our cities.{05 05 05}
+MSG-046-016	{#1}I will report on each city. Please choose a city. Choose "Done" to end the war council.{05 05 05}
+MSG-046-017	Choose a city to hear its report. Choose "Done" to end the war council!{05 05 05}
+MSG-046-018	{#1}Cities where you can cancel an expedition or request reinforcements are marked.{05 05 05}
+MSG-046-019	Cities where you can cancel an expedition or request reinforcements are marked.{05 05 05}
+MSG-046-020	{#1*} is not under any power's control.{05 05 05}
+MSG-046-021	{02 0B 65}{T} is not yet under any power's control, but sooner or later...{05 05 05}
+MSG-046-022	{#1*}: a corps led by {@C7:B3} is heading there.{05 05 05}
+MSG-046-023	{02 0B 65}{T}: a corps led by {@C7:B3} is heading there.{05 05 05}
+MSG-046-024	{#1*}me{#2}you{#3*}{05 05 05}
+MSG-046-025	{#1*}: besides the corps led by {@C7:B3}, %d more corps are heading there.{05 05 05}
+MSG-046-026	{02 0B 65}{T}: besides the corps led by {@C7:B3}, %d more corps are heading there.{05 05 05}
+MSG-046-027	{#1*}: {02 15 66}{T}'s army seems to be heading there.{05 05 05}
+MSG-046-028	{02 0B 65}{T}: {02 15 66}{T}'s army seems to be heading there.{05 05 05}
+MSG-046-029	{#1*}: several powers, {02 15 66}{T} among them, seem set on taking {02 0B 65}{T}.{05 05 05}
+MSG-046-030	{02 15 66}{T} and several other powers seem set on taking {02 0B 65}{T}.{05 05 05}
+MSG-046-031	{#1*}: besides our army, other powers' forces seem to be heading there.{05 05 05}
+MSG-046-032	{02 0B 65}{T}: besides our army, other powers' forces seem to be heading there.{05 05 05}
+MSG-046-033	{#1*} seems to be under threat. Lord {02 02 65}{T} is our {@D2:B3}, so they may ask for reinforcements.{05 05 05}
+MSG-046-034	{02 0B 65}{T} is under threat. Lord {02 02 65}{T} is our {@D2:B3}, so they may ask for reinforcements.{05 05 05}
+MSG-046-035	{#1}ally{#2}overlord{05 05 05}ally{05 05 05}
+MSG-046-036	{#1*}{#2}
+MSG-046-038	{#1}{@D7:B3}\nWe'd best be ready to send a joint army. A request will likely come.{05 05 05}
+MSG-046-039	{@D8:B3}\nA request will come sooner or later... Best be ready to send a joint army.{05 05 05}
+MSG-046-040	{02 02 65}{T}'s army in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}, ruled by {@D3:B3}.{05 05 05}
+MSG-046-041	{02 02 65}{T}'s army in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}, ruled by {@D3:B3}.{05 05 05}
+MSG-046-042	{02 02 65}{T}'s army in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}.{05 05 05}
+MSG-046-043	{02 02 65}{T}'s army in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}.{05 05 05}
+MSG-046-044	{#1}{@D7:B3}\nBut other powers' forces are also heading for {02 0B 65}{T}... Whether a joint army request will come is uncertain.{05 05 05}
+MSG-046-045	{@D8:B3}\nBut other powers' forces seem to be heading for {02 0B 65}{T}... Whether a request will come is uncertain.{05 05 05}
+MSG-046-046	{#1}{@D7:B3}\nThere are also reports that {02 15 66}{T}'s army is heading for {02 0B 65}{T}.{05 05 05}
+MSG-046-047	{@D8:B3}\nThere seems to be word that {02 15 66}{T}'s army is heading for {02 0B 65}{T}.{05 05 05}
+MSG-046-048	{#1}{@D9:B3}\nThere are also reports that {02 15 66}{T}'s army is heading for {02 0B 65}{T}.{05 05 05}
+MSG-046-049	{@DA:B3}\nThere seems to be word that {02 15 66}{T}'s army is heading for {02 0B 65}{T}.{05 05 05}
+MSG-046-050	{#1}{@D7:B3}\nAlso, several powers, {02 15 66}{T} among them, seem set on taking {02 0B 65}{T}.{05 05 05}
+MSG-046-051	{@D8:B3}\nAlso, several powers, {02 15 66}{T} among them, seem set on taking {02 0B 65}{T}.{05 05 05}
+MSG-046-052	{#1}{@D9:B3}\nAlso, several powers, {02 15 66}{T} among them, seem set on taking {02 0B 65}{T}.{05 05 05}
+MSG-046-053	{@DA:B3}\nAlso, several powers, {02 15 66}{T} among them, seem set on taking {02 0B 65}{T}.{05 05 05}
+MSG-046-058	{#1*} is ruled by Lord {02 02 65}{T}, our {@D2:B3}, but its supply line is cut and it is isolated.{05 05 05}
+MSG-046-059	{02 0B 65}{T} is a city ruled by Lord {02 02 65}{T}, our {@D2:B3}.{05 05 05}
+MSG-046-060	{02 0B 65}{T} is a city ruled by Lord {02 02 65}{T}, our {@D2:B3}.{05 05 05}
+MSG-046-061	{02 0B 65}{T} is ruled by Lord {02 02 65}{T}, our {@D2:B3}, but its supply line is cut and it is isolated.{05 05 05}
+MSG-046-066	The commander is {02 04 65}{T}, with %d units and %s troops, we hear.{05 05 05}
+MSG-046-067	The commander is {02 04 65}{T}, with %d units and %s troops...{05 05 05}
+MSG-046-068	{#1}A corps led by {@F7:B3} is now marching to take {02 0B 65}{T}.{05 05 05}
+MSG-046-069	I, {02 05 65}{T}, have been ordered to take {02 0B 65}{T}.{05 05 05}
+MSG-046-070	{#1}Hmm, a corps led by {02 05 65}{T} is set to take {02 0B 65}{T}.{05 05 05}
+MSG-046-071	Hmm, I, {02 05 65}{T}, was to go and take {02 0B 65}{T} myself.{05 05 05}
+MSG-046-072	{#1*}me{#2}you{#3*}{05 05 05}
+MSG-046-073	{#1}{@D7:B3}{T}{0A}{@F1:B3}\nAlso, {@FC:B3}{05 05 05}
+MSG-046-074	{@D8:B3}{T}{0A}{@F2:B3}\nAlso, {@FD:B3}{05 05 05}
+MSG-046-075	{#1}{@D9:B3}{T}{0A}{@F1:B3}\nAlso, {@FC:B3}{05 05 05}
+MSG-046-076	{@DA:B3}{T}{0A}{@F2:B3}\nAlso, {@FD:B3}{05 05 05}
+MSG-046-077	{02 15 66}{T}'s army seems to be marching to take {02 0B 65}{T}.{05 05 05}
+MSG-046-078	{02 15 66}{T}'s army is marching to take {02 0B 65}{T}, it seems.{05 05 05}
+MSG-046-083	Our army is set to march and take {02 0B 65}{T}.{05 05 05}
+MSG-046-084	Our army is set to march and take {02 0B 65}{T}.{05 05 05}
+MSG-046-085	{#1}{@D7:B3}{T}{0A}{@F1:B3}\nAlso, {@08:B4}{05 05 05}
+MSG-046-086	{@D8:B3}{T}{0A}{@F2:B3}\nAlso, {@09:B4}{05 05 05}
+MSG-046-087	{#1}{@D9:B3}{T}{0A}{@F1:B3}\nAlso, {@08:B4}{05 05 05}
+MSG-046-088	{@DA:B3}{T}{0A}{@F2:B3}\nAlso, {@09:B4}{05 05 05}
+MSG-046-089	Several corps seem to be marching to take {02 0B 65}{T}.{05 05 05}
+MSG-046-090	Several corps are marching to take {02 0B 65}{T}, it seems.{05 05 05}
+MSG-046-095	We plan to take {02 0B 65}{T}, but other powers seem to be targeting {02 0B 65}{T} too.{05 05 05}
+MSG-046-096	We plan to take {02 0B 65}{T}, but other powers are targeting {02 0B 65}{T} too...{05 05 05}
+MSG-046-105	{02 02 65}{T}'s army %s in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}, ruled by {@D3:B3}.{05 05 05}
+MSG-046-106	{02 02 65}{T}'s army %s in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}, ruled by {@D3:B3}.{05 05 05}
+MSG-046-107	{02 02 65}{T}'s army %s in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}.{05 05 05}
+MSG-046-108	{02 02 65}{T}'s army %s in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}.{05 05 05}
+MSG-046-109	{#1}{@18:B4}\nAlso, {@FC:B3}{05 05 05}
+MSG-046-110	{@19:B4}\nAlso, {@FD:B3}{05 05 05}
+MSG-046-111	{#1}{@1A:B4}\nAlso, {@FC:B3}{05 05 05}
+MSG-046-112	{@1B:B4}\nAlso, {@FD:B3}{05 05 05}
+MSG-046-117	{#1}{@18:B4}\nAlso, {@08:B4}{05 05 05}
+MSG-046-118	{@19:B4}\nAlso, {@09:B4}{05 05 05}
+MSG-046-119	{#1}{@1A:B4}\nAlso, {@08:B4}{05 05 05}
+MSG-046-120	{@1B:B4}\nAlso, {@09:B4}{05 05 05}
+MSG-046-133	{02 02 65}{T}'s army in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}, ruled by {@D3:B3}.{05 05 05}
+MSG-046-134	{02 02 65}{T}'s army in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}, ruled by {@D3:B3}.{05 05 05}
+MSG-046-135	{02 02 65}{T}'s army in {02 0B 65}{T} seems about to head for {02 0C 65}{T}.{05 05 05}
+MSG-046-136	{02 02 65}{T}'s army in {02 0B 65}{T} seems to be heading for {02 0C 65}{T}.{05 05 05}
+MSG-046-137	{#1}{@34:B4}\nAlso, {@FC:B3}{05 05 05}
+MSG-046-138	{@35:B4}\nAlso, {@FD:B3}{05 05 05}
+MSG-046-139	{#1}{@36:B4}\nAlso, {@FC:B3}{05 05 05}
+MSG-046-140	{@37:B4}\nAlso, {@FD:B3}{05 05 05}
+MSG-046-145	{#1}{@34:B4}\nAlso, {@08:B4}{05 05 05}
+MSG-046-146	{@35:B4}\nAlso, {@09:B4}{05 05 05}
+MSG-046-147	{#1}{@36:B4}\nAlso, {@08:B4}{05 05 05}
+MSG-046-148	{@37:B4}\nAlso, {@09:B4}{05 05 05}
+MSG-046-159	We have two reports on {02 02 65}{T}'s army in {02 0B 65}{T}.\n\nOne is a corps of %s heading for {02 0C 65}{T}; the other, of %s, is heading for {02 0D 65}{T}.{05 05 05}
+MSG-046-160	There seem to be two reports on {02 02 65}{T}'s army in {02 0B 65}{T}.\n\nOne, a corps of %s heading for {02 0C 65}{T}; the other heading for {02 0D 65}{T}, %s strong...{05 05 05}
+MSG-046-183	{#1*} is under {02 02 65}{T}'s control. Our relations with {02 02 65}{T} are hostile.{05 05 05}
+MSG-046-184	{02 0B 65}{T} is under {02 02 65}{T}'s control. We are on friendly terms with {02 02 65}{T}.{05 05 05}
+MSG-046-185	{02 0B 65}{T} is under {02 02 65}{T}'s control. Our relations with {02 02 65}{T} are fairly good.{05 05 05}
+MSG-046-186	{02 0B 65}{T} is under {02 02 65}{T}'s control. Our relations with {02 02 65}{T} are not friendly.{05 05 05}
+MSG-046-187	{02 0B 65}{T} is under {02 02 65}{T}'s control. We are at enmity with {02 02 65}{T}.{05 05 05}
+MSG-046-188	{#1*} is under {02 02 65}{T}'s control. We are on bad terms with {02 02 65}{T}.{05 05 05}
+MSG-046-189	{02 0B 65}{T} is under {02 02 65}{T}'s control. We have built friendly relations with {02 02 65}{T}.{05 05 05}
+MSG-046-190	{02 0B 65}{T} is under {02 02 65}{T}'s control. Relations with {02 02 65}{T} are fairly good.{05 05 05}
+MSG-046-191	{02 0B 65}{T} is under {02 02 65}{T}'s control. Relations with {02 02 65}{T} can't be called friendly.{05 05 05}
+MSG-046-192	{02 0B 65}{T} is under {02 02 65}{T}'s control. We are at enmity with {02 02 65}{T}, you could say.{05 05 05}
+MSG-046-195	Our regular army of %d units and %s troops, led by {@C7:B3}, is set to take {02 0C 65}{T}.{05 05 05}
+MSG-046-196	{#1}Our regular army of %d units and %s troops, led by {02 02 65}{T}, is set to take {02 0C 65}{T}.{05 05 05}
+MSG-046-197	Hmm, I, {02 02 65}{T}, was to lead %d units and %s regular troops to take {02 0C 65}{T}.{05 05 05}
+MSG-046-198	However, other powers' forces are also heading for {02 0C 65}{T}. Of %d powers, our army looks to arrive in position %d.{05 05 05}
+MSG-046-199	However, other powers' forces are heading for {02 0C 65}{T} too... Of %d powers, we'll arrive in position %d, it seems...{05 05 05}
+MSG-046-200	There are also reports that {02 15 66}{T}'s army from {02 0D 65}{T} is heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-201	There are also reports that {02 15 66}{T}'s army from {02 0D 65}{T} is heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-202	If {02 0B 65}{T} were attacked now, it wouldn't stand a chance. Perhaps we should hold off the expedition...{05 05 05}
+MSG-046-203	If {02 0B 65}{T} were attacked now, it wouldn't stand a chance. Should we hold off the expedition...?{05 05 05}
+MSG-046-206	With respect, would you consider cancelling the expedition?{05 05 05}
+MSG-046-207	Hmm, perhaps it's wiser to cancel the expedition and strengthen our defenses...{05 05 05}
+MSG-046-210	But with {02 0B 65}{T}'s troops, holding out should be easy, I think.{05 05 05}
+MSG-046-211	But with {02 0B 65}{T}'s troops, holding out should be easy.{05 05 05}
+MSG-046-216	There are also reports of forces from {02 0D 65}{T} and other cities heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-217	There are also reports of forces from {02 0D 65}{T} and other cities heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-228	Also, there are reports that {02 15 66}{T}'s army from {02 0D 65}{T} is heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-229	Also, there are reports that {02 15 66}{T}'s army from {02 0D 65}{T} is heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-238	Also, there are reports of forces from {02 0D 65}{T} and other cities heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-239	Also, there are reports of forces from {02 0D 65}{T} and other cities heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-250	{#1*}me{#2}you{#3*}{05 05 05}
+MSG-046-251	{#1*}: to reinforce the corps of {@A9:B4} that set out from there, Lord {02 02 65}{T} is set to march from {02 0B 65}{T}.{05 05 05}
+MSG-046-252	To reinforce the corps of {@A9:B4} that set out from {02 0E 65}{T}, I, {02 02 65}{T}, am set to march from {02 0B 65}{T}.{05 05 05}
+MSG-046-253	To reinforce the corps of {@A9:B4} that set out from {02 0E 65}{T}, you are set to march from {02 0B 65}{T} yourself, my lord.{05 05 05}
+MSG-046-254	{#1*}: to reinforce the corps of {@A9:B4} that set out from there, {02 02 65}{T} is set to march.{05 05 05}
+MSG-046-255	To reinforce the corps of {@A9:B4} that set out from {02 0E 65}{T}, I am set to march myself.{05 05 05}
+MSG-046-256	These reinforcements, %d units and %s troops, are to head for {02 0C 65}{T}.{05 05 05}
+MSG-046-257	These reinforcements are %d units and %s troops, bound for {02 0C 65}{T}.{05 05 05}
+MSG-046-258	However, other powers' forces also seem to be marching on {02 0C 65}{T}.{05 05 05}
+MSG-046-259	However, other powers' forces seem to be marching on {02 0C 65}{T} too...{05 05 05}
+MSG-046-298	{#1*}: no forces seem to be heading there, but its supply line is cut and it is isolated. {02 0B 65}{T} now has %d officers and %s troops.{05 05 05}
+MSG-046-301	No forces seem to be heading for {02 0B 65}{T}, but its supply line is cut and it is isolated. {02 0B 65}{T} has %d officers and %s troops...{05 05 05}
+MSG-046-302	We have reports that {02 15 66}{T}'s army from {02 0C 65}{T} is heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-303	There are reports that {02 15 66}{T}'s army from {02 0C 65}{T} is heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-304	{02 0B 65}{T} lacks the strength to resist. If attacked, it won't stand a chance.{05 05 05}
+MSG-046-305	{02 0B 65}{T} lacks the strength to resist. If attacked, it won't stand a chance.{05 05 05}
+MSG-046-306	We have reports of forces from {02 0C 65}{T} and other cities heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-307	There are reports of forces from {02 0C 65}{T} and other cities heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-308	As far as we know, no forces are heading for {02 0B 65}{T}. {02 0B 65}{T} now has %d officers and %s troops.{05 05 05}
+MSG-046-309	As far as we know, no forces are heading for {02 0B 65}{T}. {02 0B 65}{T} has %d officers and %s troops...{05 05 05}
+MSG-046-312	{02 0B 65}{T}'s troops can't hold it. Why not send reinforcements?{05 05 05}
+MSG-046-313	{02 0B 65}{T}'s troops can't hold it. Should we send reinforcements...?{05 05 05}
+MSG-046-318	Would you consider sending reinforcements here?{05 05 05}
+MSG-046-319	Sending reinforcements here is one option. Hmm...{05 05 05}
+MSG-046-328	{02 0B 65}{T}'s troops can't hold it. Why not ask our allies for reinforcements?{05 05 05}
+MSG-046-329	{02 0B 65}{T}'s troops can't hold it. Should we ask our allies for reinforcements...?{05 05 05}
+MSG-046-330	{#1}{@DD:B4}\nEven with superior numbers, with our supply line cut...{05 05 05}
+MSG-046-333	{@DE:B4}\nEven with superior numbers, with our supply line cut...{05 05 05}
+MSG-046-336	Would you consider asking our allies for reinforcements?{05 05 05}
+MSG-046-337	Asking our allies for reinforcements is one option. Hmm...{05 05 05}
+MSG-046-340	{#1}{@E1:B4}\nEven with superior numbers, with our supply line cut...{05 05 05}
+MSG-046-343	{@E2:B4}\nEven with superior numbers, with our supply line cut...{05 05 05}
+MSG-046-346	{#1}{n}ｵ{05 05 05}{@DD:B4}{T}{0A}{@0B:B5}{05 05 05}
+MSG-046-348	With our present troops, holding {02 0B 65}{T} will be hard, but we mustn't give up hope.{05 05 05}
+MSG-046-349	With our present troops, holding {02 0B 65}{T} will be hard, but there is hope.{05 05 05}
+MSG-046-350	{#1}{@DD:B4}\nEven with superior numbers, with our supply line cut...{05 05 05}
+MSG-046-353	{@DE:B4}\nEven with superior numbers, with our supply line cut...{05 05 05}
+MSG-046-354	{#1}{@DD:B4}{#2*}'s supply line is currently cut and it is isolated.{05 05 05}
+MSG-046-357	{@DE:B4}{#1*}'s supply line is currently cut and it is isolated.{05 05 05}
+MSG-046-360	{#1}{@E1:B4}\nEven with superior numbers, with our supply line cut...{05 05 05}
+MSG-046-363	{@E2:B4}\nEven with superior numbers, with our supply line cut...{05 05 05}
+MSG-046-364	{#1}{@E1:B4}{#2*}'s supply line is currently cut and it is isolated.{05 05 05}
+MSG-046-367	{@E2:B4}{#1*}'s supply line is currently cut and it is isolated.{05 05 05}
+MSG-046-368	{#1*}: no forces seem to be heading there, but its supply line is cut and it is isolated. {02 0B 65}{T} now has %d officers and %s troops.{05 05 05}
+MSG-046-371	No forces seem to be heading for {02 0B 65}{T}, but its supply line is cut and it is isolated. {02 0B 65}{T} has %d officers and %s troops...{05 05 05}
+MSG-046-372	Check the cities' situation, then decide whether to accept or refuse the request.{05 05 05}
+MSG-046-375	This city, {02 0B 65}{T}, is not adjacent to {02 0C 65}{T}, so it cannot send %s.{05 05 05}
+MSG-046-376	This city, {02 0B 65}{T}, is not adjacent to {02 0C 65}{T}, so it can't send %s.{05 05 05}
+MSG-046-381	{#1}A city whose supply line is cut cannot send %s.{05 05 05}
+MSG-046-382	A city whose supply line is cut can't send %s.{05 05 05}
+MSG-046-383	{#1}We have no gold. Sadly, we cannot send %s.{05 05 05}
+MSG-046-384	We have no gold. We can't even send %s.{05 05 05}
+MSG-046-385	{#1}%s has already set out from {02 0B 65}{T} for {02 0D 65}{T}. One city cannot send more than one %s.{05 05 05}
+MSG-046-386	%s has already set out from {02 0B 65}{T} for {02 0D 65}{T}. One city can't send more than one %s.{05 05 05}
+MSG-046-387	{#1}Sadly, {02 0B 65}{T} has no officer who can lead %s.{05 05 05}
+MSG-046-388	Hmm... {02 0B 65}{T} has no officer who can lead %s.{05 05 05}
+MSG-046-389	{#1}Sadly, {02 0B 65}{T} lacks the troops to send %s.{05 05 05}
+MSG-046-390	Hmm... {02 0B 65}{T} lacks the troops to send %s.{05 05 05}
+MSG-046-393	We have reports that {02 15 66}{T}'s army from {02 0D 65}{T} is heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-394	There are reports that {02 15 66}{T}'s army from {02 0D 65}{T} is heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-395	{02 0B 65}{T} could send %s, but I don't think we can spare it now.{05 05 05}
+MSG-046-396	{02 0B 65}{T} could send %s, but we can hardly spare it now.{05 05 05}
+MSG-046-399	But {02 0B 65}{T} could send some %s.{05 05 05}
+MSG-046-400	But {02 0B 65}{T} could send some %s.{05 05 05}
+MSG-046-403	{02 0B 65}{T} could send %s, but its defense would be a worry.{05 05 05}
+MSG-046-404	{02 0B 65}{T} could send %s, but its defense would be a worry.{05 05 05}
+MSG-046-407	We have reports of forces from {02 0D 65}{T} and other cities heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-408	There are reports of forces from {02 0D 65}{T} and other cities heading for this city, {02 0B 65}{T}.{05 05 05}
+MSG-046-413	{#1*} can send %s. It now has %d officers and %s troops.{05 05 05}
+MSG-046-414	{02 0B 65}{T} can send %s. It has %d officers and %s troops...{05 05 05}
+MSG-046-417	{#1}My lord, now that we've allied with Lord {02 03 65}{T}, we must call off the expedition to {02 0B 65}{T}.{05 05 05}
+MSG-046-418	Now that we've allied with Lord {02 03 65}{T}, we must call off the expedition to {02 0B 65}{T}.{05 05 05}
+MSG-046-419	{#1}My lord, {02 03 65}{T} has joined our ally Lord {02 04 65}{T}. We must call off the expedition to {02 0B 65}{T}.{05 05 05}
+MSG-046-420	{02 03 65}{T} has joined our ally Lord {02 04 65}{T}. We must call off the expedition to {02 0B 65}{T}.{05 05 05}
+MSG-046-421	Likewise, the expedition of the reinforcements led by {02 01 65}{T} is cancelled.{05 05 05}

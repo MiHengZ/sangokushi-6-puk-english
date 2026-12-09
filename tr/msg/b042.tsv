@@ -1,0 +1,173 @@
+# block 42: council. Kept inserts: @1C:A4=013 @26:A4=023 @42:A4=051 @45:A4=054 @49:A4=058 @51:A4=066 @72:A4=099 @73:A4=100
+MSG-042-001	It seems everyone is here... Let the council begin.{05 05 05}
+MSG-042-002	Now, {02 02 65}{T}, tell us what you wish to discuss at today's council.{05 05 05}
+MSG-042-003	What do you think of {02 02 65}{T}'s proposal? Everyone, speak your minds freely.{05 05 05}
+MSG-042-004	It seems all opinions are in. My lord, what will you do?{05 05 05}
+MSG-042-005	Lord {02 01 65}{T}, what will you do?{05 05 05}
+MSG-042-006	You will adopt {02 03 65}{T}'s opinion?{05 05 05}
+MSG-042-007	Adopt {02 01 65}{T}'s opinion?{05 05 05}
+MSG-042-008	Please tell us your thoughts.{05 05 05}
+MSG-042-009	Lord {02 01 65}{T}, name your heir yourself?{05 05 05}
+MSG-042-010	Lord {02 01 65}{T}, make {02 02 65}{T} your heir?{05 05 05}
+MSG-042-011	I have not yet decided on an heir. Let me think it over for a while.{05 05 05}
+MSG-042-012	{#1}Yes, sir. Understood.{05 05 05}
+MSG-042-013	{#1}Yes, sir!{NL}{05 05 05}Yes, understood.{05 05 05}Yes, as you wish.{05 05 05}
+MSG-042-014	{#1}We will discuss this matter again another day. The council is adjourned.{#2*}'s proposal will not be adopted for now. The council is adjourned.{05 05 05}I've heard everyone's views; I'll consider this again later. This council is adjourned.{05 05 05}
+MSG-042-015	Then I accept {02 02 65}{T}'s proposal and will rebuild {02 0B 65}{T}. Begin the reconstruction at once.{05 05 05}
+MSG-042-016	{#1}Yes, sir! I'll begin at once.{05 05 05}
+MSG-042-017	Reconstruction of {02 0B 65}{T} has begun.{05 05 05}
+MSG-042-018	Then {02 0B 65}{T} shall be the imperial capital... {02 02 65}{T}, I put you in charge of building it.{05 05 05}
+MSG-042-019	{#1}Yes, sir! I'll begin at once.{05 05 05}
+MSG-042-020	Construction of the imperial capital has begun in {02 0B 65}{T}.{05 05 05}
+MSG-042-021	{#1*}'s proposal seems reasonable... So from now on I shall be called Governor of {02 47 65}{T}.{05 05 05}I see... Then from now on I shall take the title Governor of {02 47 65}{T}.{05 05 05}
+MSG-042-022	{@26:A4}{05 05 05}
+MSG-042-023	{#1}Yes, sir! Thank you for granting our wish.{05 05 05}Yes, sir! Thank you for heeding us so quickly.{05 05 05}Yes, sir! My lord, thank you for your decision.{05 05 05}
+MSG-042-024	In month {02 D3}{T} of year {02 D1}{T}, {02 01 65}{T} became Governor of {02 47 65}{T}.{05 05 05}
+MSG-042-025	{#1*}'s proposal seems reasonable... So from now on I shall be called Inspector of {02 47 65}{T}.{05 05 05}I see... Then from now on I shall take the title Inspector of {02 47 65}{T}.{05 05 05}
+MSG-042-026	{@26:A4}{05 05 05}
+MSG-042-027	In month {02 D3}{T} of year {02 D1}{T}, {02 01 65}{T} became Inspector of {02 47 65}{T}.{05 05 05}
+MSG-042-028	There is sense in what {02 02 65}{T} says. Very well! I shall accept the Emperor's abdication and ascend the supreme throne.{05 05 05}
+MSG-042-029	Yes, sir! Nothing could bring the people greater joy than your becoming Emperor, my lord.{05 05 05}
+MSG-042-030	In month {02 D3}{T} of year {02 D1}{T}, {02 01 65}{T} received the abdication of {02 1F 65}{T} and took the throne.{05 05 05}
+MSG-042-031	Then I heed {02 02 65}{T}'s words, take the throne, and show the realm where justice lies.{05 05 05}
+MSG-042-032	{@26:A4}{05 05 05}
+MSG-042-033	In month {02 D3}{T} of year {02 D1}{T}, {02 01 65}{T}, urged by his ministers, declared himself Emperor in {02 0B 65}{T}.{05 05 05}
+MSG-042-034	{02 02 65}{T} speaks well. Then, upholding the Imperial Seal, I shall take the throne.{05 05 05}
+MSG-042-035	Yes, sir! Your glory will be known throughout the realm, my lord.{05 05 05}
+MSG-042-036	In month {02 D3}{T} of year {02 D1}{T}, {02 01 65}{T} declared himself Emperor in {02 0B 65}{T}.{05 05 05}
+MSG-042-037	When you all insist so, I can hardly refuse. I shall become King.{05 05 05}
+MSG-042-038	{@26:A4}{05 05 05}
+MSG-042-039	In month {02 D3}{T} of year {02 D1}{T}, {02 01 65}{T} was made King by {02 1F 65}{T}.{05 05 05}
+MSG-042-040	Then I accept {02 02 65}{T}'s proposal and shall become King.{05 05 05}
+MSG-042-041	{@26:A4}{05 05 05}
+MSG-042-042	In month {02 D3}{T} of year {02 D1}{T}, {02 01 65}{T}, at his ministers' urging, declared himself King in {02 0B 65}{T}.{05 05 05}
+MSG-042-043	Then I accept {02 02 65}{T}'s proposal and shall become Duke.{05 05 05}
+MSG-042-044	{@26:A4}{05 05 05}
+MSG-042-045	In month {02 D3}{T} of year {02 D1}{T}, {02 01 65}{T} was made Duke by {02 1F 65}{T}.{05 05 05}
+MSG-042-046	My heir shall be {02 03 65}{T}. Is that understood, all of you?!{05 05 05}
+MSG-042-047	{@1C:A4}{05 05 05}
+MSG-042-048	Then I accept {02 02 65}{T}'s proposal and shall move our capital to {02 0B 65}{T}.{05 05 05}
+MSG-042-049	{@1C:A4}{05 05 05}
+MSG-042-050	{#1}I agree with that view. Let us rebuild {02 0B 65}{T}.{05 05 05}{@42:A4}{05 05 05}A ruined city is best rebuilt soon.{05 05 05}
+MSG-042-051	The proposal is reasonable, I believe. Why not adopt it?{05 05 05}
+MSG-042-052	{#1}It is as he says. My lord, let us make our home city, {02 0B 65}{T}, the imperial capital.{05 05 05}{@42:A4}{05 05 05}I see... If the budget allows, I think we should build the capital.{05 05 05}
+MSG-042-053	{#1}It is exactly as he says. My lord, please become Governor of {02 47 65}{T}.{05 05 05}Nothing would please me more than your becoming Governor of {02 47 65}{T}, my lord.{05 05 05}Who could oppose your becoming Governor of {02 47 65}{T}, my lord?{05 05 05}{@45:A4}{05 05 05}
+MSG-042-054	I agree. Had he not proposed it, I would have.{05 05 05}
+MSG-042-055	{#1}It is as he says. My lord, please become Inspector of {02 47 65}{T}.{05 05 05}I too would be glad if you became Inspector of {02 47 65}{T}, my lord.{05 05 05}Who could oppose your becoming Inspector of {02 47 65}{T}, my lord?{05 05 05}{@45:A4}{05 05 05}
+MSG-042-056	{#1}The Mandate truly lies with you, my lord. Accept the abdication, take the throne, and complete the great work of unifying the realm.{05 05 05}Now is the time to answer Heaven's voice and the people's wish. Why hesitate?{05 05 05}{@45:A4}{05 05 05}
+MSG-042-057	{#1}Won't this anger those still loyal to the Han? I am against it.{05 05 05}You are already a king, my lord... Seeking higher rank may invite disaster!{05 05 05}{@49:A4}{05 05 05}
+MSG-042-058	No, the time is not yet right.{05 05 05}
+MSG-042-059	My lord, you must not! That wretch means to seat you on a blazing furnace.{05 05 05}
+MSG-042-060	{#1}Does the Mandate still rest with the present Emperor... or with you, my lord? I cannot tell.{05 05 05}Do as your heart tells you, my lord.{05 05 05}
+MSG-042-061	{#1}It is as he says. Who but you should be Emperor, my lord?{05 05 05}The Mandate is not fixed; it goes to the virtuous. I agree.{05 05 05}{@45:A4}{05 05 05}
+MSG-042-062	{#1}Warlords still hold every region... Taking the throne now? I cannot say.{05 05 05}Do as your heart tells you, my lord.{05 05 05}
+MSG-042-063	{#1}The Seal is the Emperor's proof. It is only natural you take the throne, my lord.{05 05 05}The realm's hopes rest on you, and you hold the Seal. You should take the throne.{05 05 05}{@45:A4}{05 05 05}
+MSG-042-064	{#1}{@49:A4}{05 05 05}You must not, my lord! Seal or not, the other powers will make you their target!{05 05 05}Won't this anger those still loyal to the Han? I am against it.{05 05 05}
+MSG-042-065	{#1}{@51:A4}{05 05 05}Do as your heart tells you, my lord.{05 05 05}
+MSG-042-066	What should I say... I cannot judge.{05 05 05}
+MSG-042-067	{#1}It is as he says. Given your deeds, my lord, who could object?{05 05 05}{@42:A4}{05 05 05}{@45:A4}{05 05 05}
+MSG-042-068	{#1}{@49:A4}{05 05 05}That would slight the Han house! I cannot agree with this view.{05 05 05}You already hold the highest rank a subject can, my lord. You should seek no more.{05 05 05}
+MSG-042-069	By the Han founder's law, none but the imperial family may be made king... My lord, you must not.{05 05 05}
+MSG-042-070	Do you mean to scorn the Han house? My lord, don't heed that wretch's honeyed words!{05 05 05}
+MSG-042-071	{#1}{@51:A4}{05 05 05}The throne of a king... And once king, next... No, forget I spoke.{05 05 05}
+MSG-042-072	{#1}I too think you should become King and show the world where justice lies, my lord.{05 05 05}{@42:A4}{05 05 05}{@45:A4}{05 05 05}
+MSG-042-073	{#1}I can't agree. Claiming the title without the court's grant strays from a subject's path.{05 05 05}{@49:A4}{05 05 05}
+MSG-042-074	{#1}It is not for a subject like me to say... As you wish, my lord.{05 05 05}{@51:A4}{05 05 05}
+MSG-042-075	{#1}I see... Given your deeds, my lord, that is only the natural course.{05 05 05}I agree with that view. My lord, please accept the rank of Duke.{05 05 05}{@42:A4}{05 05 05}{@45:A4}{05 05 05}
+MSG-042-076	{#1}That would slight the Han house! I cannot agree with this view.{05 05 05}As Chancellor you already hold the highest rank a subject can, my lord. You should seek no more.{05 05 05}{@49:A4}{05 05 05}
+MSG-042-077	{#1}Do you mean to scorn the Han house? My lord, don't heed that wretch's honeyed words!{#2*} - a wretch whose nonsense isn't worth hearing!{05 05 05}
+MSG-042-078	{#1}I worry what later ages will say... but do as you will, my lord.{05 05 05}{@51:A4}{05 05 05}
+MSG-042-079	{#1}What can I say...{NL}{05 05 05}
+MSG-042-080	{#1}It is as he says. I too think the heir should be {@72:A4}.{05 05 05}By order of birth, I think it natural that {@72:A4} be heir...{05 05 05}It's better for the eldest to succeed, I think... So {@72:A4} is the proper choice...{05 05 05}
+MSG-042-081	Naturally I should be the one to succeed you, my lord.{05 05 05}
+MSG-042-082	{#1}It is as he says. How many states have fallen through disordering the line of succession...{05 05 05}It's only natural that {@72:A4} be heir. That is the order of birth.{05 05 05}
+MSG-042-083	{#1}I too think {@72:A4} is fit to be your heir, my lord.{05 05 05}
+MSG-042-084	{#1}How perceptive of him. Only if I am heir can our future prosper.{05 05 05}I am confident I can succeed you with honor, my lord.{05 05 05}
+MSG-042-085	By order of birth it should be {@73:A4}... but I think {@72:A4} is fit to be heir.{05 05 05}
+MSG-042-086	{#1}These are chaotic times... Looking ahead, {@72:A4} may be better, as he says.{05 05 05}In times like these, {@72:A4}, skilled in war, may be better suited as heir.{05 05 05}
+MSG-042-087	{#1}Looking ahead... the one with the caliber to rule the realm is {@72:A4}, I think.{05 05 05}Only one with a talent for governing can rule the realm... It should be {@72:A4}.{05 05 05}
+MSG-042-088	The one with the charm to win followers is {@72:A4}. Let {@72:A4} be heir...{05 05 05}
+MSG-042-089	{#1}It is as he says. I too think {@72:A4} should be heir.{05 05 05}By bloodline, I think it natural that {@72:A4} be heir...{05 05 05}It's only natural that {@72:A4} be heir. Surely no one objects.{05 05 05}
+MSG-042-090	Naturally I, as your child, should be your heir, my lord.{05 05 05}
+MSG-042-091	Between me and {@73:A4}, I should be the one to succeed.{05 05 05}
+MSG-042-092	{#1}I too think {@72:A4} is fit to be your heir, my lord.{05 05 05}
+MSG-042-093	{#1}If I succeed you, my lord, I swear to fulfill our cherished dream of uniting the realm!{05 05 05}I am confident I can succeed you with honor, my lord.{05 05 05}
+MSG-042-094	{#1}By bloodline {@73:A4} is the proper choice, but still young... {@72:A4} would be better, I think.{05 05 05}{@73:A4} is still young... Isn't {@72:A4} better suited as heir?{05 05 05}
+MSG-042-095	By bloodline we should back {@73:A4}... but personally I think {@72:A4} is fit...{05 05 05}
+MSG-042-096	{#1}These are chaotic times... Looking ahead, {@72:A4} may be better, as he says.{05 05 05}In times like these, {@72:A4}, skilled in war, may be better suited as heir.{05 05 05}
+MSG-042-097	{#1}Looking ahead... {@72:A4}, with the caliber to rule the realm, would be best.{05 05 05}Hmm, I think one with a talent for governing is best... That is {@72:A4}.{05 05 05}
+MSG-042-098	The one with the charm to win followers is {@72:A4}. Let {@72:A4} be heir...{05 05 05}
+MSG-042-099	{#1}someone{05 05 05}
+MSG-042-100	{#1}someone{05 05 05}
+MSG-042-101	{#1*}{05 05 05}
+MSG-042-102	{#1*}{#2*}{#3*}{05 05 05}
+MSG-042-103	{#1}Mother{#2}Father{#3}
+MSG-042-104	{#1}my elder sister {#2}my elder brother {#3}my younger sister {#4}my younger brother {#5*}my younger sister {#6*}my elder sister {#7*}my younger brother {#8*}my elder brother {#9}
+MSG-042-105	{#1*}{05 05 05}
+MSG-042-106	{#1*}{#2*}{#3*}{05 05 05}
+MSG-042-107	{#1}Mother{#2}Father{#3}
+MSG-042-108	{#1}my elder sister {#2}my elder brother {#3}my younger sister {#4}my younger brother {#5*}my younger sister {#6*}my elder sister {#7*}my younger brother {#8*}my elder brother {#9}
+MSG-042-109	{#1}Hmm...{NL}{05 05 05}
+MSG-042-110	{#1}He is mistaken. I think {@72:A4} should be heir.{05 05 05}By bloodline, isn't it natural that {@72:A4} be heir?{05 05 05}It's only natural that {@72:A4} be heir... What is he thinking?{05 05 05}
+MSG-042-111	What are you saying? My lord's heir is of course me!{05 05 05}
+MSG-042-112	What are you saying? My lord's heir is of course me!{05 05 05}
+MSG-042-113	{#1}Forgetting order and propriety is the sign of a falling state... The heir should be {@72:A4}.{05 05 05}It's only natural that {@72:A4} be heir! That is the order of birth.{05 05 05}
+MSG-042-114	{#1}I think {@72:A4} is the most fit to be your heir, my lord.{05 05 05}He speaks rightly. Yet I dare to recommend {@72:A4}.{05 05 05}
+MSG-042-115	{#1}No, it can't be left to {@73:A4}... My lord, please make me your heir!{05 05 05}Not by age but by ability should the heir be chosen. Then I am the strong candidate.{05 05 05}
+MSG-042-116	Order of birth, is it...? Order and propriety are fine, but they mean nothing if the state falls.{05 05 05}
+MSG-042-117	By order of birth it should be {@73:A4}... but I think {@72:A4} is fit to be heir.{05 05 05}
+MSG-042-118	{#1}These are chaotic times... Looking ahead, {@72:A4} may be better suited as heir.{05 05 05}No, in chaotic times {@72:A4}, skilled in war, should be heir.{05 05 05}
+MSG-042-119	{#1}No, the one with the caliber to rule the realm is {@72:A4}, I think.{05 05 05}As I see it, the one with the caliber to rule the realm may be {@72:A4}.{05 05 05}
+MSG-042-120	{#1}No, {@72:A4}, whose charm wins followers, is fit to be heir...{05 05 05}The one loved by officers and people is {@72:A4}, I think. Let {@72:A4} be heir...{05 05 05}
+MSG-042-121	{#1}By bloodline, isn't it natural that {@72:A4} be heir?{05 05 05}Thinking normally, it's natural that {@72:A4} be heir!{05 05 05}No, the direct line should succeed... So {@72:A4} is the proper choice...{05 05 05}
+MSG-042-122	What are you saying? My lord's heir is of course me!{05 05 05}
+MSG-042-123	Thinking normally, I, closest to you, should be your heir, my lord.{05 05 05}
+MSG-042-124	{#1}I think {@72:A4} is fit to be your heir, my lord.{05 05 05}
+MSG-042-125	{#1}If I succeed you, my lord, I will complete the great work of pacifying the realm!{05 05 05}I am confident I can succeed you with honor, my lord.{05 05 05}
+MSG-042-126	{#1}By bloodline {@73:A4} is proper, but still young... {@72:A4} would be better, I think.{05 05 05}{@73:A4} is still young... {@72:A4} is better suited as heir.{05 05 05}
+MSG-042-127	{#1}No, in chaotic times {@72:A4}, skilled in war, is better suited as heir.{05 05 05}These are chaotic times... Looking ahead, I have doubts about {@73:A4}, whom he backs...{05 05 05}
+MSG-042-128	{#1}An heir needs the caliber to rule the realm... So {@72:A4} would be best.{05 05 05}As I see it, the one with the caliber to rule the realm may be {@72:A4}.{05 05 05}
+MSG-042-129	{#1}The one with the most charm to win people and officers is {@72:A4}, I think.{05 05 05}The one loved by officers and people is {@72:A4}, I think. Let {@72:A4} be heir...{05 05 05}
+MSG-042-130	By bloodline we should back {@73:A4}... but personally I think {@72:A4} is fit...{05 05 05}
+MSG-042-131	{#1}Whoever succeeds, if the vassals stay united, there's no problem, I think...{05 05 05}The heir must be considered carefully. Why not set it aside for now?{05 05 05}The heir is a matter for your family, my lord... Not for vassals to meddle in, I think.{05 05 05}
+MSG-042-132	My lord, why not set the matter of the heir aside for now?{05 05 05}
+MSG-042-133	{#1}I agree. Let's move our capital to {02 0C 65}{T} and start building the imperial capital at once.{05 05 05}Even without becoming the capital, {02 0C 65}{T} is large and worth developing... I agree.{05 05 05}I see. Isn't that good?{05 05 05}
+MSG-042-134	{#1}I can't agree to moving our capital lightly.{05 05 05}{@49:A4}{05 05 05}
+MSG-042-135	{#1*} as our capital... I will simply follow your decision, my lord.{05 05 05}{@51:A4}{05 05 05}
+MSG-042-136	Proposal: accept abdication and take the throne{05 05 05}
+MSG-042-137	Proposal: declare yourself Emperor{05 05 05}
+MSG-042-138	Proposal: declare yourself Emperor{05 05 05}
+MSG-042-139	Proposal: become King{05 05 05}
+MSG-042-140	Proposal: declare yourself King{05 05 05}
+MSG-042-141	Proposal: become Duke{05 05 05}
+MSG-042-142	Proposal: make {02 01 65}{T} heir{05 05 05}
+MSG-042-143	Proposal: move capital to {02 0B 65}{T}{05 05 05}
+MSG-042-144	Proposal: rebuild {02 0B 65}{T}{05 05 05}
+MSG-042-145	Proposal: make {02 0B 65}{T} imperial capital{05 05 05}
+MSG-042-146	Proposal: take title of Governor{05 05 05}
+MSG-042-147	Proposal: take title of Inspector{05 05 05}
+MSG-042-148	My lord, please choose six officers to attend the council.{05 05 05}
+MSG-042-149	Lord {02 01 65}{T}, cancel the council?{05 05 05}
+MSG-042-150	{#1}Now, {02 02 65}{T}, speak your mind.{05 05 05}Now, {02 02 65}{T}, I'll hear your view.{05 05 05}Now, {02 02 65}{T}, say whatever you will.{05 05 05}
+MSG-042-151	{#1}speak{05 05 05}speak{05 05 05}
+MSG-042-152	{#1}My lord, differing opinions seem to have split the vassals into factions.{05 05 05}You may not know it, my lord, but there seems to be conflict among the vassals!{05 05 05}My lord, are you aware that conflict among the vassals is souring the mood?{05 05 05}
+MSG-042-153	{#1}As I see it, Lord {02 03 65}{T} and Lord {02 04 65}{T} seem to be at the center of the factions.{05 05 05}It seems Lord {02 03 65}{T} and Lord {02 04 65}{T} each lead a faction...{#2*} and Lord {02 04 65}{T} seem to be the central figures...{05 05 05}
+MSG-042-154	{#1}That's not good. {02 02 65}{T}, summon {02 03 65}{T} and {02 04 65}{T}.{05 05 05}I see. Something must be done... Summon {02 03 65}{T} and {02 04 65}{T}.{05 05 05}I'll talk with them both. {02 02 65}{T}, summon {02 03 65}{T} and {02 04 65}{T}.{05 05 05}
+MSG-042-155	{#1}not good{05 05 05}not good{05 05 05}
+MSG-042-156	{#1}come{05 05 05}come{05 05 05}
+MSG-042-157	{#1}Yes, I'll summon them at once.{05 05 05}Understood. Please wait a moment.{05 05 05}Then I'll summon them both. Please wait a moment.{05 05 05}
+MSG-042-158	{#1*} has come at your summons.{#2*} has just arrived.{05 05 05}My lord, I, {02 01 65}{T}, have come.{05 05 05}
+MSG-042-159	{#1}My lord, what is this sudden summons?{#2*} has come. My lord, what is your business?{#3*} has come. Is something the matter, my lord?{05 05 05}
+MSG-042-160	{#1}I've heard rumors that there's conflict between you two...{05 05 05}I hear you two are at the center of a conflict among the vassals. Listen, both of you...{05 05 05}I hear the vassals' feud is deepening, with you two at its head. Both of you, listen well...{05 05 05}
+MSG-042-161	{#1}none{05 05 05}none{05 05 05}
+MSG-042-162	{#1}listen{05 05 05}listen{05 05 05}
+MSG-042-163	{02 01 65}{T} patiently reasoned with them both.{05 05 05}
+MSG-042-164	{#1}I understand your feelings well, my lord.{05 05 05}I'm sorry to have worried you, my lord.{05 05 05}Your words have opened my eyes, my lord.{05 05 05}
+MSG-042-165	{#1}It seems we were mistaken. I will mend my ways.{05 05 05}I regret our shallow thinking. Please forgive us.{05 05 05}My eyes are opened. I was fixed on trifles and lost sight of the whole.{05 05 05}
+MSG-042-166	Thanks to your persuasion, my lord, Lord {02 03 65}{T} and Lord {02 04 65}{T} seem to have reconciled.{05 05 05}
+MSG-042-167	{#1}I understand your feelings well, my lord.{05 05 05}I regret my shallow thinking. Please forgive me.{05 05 05}Your words have opened my eyes, my lord.{05 05 05}My eyes are opened. I, {02 01 65}{T}, was fixed on trifles and lost sight of the whole.{05 05 05}
+MSG-042-168	{#1}I understand what you mean, my lord. But I am not yet convinced.{05 05 05}I see... I'll keep your words in mind, my lord.{05 05 05}I have my convictions. I can't simply bend my views.{05 05 05}
+MSG-042-169	There are signs of compromise, but the two have not reconciled.{05 05 05}
+MSG-042-170	{#1}Forgive me, my lord, but I cannot accept this.{05 05 05}I am not wrong. It's that one who should change his mind.{05 05 05}I understand what you mean, my lord. But I am not yet convinced.{05 05 05}
+MSG-042-171	{#1}Unless that one changes his mind, I have nothing to say.{05 05 05}That one is wrong. I can't be the one to give in.{05 05 05}I have my convictions. I can't simply bend my views.{05 05 05}
+MSG-042-172	Sadly, reconciliation still seems far off.{05 05 05}

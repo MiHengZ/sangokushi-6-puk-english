@@ -1,0 +1,116 @@
+# block 24: proposals at council. {@lo:hi} id = hi*256+lo = block*1000 + (msg-1)
+MSG-024-001	My lord, there is a matter I'd like to discuss at council. Will you hear it?{05 05 05}
+MSG-024-002	Lord {02 02 65}{T}, hold a council?{05 05 05}
+MSG-024-003	Lord {02 02 65}{T}, have {02 01 65}{T} carry it out?{05 05 05}
+MSG-024-004	I see... A pity, but it can't be helped.{05 05 05}
+MSG-024-005	The council is cancelled? A pity, but it can't be helped...{05 05 05}
+MSG-024-006	I understand... You have no ear for my opinions, then.{05 05 05}
+MSG-024-007	{#1}My lord, I believe we should quickly rebuild {02 0B 65}{T}, which lies in ruins.{05 05 05}My lord, leaving {02 0B 65}{T} in ruins will cause us trouble later.{05 05 05}
+MSG-024-008	{#1*}'s reconstruction will cost %d gold. Shall we?{05 05 05}It will take %d gold. Shall we rebuild {02 0B 65}{T} from the ruins?{05 05 05}
+MSG-024-009	{#1}My lord, our urgent task is to rebuild ruined {02 0B 65}{T} and put the people at ease.{05 05 05}In a ruined city, even your benevolent rule means nothing, my lord.{05 05 05}I wish to rebuild ruined {02 0B 65}{T}, save its people, and show the realm your righteousness, my lord.{05 05 05}
+MSG-024-010	{#1*}'s reconstruction will cost %d gold. Shall we?{05 05 05}I'd like to spend %d gold rebuilding {02 0B 65}{T} from the ruins. What say you?{#2*}'s reconstruction will cost %d gold. Is that acceptable?{05 05 05}
+MSG-024-011	{#1}A ruined city has almost no defenses... If attacked, it will surely fall.{05 05 05}In my humble view, a ruined city is hard to defend and its income is halved.{05 05 05}My lord, {02 0B 65}{T} lies in ruins... If it becomes a battlefield, we will lose it.{05 05 05}
+MSG-024-012	{#1}So I wish to rebuild {02 0B 65}{T}. It will cost %d gold. My lord, shall we?{05 05 05}Rather than begrudge a one-time expense, why not spend %d gold to rebuild {02 0B 65}{T}?{05 05 05}Before that happens, I think we should spend %d gold to rebuild {02 0B 65}{T}. What say you?{05 05 05}
+MSG-024-013	{#1}Any city in ruins loses half its value. Leaving it so is the worst policy.{05 05 05}My lord, cities are the foundation of conquest... Neglecting ruins is like strangling yourself.{05 05 05}To defeat enemies and expand we need troops, and troops need gold and food. Those come from cities.{05 05 05}
+MSG-024-014	{#1}I believe the best plan is to spend %d gold at once to rebuild {02 0B 65}{T}...{05 05 05}I believe we should first rebuild {02 0B 65}{T}... It will cost %d gold. Shall we?{05 05 05}Then we cannot leave a ruined city as it is... I believe we should spend %d gold to rebuild {02 0B 65}{T}.{05 05 05}
+MSG-024-015	{#1}It hardly needs saying, but {02 0B 65}{T} lies in ruins.{05 05 05}No one else seems willing to speak, so it falls to me...{05 05 05}I had no wish to meddle in worldly affairs... but this I must tell you, my lord...{05 05 05}
+MSG-024-016	{#1}It will cost %d gold. Shall we rebuild {02 0B 65}{T}? Well, the decision is yours, my lord.{05 05 05}My lord, {02 0B 65}{T} lies in ruins... Why not rebuild it for %d gold?{05 05 05}My lord, the people of ruined {02 0B 65}{T} are suffering... Please provide %d gold to rebuild it.{05 05 05}
+MSG-024-017	{#1}To show the realm that we serve the Emperor rightfully, let us make {02 0B 65}{T} the imperial capital.{05 05 05}To show the realm your might as servant of the rightful Emperor, why not make {02 0B 65}{T} the capital?{05 05 05}The realm is in chaos, and some even scorn the court... We should build a capital and restore the court's prestige...{05 05 05}
+MSG-024-018	{#1}Building the capital will cost %d gold. Shall we?{05 05 05}Building the capital requires %d gold. I humbly ask your permission...{#2*} - converting it into the capital will cost %d gold. Shall we?{05 05 05}
+MSG-024-019	{#1}To show the realm your prestige, let us make {02 0B 65}{T}, our home city, the capital.{05 05 05}Let us make our home city, {02 0B 65}{T}, the capital and show the realm your glory, my lord!{05 05 05}Let us build a capital to show your virtue to all, from lords to commoners!{05 05 05}
+MSG-024-020	{#1}My lord, {02 47 65}{T} has been pacified.{05 05 05}Thanks to you, my lord, we have pacified {02 47 65}{T}.{05 05 05}Through your efforts, my lord, {02 47 65}{T} has been pacified.{05 05 05}
+MSG-024-021	{#1}So, will you take the title of Governor?{05 05 05}I hope you will take this chance to become Governor, my lord.{05 05 05}Why not take this chance to become Governor?{05 05 05}
+MSG-024-022	My lord, to make a name in these chaotic times, a title is also necessary.{05 05 05}
+MSG-024-023	Now that {02 47 65}{T} is pacified, will you take the title of Governor?{05 05 05}
+MSG-024-024	The people of {02 47 65}{T} wish you to become Governor, my lord.{05 05 05}
+MSG-024-025	Will you answer the people's wishes and become Governor?{05 05 05}
+MSG-024-026	To further settle the people's hearts, we wish you to become Governor, my lord...{05 05 05}
+MSG-024-027	My lord, I won't press you, but I thought you should know.{05 05 05}
+MSG-024-028	Now that you have pacified {02 47 65}{T}, my lord, why not take the title of Governor?{05 05 05}
+MSG-024-029	My lord, become Governor and show the realm you are the rightful ruler of {02 47 65}{T}.{05 05 05}
+MSG-024-030	{#1}More than half of {02 47 65}{T} is now under your command, my lord.{05 05 05}More than half the districts of {02 47 65}{T} are now under your rule, my lord.{05 05 05}By your glory, my lord, half of {02 47 65}{T} has been pacified.{05 05 05}
+MSG-024-031	{#1}My lord, will you take this chance to become Inspector of {02 47 65}{T}?{05 05 05}My lord, please become Inspector of {02 47 65}{T}.{05 05 05}My lord, I urge you to become Inspector of {02 47 65}{T}.{05 05 05}
+MSG-024-032	My lord, the title of mere Prefect lacks weight.{05 05 05}
+MSG-024-033	With half of {02 47 65}{T} pacified, now is the time to name yourself Inspector of {02 47 65}{T}.{05 05 05}
+MSG-024-034	The people of {02 47 65}{T} long for your rule, my lord.{05 05 05}
+MSG-024-035	Please answer the people's wishes and become Inspector of {02 47 65}{T}.{05 05 05}
+MSG-024-036	I would have you become Inspector of {02 47 65}{T} and bring stability to our lands.{05 05 05}
+MSG-024-037	It may be time to take the title of Inspector of {02 47 65}{T}. My lord, what say you?{05 05 05}
+MSG-024-038	{#1}I, your servant {02 01 65}{T}, observe that the Han's virtue has faded, and the realm's hopes now rest on you, my lord.{05 05 05}I, your servant {02 01 65}{T}, humbly say: the Han house has declined, and the Mandate of Heaven lies with you, my lord.{05 05 05}My lord, the Mandate has left the Han, and all the people place their hopes in you.{05 05 05}
+MSG-024-039	{#1}To answer Heaven and the people, I ask you to accept the Emperor's abdication and ascend the throne.{05 05 05}My lord, follow Heaven's will: accept the abdication of the present Emperor and take the throne.{05 05 05}Heed the realm's voice, I beg you: accept the present Emperor's abdication and take the throne.{05 05 05}
+MSG-024-040	The Han has lost all authority. You are the one who should ascend the throne, my lord.{05 05 05}
+MSG-024-041	Why not press {02 1F 65}{T} to abdicate, end the Han, and found a new dynasty?{05 05 05}
+MSG-024-042	{#1}The Han house has declined; the realm holds together only through your sacred virtue, my lord.{05 05 05}Auspicious signs are reported everywhere; it is clear the Mandate has passed from the Han to you.{05 05 05}My lord, phoenixes and qilin have appeared across our lands, and yellow dragons have been seen dancing.{05 05 05}
+MSG-024-043	{#1}Like Yao and Shun of old, the throne should now pass to a hero of virtue. What say you?{05 05 05}I pray you heed Heaven's timing, accept the abdication, ascend the throne, and bring peace to the realm.{05 05 05}This is proof the Mandate has passed to you... It is time to accept abdication and take the throne.{05 05 05}
+MSG-024-044	{#1}The Han has fallen, the realm's fate is undecided, and the people's hearts turn to the King of {02 15 66}{T}.{05 05 05}
+MSG-024-045	{#1}To answer the people and show the realm that our {02 15 66}{T} is the true dynasty, please ascend the throne.{05 05 05}
+MSG-024-046	{#1*} has been robbed of the throne, and the Han has no master. Only you, my lord, can carry on the Han's legitimacy.{05 05 05}Only you, my lord, can slay the rebels who falsely claim the throne and restore the Han.{05 05 05}
+MSG-024-047	{#1}It is only right that you take the throne, my lord; all the realm wishes it. Please ascend.{05 05 05}My lord, to show the realm the Han line endures, please ascend the throne.{05 05 05}
+MSG-024-048	{#1}The Han has so declined that it is no exaggeration to say the realm has no master.{05 05 05}The realm is in chaos, with warlords everywhere... The Han emperor no longer has any authority.{05 05 05}
+MSG-024-049	{#1}I believe that you, holder of the Imperial Seal, the Emperor's proof, should take the throne...{05 05 05}I humbly believe you, who hold the Imperial Seal, should become Emperor. What say you?{05 05 05}
+MSG-024-050	My lord, you have fought many battles, done good for the people, won their allegiance, and brought stability to the realm.{05 05 05}
+MSG-024-051	Your deeds are now known throughout the realm... I believe you should be raised in rank to King.{05 05 05}
+MSG-024-052	{#1}The Han house has declined, and against the Emperor's will the likes of {02 03 65}{T} falsely claim to be king... And so...{05 05 05}
+MSG-024-053	{#1}My lord, I have a request. Become King and show that {02 03 65}{T} will not be tolerated.{05 05 05}
+MSG-024-054	With the likes of {02 03 65}{T} calling themselves king, all fear for the realm's future.{05 05 05}
+MSG-024-055	So we ask you, my lord, kin of the Han house, to become King and show the realm what is right.{05 05 05}
+MSG-024-056	The Han has already fallen. No one can object if a man of power makes himself king.{05 05 05}
+MSG-024-057	Please become King and make your name resound throughout the realm, my lord.{05 05 05}
+MSG-024-058	That the Han house survives after the great turmoil since the Yellow Turbans is thanks only to your efforts, my lord...{05 05 05}
+MSG-024-059	My lord, you should be raised to Duke and honored with the Nine Bestowments for your great deeds.{05 05 05}
+MSG-024-060	{#1}The vassals all whisper that your heir will be Lord {02 03 65}{T} or Lord {02 04 65}{T}, my lord.{05 05 05}
+MSG-024-061	{#1}
+MSG-024-062	The vassals noisily whisper that your heir will be either me or {@00:5E} {02 04 65}{T}, my lord.{05 05 05}
+MSG-024-063	The vassals all whisper that your heir may be me or {@01:5E}, my lord.{05 05 05}
+MSG-024-064	The vassals seem to be whispering that your heir will be Lord {02 04 65}{T} or me, my lord.{05 05 05}
+MSG-024-065	{#1}my elder sister{#2}my elder brother{#3}my younger sister{#4}my younger brother{#5*}my younger sister{#6*}my elder sister{#7*}my younger brother{#8*}my elder brother{05 05 05}someone{05 05 05}
+MSG-024-066	{#1*}{#2*}{#3*}{#4*}{#5}
+MSG-024-067	{#1}I believe Lord {02 03 65}{T} is fit to be your heir...{05 05 05}
+MSG-024-068	{#1}
+MSG-024-069	{#1}The heir is me, of course?! Tell us plainly!{05 05 05}So I'd like you to make it clear that I am your heir, my lord...{05 05 05}
+MSG-024-070	Well, I don't mind succeeding you, my lord, but I'd like to know your intentions.{05 05 05}
+MSG-024-071	{#1*}Well, by order of age, I think it's proper that I succeed...{05 05 05}I am confident I could succeed you with honor... I'd like to know your intentions, my lord.{05 05 05}
+MSG-024-072	My lord, to show your might to the realm, we must build an imperial capital.{05 05 05}
+MSG-024-073	To prepare, why not move our capital from {02 0B 65}{T} to {02 0C 65}{T}?{05 05 05}
+MSG-024-074	{#1}My lord, no need to send armies against {02 03 65}{T} now. Send one envoy and {02 03 65}{T} will submit to you, I think. What say you?{05 05 05}
+MSG-024-075	In my humble view, expanding by force is not the only way to unify the realm. Why not demand the surrender of our vassal state {02 03 65}{T} and add them to our retainers?{05 05 05}
+MSG-024-076	{#1}In my view, a meaningless alliance is not only useless but harmful. Why not break our now-hollow alliance with {02 03 65}{T}?{05 05 05}
+MSG-024-077	Things were different once, but now we have the strength to stand alone. We needn't serve {02 03 65}{T}. Let's cut ties at once!{05 05 05}
+MSG-024-078	My lord, I'd like to ask {02 15 65}{T} to return our comrade {02 03 65}{T}, who is held captive... in exchange for one of {02 15 65}{T}'s officers we hold. What say you?{05 05 05}
+MSG-024-079	{02 03 65}{T}, one of our finest generals, is held captive by {02 15 65}{T}. My lord, may I request {02 03 65}{T}'s return from {02 15 65}{T}?{05 05 05}
+MSG-024-080	My lord, let's ask {02 15 65}{T} to return the captive {02 03 65}{T}, offering %s %d in exchange. What say you?{05 05 05}
+MSG-024-081	{02 03 65}{T} is held captive by {02 15 65}{T}, and we cannot abandon them. I'd like to give {02 29 65}{T} to {02 15 65}{T} in return for {02 03 65}{T}.{05 05 05}
+MSG-024-082	My lord, {02 03 65}{T}, our finest strategist, remains a captive of {02 15 65}{T}. Let's grant {02 15 65}{T} the rank of {02 3D 65}{T} as a favor and demand {02 03 65}{T}'s return.{05 05 05}
+MSG-024-083	{@13:5E}{05 05 05}
+MSG-024-084	My lord, let us ally with {02 15 65}{T}, who shares our enemy, to destroy the hated {02 16 65}{T}.{05 05 05}
+MSG-024-085	{@15:5E}{05 05 05}
+MSG-024-086	My lord, given the present situation, I think an alliance with {02 15 65}{T} would be wise.{05 05 05}
+MSG-024-087	{@13:5E}{T}{0A}{@17:5E}{05 05 05}
+MSG-024-088	If we offer %s %d as terms, {02 15 66}{T} will surely agree.{05 05 05}
+MSG-024-089	{@15:5E}{T}{0A}{@17:5E}{05 05 05}
+MSG-024-090	{@13:5E}{T}{0A}{@1A:5E}{05 05 05}
+MSG-024-091	If we offer {02 29 65}{T} as a token of the pact, I think {02 15 65}{T} will gladly agree.{05 05 05}
+MSG-024-092	{@15:5E}{T}{0A}{@1A:5E}{05 05 05}
+MSG-024-093	{@13:5E}{T}{0A}{@1D:5E}{05 05 05}
+MSG-024-094	If we offer to raise {02 15 65}{T}'s rank to {02 3D 65}{T} to mark the pact, {02 15 65}{T} will agree.{05 05 05}
+MSG-024-095	{@15:5E}{T}{0A}{@1D:5E}{05 05 05}
+MSG-024-096	My lord, let's send {02 15 65}{T} %s %d to show our goodwill.{05 05 05}
+MSG-024-097	Why not give {02 29 65}{T} to {02 15 65}{T} to show we bear them no ill will?{05 05 05}
+MSG-024-098	Why not grant {02 15 65}{T} the rank of {02 3D 65}{T} to soften their hostility toward us?{05 05 05}
+MSG-024-099	{02 03 65}{T} has obtained the Imperial Seal and grown arrogant... We must take it back. To that end, let's attack {02 0B 65}{T}, seize that upstart and teach them a lesson!{05 05 05}
+MSG-024-100	My lord, {02 03 65}{T} seems to have obtained the Imperial Seal - a treasure far too good for them... Why not attack {02 0B 65}{T} as a first step to capturing {02 03 65}{T}?{05 05 05}
+MSG-024-101	The Imperial Seal is now in {02 03 65}{T}'s hands, but it should be yours, my lord. To capture {02 03 65}{T} and take the Seal, let's first take {02 0B 65}{T} and advance close to them!{05 05 05}
+MSG-024-102	The Emperor is now in {02 0B 65}{T}, yet no lord seeks to serve him. Let us march, receive the Emperor, and show the realm your will to restore the Han, my lord.{05 05 05}
+MSG-024-103	The Emperor is in {02 0C 65}{T}, but the lords ignore him. Now is the chance to receive him. Why not first take {02 0B 65}{T} to open the way?{05 05 05}
+MSG-024-104	{02 1F 65}{T} is said to be in {02 0C 65}{T}... If we march there and receive the Emperor, the just cause is ours. But {02 15 65}{T}'s lands are in the way... Let us first take {02 0B 65}{T} and open the road to {02 0C 65}{T}.{05 05 05}
+MSG-024-105	Since receiving the Emperor at {02 0B 65}{T}, {02 15 65}{T} acts as he pleases and slights the Emperor, they say... I think you should raise a righteous army, strike {02 0B 65}{T}, and rescue the Emperor, my lord.{05 05 05}
+MSG-024-106	The traitor {02 15 65}{T} has shut the Emperor up in {02 0C 65}{T} and seized power. We must rescue him. To bring our army near {02 0C 65}{T}, {02 15 65}{T}'s home, I wish to take {02 0B 65}{T}.{05 05 05}
+MSG-024-107	{02 16 65}{T}, holding the Emperor, slights His Majesty and wields supreme power, they say... We must rescue him. That means striking {02 0C 65}{T}, {02 16 65}{T}'s home - let's begin with {02 0B 65}{T}!{05 05 05}
+MSG-024-108	My lord, {02 0B 65}{T} lies in ruins and its people suffer, they say... Let's make it ours and rebuild it!{05 05 05}
+MSG-024-109	{02 0B 65}{T} has no ruler and has fallen to ruin... Let's make it ours and restore it!{05 05 05}
+MSG-024-110	After conquering {02 0B 65}{T}, {02 15 66}{T} has been exploiting it, they say... It will threaten us later. Why not march on {02 0B 65}{T}, drive out {02 15 66}{T}'s army, and let it prosper with us?{05 05 05}
+MSG-024-111	{02 0B 65}{T} lies in ruins, yet {02 15 66}{T} neglects it without rebuilding, they say... My lord, I wish to march on {02 0B 65}{T}, make it ours, and rebuild it for the people.{05 05 05}
+MSG-024-112	Whether from {02 15 66}{T}'s tyranny or the flames of war, {02 0B 65}{T} is now in ruins. My lord, why not take {02 0B 65}{T}, make it ours, and restore it for the people?{05 05 05}
+MSG-024-113	My lord, the supply line to our city {02 0C 65}{T} has been cut. Left alone, it will surely fall... To restore it, I believe we should take the cities up to {02 0B 65}{T}.{05 05 05}
+MSG-024-114	Long ago, the Han founder conquered the realm from his base in Guanzhong - possible only because he held it. Your base, my lord, is {02 47 65}{T}. To pacify {02 47 65}{T}, I believe we should first take {02 0B 65}{T}.{05 05 05}
+MSG-024-115	My lord, isn't it time to expand our power? As I see it, {02 0B 65}{T} is the weakest of our neighbors. Why not take it?{05 05 05}

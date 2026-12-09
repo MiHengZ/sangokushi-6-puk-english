@@ -1,0 +1,96 @@
+# block 12: command refusals, city-panel tooltips, end-of-game notices
+# id	english   (Japanese source: out/messages.csv; tags as in msgtool.render; line breaks added by msgwrap)
+MSG-012-001	There are no officers available to carry this out.{05 05 05}
+MSG-012-002	Lord {02 01 65}{T}, shall we end our commands for this month?{05 05 05}
+MSG-012-003	There is no merchant here.{05 05 05}
+MSG-012-004	The ruler is not at his base.{05 05 05}
+MSG-012-005	The ruler has already acted.{05 05 05}
+MSG-012-006	The ruler does not have enough Vigor.{05 05 05}
+MSG-012-007	We cannot store any more gold or food.{05 05 05}
+MSG-012-008	We have no Strategist.{05 05 05}
+MSG-012-009	There are no officers available for a meeting.{05 05 05}
+MSG-012-010	There are no rulers who can be granted a title.{05 05 05}
+MSG-012-011	There is no city to relocate to.{05 05 05}
+MSG-012-012	There are no officers who can be recruited.{05 05 05}
+MSG-012-013	We have no subordinate officers.{05 05 05}
+MSG-012-014	There are no officers who can be appointed Strategist.{05 05 05}
+MSG-012-015	There is no city whose Prefect can be changed.{05 05 05}
+MSG-012-016	There are no officers who can be given a General Rank.{05 05 05}
+MSG-012-017	There are no officers who can be appointed Spy.{05 05 05}
+MSG-012-018	There are no officers who can be dismissed.{05 05 05}
+MSG-012-019	Items cannot be granted or confiscated.{05 05 05}
+MSG-012-020	There is no city that can sortie.{05 05 05}
+MSG-012-021	There is no city that can be attacked.{05 05 05}
+MSG-012-022	We have no gold.{05 05 05}
+MSG-012-023	We have no food.{05 05 05}
+MSG-012-024	We have already drafted troops this month.{05 05 05}
+MSG-012-025	The population of this city is too small; we cannot draft troops here.{05 05 05}
+MSG-012-026	Our troops already exceed the population of this city; we cannot draft troops here.{05 05 05}
+MSG-012-027	Our total troops exceed 1/4 of our total population; we cannot draft any more.{05 05 05}
+MSG-012-028	We cannot draft any more troops in this city.{05 05 05}
+MSG-012-029	We have already plundered this month.{05 05 05}
+MSG-012-030	There is no city that can be plundered.{05 05 05}
+MSG-012-031	No more than 10 traps can be set in one city.{05 05 05}
+MSG-012-032	There is no city where we can Sow Discord.{05 05 05}
+MSG-012-033	There is no city where we can incite a revolt.{05 05 05}
+MSG-012-034	We have already incited every city.{05 05 05}
+MSG-012-035	There is no city where we can spread a Rumor.{05 05 05}
+MSG-012-036	There is no city we can Infiltrate.{05 05 05}
+MSG-012-037	There are no officers we can trust.{05 05 05}
+MSG-012-038	There is no city where we can send a False Report.{05 05 05}
+MSG-012-039	There is no city we can move to.{05 05 05}
+MSG-012-040	There are no forces we can ally with.{05 05 05}
+MSG-012-041	As a vassal, we cannot conduct any diplomacy except breaking ties.{05 05 05}
+MSG-012-042	There are no forces we can propose a Joint Attack to.{05 05 05}
+MSG-012-043	There is no city we can attack jointly.{05 05 05}
+MSG-012-044	There are no forces we can send a Gift to.{05 05 05}
+MSG-012-045	We have nothing to give as a Gift.{05 05 05}
+MSG-012-046	As a vassal, we cannot demand surrender.{05 05 05}
+MSG-012-047	There are no forces we can make demands of.{05 05 05}
+MSG-012-048	We can only be a vassal to one force.{05 05 05}
+MSG-012-049	As we hold {02 1F 65}{T}, we cannot become another force's vassal.{05 05 05}
+MSG-012-050	As we have vassals of our own, we cannot become another force's vassal.{05 05 05}
+MSG-012-051	There are no forces we can become vassals of.{05 05 05}
+MSG-012-052	There are no officers held captive.{05 05 05}
+MSG-012-053	There are no forces we can ask to return captives.{05 05 05}
+MSG-012-054	There are no ties we can break.{05 05 05}
+MSG-012-055	There is a unit with 0 troops.{05 05 05}
+MSG-012-056	{02 01 65}{T} is appointed the new Prefect of {02 0B 65}{T}.{05 05 05}
+MSG-012-057	{02 01 65}{T}'s Loyalty has decreased.{05 05 05}
+MSG-012-058	There are no officers who can move.{05 05 05}
+MSG-012-059	Lord {02 01 65}{T}, please choose a Prefect for {02 0B 65}{T}.{05 05 05}
+MSG-012-060	We have no troops.{05 05 05}
+MSG-012-061	An army is already preparing to sortie.{05 05 05}
+MSG-012-062	{02 0B 65}{T} is cut off from our Supply Lines and cannot be given orders.{05 05 05}
+MSG-012-063	As a vassal, we cannot launch an invasion.{05 05 05}
+MSG-012-064	We have no regular army that can send reinforcements.{05 05 05}
+MSG-012-065	This cannot be done in a tribal base.{05 05 05}
+MSG-012-066	That cannot be placed there!{05 05 05}
+MSG-012-067	{NT}{05 05 04 02 D0 04 3D 25 32 33}{T}We do not hold the Wei Emperor.{05 05 05}{T}We do not hold the Han Emperor.{05 05 05}
+MSG-012-068	There is no city where we can draft troops.{05 05 05}
+MSG-012-069	The ruler {02 01 65}{T} has met his end here.{05 05 05}
+MSG-012-070	{NT}{05 05 04 02 01 C9 01 4A 26 2F 05 05 05 05 05 04 02 01 CA 01 4A 26 2F 05 05 05 05 05 04 02 01 CB 01 4A 26 2F 05 05 05}The forces of {02 01 65}{T} have been destroyed and vanished from history.{05 05 05}
+MSG-012-071	{02 15 66}{T} has been destroyed and vanished from history.{05 05 05}
+MSG-012-072	The rulers who fought through this age of chaos passed away without realizing their dreams. Turmoil continued to grip the land until its unification by the Sui in 589.{05 05 05}
+MSG-012-073	We have already relocated our base this month.{05 05 05}
+MSG-012-074	Trade Available{05 05 05}
+MSG-012-075	Holds the Han Emperor{05 05 05}
+MSG-012-076	Vassal{05 05 05}
+MSG-012-077	Infantry Draftable{05 05 05}
+MSG-012-078	Cavalry Draftable{05 05 05}
+MSG-012-079	Mountain Troops Draftable{05 05 05}
+MSG-012-080	Navy Draftable{05 05 05}
+MSG-012-081	Tribal Troops Draftable{05 05 05}
+MSG-012-082	Armored Cavalry Draftable{05 05 05}
+MSG-012-083	Shanyue Troops Draftable{05 05 05}
+MSG-012-084	Imperial Capital{05 05 05}
+MSG-012-085	Scorched Earth{05 05 05}
+MSG-012-086	Tribal City{05 05 05}
+MSG-012-087	Castle Size{05 05 05}
+MSG-012-088	Trade City{05 05 05}
+MSG-012-089	Year %d, Month %d: {02 01 65}{T} achieved the victory conditions, and his fame quickly spread throughout the land.{05 05 05}
+MSG-012-091	{NT}{05 05 04 02 3D 64 04 3D 30 01 4A 3B 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 01 4A 3B 2F 05 05 05 05 05 04 02 3D 64 04 3D 32 01 4A 3B 2F 05 05 05 05 05 04 02 3D 64 04 3D 33 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 34 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 35 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 36 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 37 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 38 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 39 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 30 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 31 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 32 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 33 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 34 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 35 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 36 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 37 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 38 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 39 01 4A 3C 2F 05 05 05}{T}Year %d, Month %d: {02 15 65}{T} unified all of China.{05 05 05}
+MSG-012-092	Year %d, Month %d: {02 15 66 02 3D 65}{T} {02 15 65}{T} unified all of China.{05 05 05}
+MSG-012-093	Year %d, Month %d: {02 3D 65}{T} {02 15 65}{T} unified all of China.{05 05 05}
+MSG-012-090	There is nothing we can trade with the merchant.{05 05 05}
+MSG-012-094	There is no city we can Incite.{05 05 05}

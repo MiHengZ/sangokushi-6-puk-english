@@ -1,0 +1,129 @@
+# block 25: officers' proposals and personal remarks. @AC:61 = 025-005 epithet, @DB:61 = 025-052 verb
+MSG-025-001	{#1}My lord, our food stores won't be enough in an emergency... Let's purchase %d food. At current prices it will cost %d gold. May I make the trade?{05 05 05}My lord, why not buy %d food?{05 05 05}It will cost %d gold...{05 05 05}
+MSG-025-002	{#1}My lord, I doubt our gold will last until the next tax collection... I'd like to sell %d food for %d gold. What say you?{05 05 05}My lord, why not sell %d food? Right now it would fetch %d gold.{05 05 05}
+MSG-025-003	My lord, divine as your martial prowess is, slaying every rebel yourself is hard. Why not grant {02 03 65}{T} the rank of %s and have them subjugate {02 15 66}{T} in return?{05 05 05}
+MSG-025-004	{#1}My lord, they say in {02 0B 65}{T} lives one {02 03 65}{T}, renowned as {@AC:61}... I'd like to go and persuade {02 03 65}{T} to join us. May I?{05 05 05}I hear {02 03 65}{T}, a free officer in {02 0B 65}{T}, is {@AC:61}. Why not recruit them?{05 05 05}
+MSG-025-005	{#1}a famed general{#2}a sage{#3}a fine general{#4}a hero{#5}a wise man{#6}a shrewd hand{#7}a benevolent soul{#8}a loyal soul{05 05 05}a remarkable talent{05 05 05}
+MSG-025-006	My lord, I'd like to travel for a while in search of talent. I thought I'd begin in {02 0B 65}{T}. May I set out?{05 05 05}
+MSG-025-007	{#1*}'s vassal {02 03 65}{T} seems unhappy with how they're treated. I'd like to try to turn {02 03 65}{T} against them. May I?{05 05 05}
+MSG-025-008	Preying on others' weakness is not my way, but I say this for your sake, my lord. {02 03 65}{T}, a vassal of {02 15 65}{T}, seems discontent... Why not try to turn them?{05 05 05}
+MSG-025-009	{#1}My lord, I'd like to try inciting a riot in {02 0B 65}{T}. May I?{05 05 05}
+MSG-025-010	Using the people is not my way, but I say this for your sake, my lord. Why not try inciting a riot in {02 0B 65}{T}, under {02 15 65}{T}'s rule?{05 05 05}
+MSG-025-011	{#1*}'s governor, {02 03 65}{T}... I'd like to incite them to revolt. What say you?{05 05 05}
+MSG-025-012	Preying on others' weakness is not my way, but I say this for your sake, my lord. Why not incite {02 03 65}{T}, {02 15 65}{T}'s governor of {02 0B 65}{T}, to revolt?{05 05 05}
+MSG-025-013	My lord, let's spread false word that {02 16 66}{T}'s army in {02 0C 65}{T} will attack {02 0B 65}{T}.{05 05 05}
+MSG-025-014	{#1}My lord, let's spread bad rumors about {02 03 65}{T} in {02 0B 65}{T} and ruin that upstart's reputation.{05 05 05}
+MSG-025-015	Involving the people is not my way, but I say this for your sake, my lord. Why not spread slander about {02 03 65}{T} in {02 0B 65}{T} and unmask that upstart?{05 05 05}
+MSG-025-016	{#1}My lord, I'd like to draft %s %d in {02 0B 65}{T}. It will cost %d gold and %d food. May I?{05 05 05}
+MSG-025-017	I'm not fond of military matters, but for the defense of {02 0B 65}{T} I must speak... I think we should draft %s %d in {02 0B 65}{T}... It will take %d gold and %d food...{05 05 05}
+MSG-025-018	My lord, I'd like to set a %s trap in {02 0B 65}{T} in case of emergency. It will cost %d gold. May I?{05 05 05}
+MSG-025-019	My lord, are you not worried about our gold and food? If you wish, I can raise some in {02 0B 65}{T}. What say you?{05 05 05}
+MSG-025-020	{#1*} is a very fine place.{NL}{05 05 05}
+MSG-025-021	{#1}I've been wanting to work in a quiet city like {02 0B 65}{T}. Would you let me go?{05 05 05}My lord, please send me to {02 0B 65}{T}. I've heard it's a fine place...{05 05 05}
+MSG-025-022	{#1}My lord, {02 0B 65}{T} has no governor, and I worry what may happen. Please send me to be governor of {02 0B 65}{T}.{05 05 05}{02 0B 65}{T} has no commander at present. Please send me to defend {02 0B 65}{T}.{05 05 05}
+MSG-025-023	{#1}My lord, please send me to {02 0B 65}{T} on the front line.{05 05 05}My lord, I wish to go to {02 0B 65}{T} on the front and show my strength. May I?{05 05 05}
+MSG-025-024	{#1*} has no tax officials, so no income comes in. Please send me there.{#2*} is outside our administration and has no governor, so no taxes come in. Please send me.{05 05 05}
+MSG-025-025	My lord, there's a smell of trouble in our house. Be careful.{05 05 05}
+MSG-025-026	My lord, the strife among the vassals shows signs of calming down.{05 05 05}
+MSG-025-027	It seems differing opinions have split the vassals into factions.{05 05 05}
+MSG-025-028	My lord, I sense {02 03 65}{T} and others have formed a clique and are plotting something...{05 05 05}
+MSG-025-029	My lord, how do you intend to deal with the Han court from now on? Please tell me.{05 05 05}
+MSG-025-030	I see... I think: %s...{05 05 05}
+MSG-025-031	{#1}I see... I wonder what he would say if he heard that.{05 05 05}I see... I understand your thinking, my lord.{05 05 05}
+MSG-025-032	As expected of you, my lord, you understand us. I will follow you.{05 05 05}
+MSG-025-033	Ah, as expected of you, my lord! I think exactly the same.{05 05 05}
+MSG-025-034	I see... It seems you did not grasp the point of my question, my lord.{05 05 05}
+MSG-025-035	Well... that's one way to see it, but I'd hoped for a different answer.{05 05 05}
+MSG-025-036	{#1}My lord, {02 0B 65}{T} has poor public order and its people are uneasy... We must work to improve it.{05 05 05}
+MSG-025-037	{#1*} seems to lag in farmland development... Let's push development to build up our food stores.{05 05 05}
+MSG-025-038	{#1}My lord, commerce in {02 0B 65}{T} seems sluggish... For the future, you should encourage it...{05 05 05}
+MSG-025-039	I pride myself on my wealth of military experience. Please appoint me a general.{05 05 05}
+MSG-025-040	{02 33 65}{T} General does not do justice to my experience and talent... Please appoint me to a higher general's post.{05 05 05}
+MSG-025-041	{#1}My lord, privately I think I might be better suited than Lord {02 03 65}{T} as governor of {02 0B 65}{T}...{05 05 05}
+MSG-025-042	As your kin, my lord, I ask to be appointed governor of {02 0B 65}{T}.{05 05 05}
+MSG-025-043	I, {02 01 65}{T}, will hone myself and win great merit... Someday, please make me a governor.{05 05 05}
+MSG-025-044	{#1}Strategist {02 03 65}{T} seems busy... I'd be glad to take over.{05 05 05}I do long for the post of strategist... I envy Lord {02 03 65}{T}.{05 05 05}
+MSG-025-045	I will strive in my duties as strategist so as not to fail your expectations, my lord.{05 05 05}
+MSG-025-046	{#1}Forgive me for saying so, but I think I'd make a better strategist than him... What say you?{05 05 05}It's not my place to say, but I think I'm better suited as strategist than him...{05 05 05}
+MSG-025-047	{#1}My lord, it's best to always have a strategist... So why not make me strategist?{05 05 05}We have no strategist at present. So... what would you say to making me strategist?{05 05 05}
+MSG-025-048	{#1}I've long wanted {02 29 65}{T}, and I hear {02 03 65}{T}, a vassal of {02 04 65}{T}, has it. If I meet that wretch on the battlefield, I'll capture them and take it!{05 05 05}
+MSG-025-049	I'd love to get hold of the {02 29 65}{T} that {02 03 65}{T} owns. It's wasted on that wretch.{05 05 05}
+MSG-025-050	{#1*}'s vassal, Lord {02 03 65}{T}, has {02 29 65}{T} - a splendid {02 29 66}{T}... I'd love to {@DB:61} it too.{05 05 05}
+MSG-025-051	{02 29 65}{T}, owned by your ally Lord {02 03 65}{T}... I'd love to {@DB:61} it just once.{05 05 05}
+MSG-025-052	{#1}read{#2}read{#3}read{#4}see{#5}ride{#6}hold{#7}behold{05 05 05}see{05 05 05}
+MSG-025-053	{#1}The {02 29 66}{T} you own, my lord, {02 29 65}{T}... Might you give it to me as a reward someday...?{05 05 05}
+MSG-025-054	{#1}Ah, I envy whoever has {02 29 65}{T}... If only I could get it.{05 05 05}
+MSG-025-055	{#1}My long-held wish is to find and obtain {02 29 65}{T}, unique in all the world.{05 05 05}
+MSG-025-056	{#1}
+MSG-025-057	..........There's nothing I need to tell you right now, my lord...{05 05 05}
+MSG-025-058	{#1*} - when we capture them, please let me take that wretch's head.{#2*} is a wretch we can't let run free! We must destroy them at once!{05 05 05}
+MSG-025-059	That my lord must obey a wretch like {02 03 65}{T}... I curse my own powerlessness!{05 05 05}
+MSG-025-060	Let's put pressure on {02 03 65}{T}. If that wretch rebels, we'll simply crush them.{05 05 05}
+MSG-025-061	You may think of {02 03 65}{T} as an ally, my lord, but don't let your guard down with that wretch.{05 05 05}
+MSG-025-062	{#1*} as governor of {02 0B 65}{T}? I wonder... They may rebel.{05 05 05}
+MSG-025-063	{#1*}, that fool, appointed {02 33 65}{T} General? It makes no sense.{#2*} holding the post of {02 33 65}{T} General - why? Everyone seems unhappy with this appointment.{05 05 05}
+MSG-025-064	{#1}My lord, between us, don't trust the advice of strategist {02 03 65}{T}! In fact... I suspect that wretch is a spy in our midst.{05 05 05}
+MSG-025-065	{#1}I've thought {02 03 65}{T} has been acting strangely lately... It seems {02 03 65}{T} has been in contact with {02 15 65}{T}. I have no proof, though...{05 05 05}
+MSG-025-066	{#1}My lord, why not dismiss a wretch like {02 03 65}{T}?{05 05 05}
+MSG-025-067	{#1}The one I loathe most is that wretch {02 03 65}{T}. That one I can never forgive.{05 05 05}
+MSG-025-068	{#1}Someday I'd like to forget all about the world and spend my days in peace.{05 05 05}
+MSG-025-069	My life's goal is to aid a king like you and lead the realm to peace.{05 05 05}
+MSG-025-070	I lack talent, but I am resolved to devote myself to one who rules with benevolence.{05 05 05}
+MSG-025-071	A man will die for one who knows his worth, they say... I have always wished to be so.{05 05 05}
+MSG-025-072	If I can help a hero like you unify the realm, my lord, I will have no regrets in life.{05 05 05}
+MSG-025-073	With my wits I hope to carve out even an inch of land and aid you in pacifying the realm, my lord.{05 05 05}
+MSG-025-074	An age of chaos like this may be the best chance to make one's name.{05 05 05}
+MSG-025-075	First build a firm power base, then rule a region and eye the realm... That is the best plan.{05 05 05}
+MSG-025-076	After pacifying our neighbors, steadily building strength matters more than a sudden leap. That is my belief.{05 05 05}
+MSG-025-077	In chaotic times, one's own safety comes before all. Life comes first, as they say.{05 05 05}
+MSG-025-078	I know nothing of the realm or the state... I only follow you and give my all, my lord.{05 05 05}
+MSG-025-079	{#1}
+MSG-025-080	{#1}I'm quite tired of living in the world... It's about time I retired.{05 05 05}
+MSG-025-081	I thought you truly walked the kingly way, my lord... I misjudged you.{05 05 05}
+MSG-025-082	The people want benevolent rule, yet lately you seem to have forgotten benevolence, my lord...{05 05 05}
+MSG-025-083	Ah, will I wither away without ever getting a chance to use my talents...?{05 05 05}
+MSG-025-084	I can't make sense of your recent policies, my lord... Did I choose the wrong lord to serve?{05 05 05}
+MSG-025-085	I feel you've lost your drive, my lord...{05 05 05}
+MSG-025-086	I want work to do... but lately you never call on me... Have you no use for me?{05 05 05}
+MSG-025-087	Lately I can't help feeling you are distracted by petty matters and lose sight of the bigger picture, my lord...{05 05 05}
+MSG-025-088	Lately I can't help feeling you've forgotten to secure your footing, my lord...{05 05 05}
+MSG-025-089	Have you changed, my lord... or have I? I no longer understand your heart.{05 05 05}
+MSG-025-090	Lately I wonder if you've forgotten about me, my lord...{05 05 05}
+MSG-025-091	{#1}...You seem like a different person from the lord I knew.{05 05 05}Do you see me as nothing but a disposable pawn, my lord?!{05 05 05}I have nothing to say right now... Please leave me alone.{05 05 05}I'm tired... Perhaps I'd feel better if I just went off traveling...{05 05 05}
+MSG-025-092	Have you lost your aspirations, my lord?! I'm worn out...{05 05 05}
+MSG-025-093	{#1}Talking with you like this has cleared my mind, my lord.{05 05 05}Having you listen to me, my worries seem to have vanished. Please let us talk again.{05 05 05}I'd been feeling discontent lately, but talking with you showed me I was mistaken.{05 05 05}I haven't been in good spirits lately, but meeting you seems to have restored my peace of mind.{05 05 05}
+MSG-025-094	{#1}My lord, I haven't felt myself lately. Am I working too hard?{05 05 05}I seem to get irritated more often lately... Am I tired?{05 05 05}Phew... For some reason I find myself sighing a lot lately.{05 05 05}I haven't been in good spirits lately, so I was thinking of going out drinking tonight.{05 05 05}
+MSG-025-095	{#1}My lord, our spies report that {02 03 65}{T} in {02 0B 65}{T} seems to be an enemy plant!{05 05 05}
+MSG-025-096	{#1}My lord, {02 03 65}{T} in {02 0B 65}{T} is in league with the enemy! Be on your guard.{05 05 05}
+MSG-025-097	{#1}My lord, {02 03 65}{T} in {02 0B 65}{T} seems to be plotting rebellion.{05 05 05}
+MSG-025-098	{#1}My lord, {02 03 65}{T} in {02 0B 65}{T} seems unhappy with their master, {02 15 65}{T}.{05 05 05}
+MSG-025-099	{02 03 65}{T}, a general of {02 15 66}{T} in {02 0B 65}{T}, may well be called a genius of the age.{05 05 05}
+MSG-025-100	{02 03 65}{T}, a general of {02 15 66}{T} in {02 0B 65}{T}, is a match for ten thousand - a true fang and claw of the realm.{05 05 05}
+MSG-025-101	{02 03 65}{T} of {02 0B 65}{T} is said to have political talent rivaling Xiao He and Cao Can, founding ministers of the Han...{05 05 05}
+MSG-025-102	{02 03 65}{T} of {02 0B 65}{T} is said to excel at leading armies... We must be careful if we meet on the battlefield.{05 05 05}
+MSG-025-103	{02 03 65}{T}, a general of {02 15 66}{T} in {02 0B 65}{T}, draws people in like the Han founder himself, they say...{05 05 05}
+MSG-025-104	{#1}I hear bad rumors about him lately... Is it wise to leave {02 0B 65}{T} in his hands?{05 05 05}
+MSG-025-105	{#1}One of his caliber still only {02 33 65}{T} General? He must surely be discontent.{05 05 05}
+MSG-025-106	{#1}Lately the word is that his advice can't be trusted.{05 05 05}
+MSG-025-107	{#1}He has seemed odd lately... Could he be in league with the enemy...?{05 05 05}
+MSG-025-108	{#1}There are too many bad rumors about him... No smoke without fire, they say...{05 05 05}
+MSG-025-109	{#1}I have studied the art of war a little... Please appoint me adviser when we go to battle.{05 05 05}
+MSG-025-110	I once studied the art of war, but it didn't suit me.{05 05 05}
+MSG-025-111	{#1}My lord, I think domestic affairs go more smoothly if you appoint officials who share the same aspirations.{05 05 05}If someone working only on domestic affairs doesn't lose vigor, they have no discontent at all.{05 05 05}
+MSG-025-112	{#1}I pride myself on my skill at negotiation... I think I'd be useful as an envoy.{05 05 05}
+MSG-025-113	I once learned the art of negotiation, but it's not a skill I care to use.{05 05 05}
+MSG-025-114	{#1}My lord, it's not for me to say, but I am skilled at manipulating information.{05 05 05}
+MSG-025-115	I once mastered the art of manipulating information, but it's not a skill I care to use.{05 05 05}
+MSG-025-116	{#1}I'm fairly handy with a weapon... Please call on me when we go to battle.{05 05 05}
+MSG-025-117	I once prided myself on my valor and spent every day fighting, but now I value a peaceful life above all.{05 05 05}
+MSG-025-118	{#1}I pride myself that no one surpasses me at leading men.{05 05 05}
+MSG-025-119	I've studied how to command and drill troops, but it didn't suit me.{05 05 05}
+MSG-025-120	{#1}
+MSG-025-121	{#1}If you wish the Han emperor to abdicate to you, my lord, his standing must first fall.{05 05 05}To lower the Han emperor's standing, refuse all his demands and show the court has no authority...{05 05 05}When you become Emperor, King or Duke, my lord, a state name will be chosen.{05 05 05}The state name is usually taken from the place of your capital.{05 05 05}Once a state name is chosen, it usually doesn't change even if your rank rises.{05 05 05}If you slight the Han emperor, sticklers for propriety and order will turn against you...{05 05 05}
+MSG-025-122	{#1}The higher a general's rank, the more troops he can lead on the battlefield!{05 05 05}The higher a warlord's own title, the higher the general ranks he can grant his vassals!{05 05 05}"Of the five Ma brothers, White Brows is the best."{05 05 05}"Know your enemy and know yourself, and in a hundred battles you will never be in peril."{05 05 05}Far, far to the west, they say, lies a great empire called Da Qin.{05 05 05}I hear that across the sea, far east of Xiangping, lies a land called Wa, ruled by a queen.{05 05 05}Hanzhong is where Liu Bang, the Han founder, was made king by Xiang Yu... truly the birthplace of the Han.{05 05 05}Talking with you like this, my lord, lifts my spirits.{05 05 05}For those who seek advancement, appointing them strategist, governor or general is one option.{05 05 05}Only certain great cities can become the imperial capital - seven in all, they say.{05 05 05}Building an imperial capital requires an Emperor... either by serving the Han emperor, or by becoming Emperor yourself, my lord...{05 05 05}Building an imperial capital takes an enormous 20,000 gold and six months.{05 05 05}Luoyang and Chang'an, capitals of the Han, are truly fit to be imperial capitals - real royal cities.{05 05 05}In Yi, Chengdu is the largest city. It would make a fine capital.{05 05 05}Of the cities of Jiangdong, Jianye is the most fit to be capital.{05 05 05}Shouchun's castle isn't large, but it is the key to Huainan and would make a fine capital, I think.{05 05 05}In Hebei, the city most fit to be capital is Ye. A splendid palace would suit it.{05 05 05}Xuchang's castle is ample and it is Henan's crossroads - a city fit to be capital in times of chaos.{05 05 05}My lord, always bring an adviser into battle... Otherwise riots and defections are useless.{05 05 05}When defending a castle, it's easier to hold with more units than one big unit.{05 05 05}When a city becomes a battlefield, its domestic values drop and its people scatter. Better to repel the enemy in the field!{05 05 05}With poor intelligence we can't detect enemy invasions, and our cities fall to war.{05 05 05}With intelligence equal to the best of our hostile neighbors, we can detect almost all enemy moves.{05 05 05}When a corps commander has high Leadership, the enemy is less likely to notice the corps' departure.{05 05 05}The bigger the corps we send out, the likelier the enemy is to notice it.{05 05 05}If possible, keep intelligence at 15 or above. That requires a capable intelligence officer!{05 05 05}Fighting in the north in winter, the cold can make morale drop faster than usual.{05 05 05}Fighting in the south in summer, the heat can lower troop morale. Beware.{05 05 05}Public order is the foundation of a city's domestic affairs! Settle the people first, then turn to development and commerce.{05 05 05}For efficient domestic affairs, develop land in spring and summer, and promote commerce in autumn and winter.{05 05 05}In months of poor harvest, food prices soar.{05 05 05}In times of good harvest, food is cheap!{05 05 05}Merchants are always found in nine cities: Luoyang, Chang'an, Xuchang, Chengdu, Jianye, Nanpi, Xiangyang, Xiapi and Jiaozhi!{05 05 05}Trade cities pay taxes each season on their trading profits.{05 05 05}If you inspect your cities now and then and listen to the people, you may learn something useful...{05 05 05}If you catch an allied envoy and let them pass without reading their letter, your virtue rises, my lord!{05 05 05}Gaining titles increases the general ranks you can grant your vassals, and raises your virtue too.{05 05 05}To dissolve a faction quickly, banish the vassal who leads one of the factions.{05 05 05}The rift between rival factions may not close after one talk.{05 05 05}To dissolve factions by persuasion, be ready to persuade them patiently many times.{05 05 05}If you find factions among your vassals, work to dissolve them at once... Otherwise...{05 05 05}Discontent builds up in a vassal's heart little by little. Hold audiences now and then.{05 05 05}Hold audiences now and then and listen to your vassals; the discontent in their hearts will ease.{05 05 05}Those without discontent will tell you all sorts of things, my lord.{05 05 05}Those healthy in body and without discontent seem to recover vigor quickly!{05 05 05}Those who look healthy but recover vigor poorly are probably harboring discontent.{05 05 05}Those without discontent will gradually grow more loyal to you, my lord.{05 05 05}Those harboring discontent will gradually lose their loyalty to you, my lord.{05 05 05}When factional strife continues, vassals become more discontent than usual.{05 05 05}Those with high discontent may only grumble when they speak with you, my lord, but listening is a lord's duty!{05 05 05}
+MSG-025-123	{#1}Officers have work they like and dislike, depending on their dreams.{05 05 05}Forcing disliked work on them greatly increases their discontent.{05 05 05}
+MSG-025-124	{#1}Those with the talent to aid a king should be given diplomacy and recruitment.{05 05 05}Those with lofty ideals seem very happy to be given envoy or recruitment work.{05 05 05}Those who wish to use their talents are best sent as envoys to other states.{05 05 05}Those who wish to use their talents do well at recruiting others, I think.{05 05 05}Those with the talent to aid a king loathe plots. Give them other work.{05 05 05}Those with lofty ideals see plots as underhanded. Don't assign them.{05 05 05}Those who wish to use their talents tend to be stubborn types. They all dislike plots, it seems.{05 05 05}
+MSG-025-125	{#1}Those aiming for supremacy like military and plot work, I hear.{05 05 05}Those seeking conquest like military and plot work to realize their dream... How alarming.{05 05 05}Those seeking advancement like military work.{05 05 05}Those seeking advancement don't mind plot work if it helps them rise.{05 05 05}Don't give envoy duties to those aiming for supremacy.{05 05 05}Those seeking conquest look down on diplomatic work, I hear.{05 05 05}Those seeking advancement dislike diplomacy... They'd rather shine on the battlefield.{05 05 05}
+MSG-025-126	{#1}Those who wish to hold a region like steady work such as domestic affairs and diplomacy.{05 05 05}Those who value the status quo do well with domestic and envoy work.{05 05 05}Those who put safety first like domestic work, which carries little danger.{05 05 05}Those who put safety first are happy to serve as envoys for friendship with other states.{05 05 05}Those who wish to hold a region generally dislike conflict.{05 05 05}Military affairs and strategy bring great change to a state... They don't suit those who like the status quo.{05 05 05}Don't make those who put safety first prepare for battle, or fight.{05 05 05}
+MSG-025-127	{#1}Those with a chivalrous spirit gladly take on any work, they say...{05 05 05}Did you know, my lord? Those with a chivalrous spirit dislike no work at all.{05 05 05}
+MSG-025-128	{#1}...Those who wish to live in seclusion are happy with no work at all.{05 05 05}Those who wish for seclusion don't want to work at all. What a problem.{05 05 05}

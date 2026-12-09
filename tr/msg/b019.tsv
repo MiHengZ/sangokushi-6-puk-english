@@ -1,0 +1,184 @@
+# block 19: invasions, enemy reports, retreats
+MSG-019-001	{#1}My lord, {02 0B 65}{T} is now under {02 15 66}{T}'s control.{05 05 05}My lord, I must report that {02 0B 65}{T} has been occupied by {02 15 66}{T}'s army.{05 05 05}My lord, {02 15 66}{T}'s army took {02 0B 65}{T} before we could.{05 05 05}My lord, {02 0B 65}{T} has been taken by {02 15 66}{T}'s army.{05 05 05}
+MSG-019-002	{#1}Hmm, {02 0B 65}{T} seems to be under {02 15 66}{T}'s control.{05 05 05}Hmm, it seems {02 15 66}{T} beat us to {02 0B 65}{T}.{05 05 05}What! {02 0B 65}{T} taken by {02 15 66}{T}'s army...{05 05 05}{02 15 66}{T}'s army took {02 0B 65}{T} just ahead of us...{05 05 05}
+MSG-019-003	Continue the attack on {02 0B 65}{T}?{05 05 05}
+MSG-019-004	{#1}My lord, we now advance on {02 0B 65}{T}.{05 05 05}My lord, preparations to attack {02 0B 65}{T} are complete.{05 05 05}My lord, we now begin the attack on {02 0B 65}{T}.{05 05 05}My lord, {02 0B 65}{T} lies just ahead. We attack now.{05 05 05}
+MSG-019-005	{#1}Right! We now attack {02 0B 65}{T}!{05 05 05}Good, preparations to attack {02 0B 65}{T} are complete.{05 05 05}Ready! We now begin the attack on {02 0B 65}{T}!{#2*}{T} lies just ahead. Forward!{05 05 05}
+MSG-019-006	{#1}The enemy doesn't seem to have noticed our movements. Let us take {02 0B 65}{T} in one stroke.{05 05 05}The enemy doesn't seem to have noticed us. Let us push straight to the castle.{05 05 05}The enemy hasn't noticed our movements yet. Let us press on to the castle.{05 05 05}The enemy doesn't know of our movements yet... Let us attack {02 0B 65}{T} at once.{05 05 05}
+MSG-019-007	{#1}The enemy hasn't noticed us... Right! We take {02 0B 65}{T} in one stroke!{05 05 05}Hmm, the enemy doesn't seem to have noticed us... We press on to the castle!{05 05 05}Hmm, we can get close to the castle... Right! We take {02 0B 65}{T} at once!{05 05 05}The enemy doesn't know of our movements yet... We strike for the castle!{05 05 05}
+MSG-019-008	{#1}My lord, {02 0B 65}{T} is already under our control, so we will withdraw.{05 05 05}My lord, {02 0B 65}{T} is currently under our control, so we will pull back.{05 05 05}
+MSG-019-009	{#1}Hmm, {02 0B 65}{T} is already ours. We withdraw.{05 05 05}Hmm, {02 0B 65}{T} is already ours. Right! We withdraw!{05 05 05}
+MSG-019-010	{#1}My lord, {02 0B 65}{T} is now held by our ally {02 15 65}{T}. We have no choice but to withdraw.{05 05 05}My lord, {02 0B 65}{T} is held by our ally {02 15 65}{T}, so we will withdraw.{05 05 05}My lord, {02 0B 65}{T} has become the territory of our ally {02 15 65}{T}. We must withdraw.{05 05 05}My lord, {02 0B 65}{T} now belongs to our ally {02 15 65}{T}... We pull back.{05 05 05}
+MSG-019-011	{#1}What... {02 0B 65}{T} now belongs to our ally {02 15 65}{T}? It can't be helped. We withdraw for now and wait for another chance.{05 05 05}...With {02 0B 65}{T} held by our ally {02 15 65}{T}, we cannot touch it. We pull back for now.{05 05 05}Hmm... {02 0B 65}{T} under {02 15 65}{T}... I cannot attack an ally. We withdraw for now.{05 05 05}Beaten to it by our ally {02 15 65}{T}... We have no choice but to call off the attack on {02 0B 65}{T}.{05 05 05}
+MSG-019-012	{#1}ally{#2}overlord{05 05 05}ally{05 05 05}
+MSG-019-013	{#1}My lord, {02 15 66}{T}'s army has invaded {02 0B 65}{T}.{05 05 05}My lord, I must report that {02 15 66}{T}'s army has invaded {02 0B 65}{T}.{05 05 05}My lord, {02 15 66}{T}'s army is bearing down on {02 0B 65}{T}.{05 05 05}My lord, I must report that {02 15 66}{T}'s army is bearing down on {02 0B 65}{T}.{05 05 05}
+MSG-019-014	{#1}Hmm, so {02 15 66}{T}'s army has invaded {02 0B 65}{T}!{05 05 05}Ugh, {02 15 65}{T}! So you've invaded {02 0B 65}{T}!{#2*}{T}! You dare attack {02 0B 65}{T}!{05 05 05}Curse you, {02 15 65}{T}... You dare attack {02 0B 65}{T}...{05 05 05}
+MSG-019-015	{#1}The enemy corps has %d units, %s troops in all, led by {02 03 65}{T}.{05 05 05}The enemy is led by {02 03 65}{T}, with %d units and %s troops.{05 05 05}We have learned the enemy is led by {02 03 65}{T}, with %d units and %s troops.{05 05 05}
+MSG-019-016	{#1}The enemy: led by {02 03 65}{T}, %d units, %s troops...{05 05 05}The enemy: %d units, %s troops, led by {02 03 65}{T}...{05 05 05}The enemy has %d units and %s troops, led by {02 03 65}{T}...{05 05 05}
+MSG-019-017	{#1}The enemy numbers %s.{05 05 05}The enemy numbers %s. Their units and commander are unknown.{05 05 05}The enemy numbers %s! We know nothing more.{05 05 05}We know the enemy numbers %s.{05 05 05}
+MSG-019-018	{#1}Hmm, so the enemy numbers %s...{05 05 05}The enemy numbers %s... units and commander unknown...{05 05 05}Hmm, the enemy numbers %s... Nothing more is known?{05 05 05}All we know is that the enemy numbers %s...{05 05 05}
+MSG-019-019	{#1}Regrettably we have not determined the enemy's strength.{05 05 05}We still cannot determine the enemy's strength...{05 05 05}The enemy's strength remains unknown.{05 05 05}We still have no grasp of the enemy's strength.{05 05 05}
+MSG-019-020	{#1}Hmm... we still don't know the enemy's strength...{05 05 05}What, we still don't know the enemy's strength...?{05 05 05}What! We don't even know their numbers!{05 05 05}Ugh, how are we to fight without even knowing their numbers...{05 05 05}
+MSG-019-021	{#1}To let the enemy come this close without noticing... I am truly sorry.{05 05 05}The enemy army is right before us. There is no time to prepare to intercept.{05 05 05}To let the enemy advance this far... We can only hole up in the castle.{05 05 05}The enemy is upon us. Now we can only meet them at the castle.{05 05 05}
+MSG-019-022	{#1}To let the enemy come this close without noticing...{05 05 05}The enemy army is right before us. There's no time to prepare to intercept...{05 05 05}To let the enemy advance this far... We can only hole up in the castle.{05 05 05}The enemy is upon us. Now we can only meet them at the castle.{05 05 05}
+MSG-019-023	{#1}Enemy reinforcements: %d units, %s troops, led by {02 03 65}{T}.{05 05 05}Enemy reinforcements: led by {02 03 65}{T}, %d units, %s troops.{05 05 05}We have learned the reinforcements are led by {02 03 65}{T}, with %d units and %s troops.{05 05 05}
+MSG-019-024	{#1}What's more, enemy reinforcements seem to be heading our way.{05 05 05}And that's not all. Enemy reinforcements are heading our way.{05 05 05}What's more, even enemy reinforcements seem to be coming.{05 05 05}We also hear enemy reinforcements are heading our way.{05 05 05}
+MSG-019-025	{#1}Reinforcements led by {02 03 65}{T}, %d units, %s troops...{05 05 05}Reinforcements of %d units, %s troops, led by {02 03 65}{T}...{05 05 05}Reinforcements led by {02 03 65}{T}, with %d units and %s troops.{05 05 05}
+MSG-019-026	{#1}Enemy reinforcements are heading our way as well?!{05 05 05}Enemy reinforcements seem to be heading our way too.{05 05 05}Even enemy reinforcements are coming...{05 05 05}Enemy reinforcements are coming too?{05 05 05}
+MSG-019-027	{#1}The reinforcements number %s.{05 05 05}The reinforcements number %s. Their units and commander are unknown.{05 05 05}The reinforcements number %s! We know nothing more.{05 05 05}We know the reinforcements number %s.{05 05 05}
+MSG-019-028	{#1}Hmm, the reinforcements number %s...{05 05 05}The reinforcements number %s... units and commander unknown...{05 05 05}Hmm, the reinforcements number %s. Nothing more is known...{05 05 05}The reinforcements number %s... Nothing more?{05 05 05}
+MSG-019-029	{#1}Regrettably we have not determined the reinforcements' strength.{05 05 05}We are scouting the reinforcements' strength now. Please wait a little longer.{05 05 05}We have not yet determined the reinforcements' strength.{05 05 05}We still have no grasp of the reinforcements' strength.{05 05 05}
+MSG-019-030	{#1}I see... We don't know the reinforcements' strength...{05 05 05}Hmm... still nothing on the reinforcements' strength?{05 05 05}Ugh... we can't determine the reinforcements' strength...{05 05 05}I see... We haven't managed to learn the reinforcements' strength...{05 05 05}
+MSG-019-031	{02 15 66}{T}'s army has invaded {02 0B 65}{T} in {02 16 66}{T}'s territory.{05 05 05}
+MSG-019-032	{#1}The main force seems to have reached the battlefield. We must hurry too.{05 05 05}The main force seems to have arrived. We must hurry too.{05 05 05}The main force has already reached the battlefield... It would be a disaster to fall behind. Let us hurry.{05 05 05}The main force is already on the battlefield... They must be waiting for us.{05 05 05}
+MSG-019-033	{#1}If the main force has turned back, there's nothing for it... We'll return to {02 0B 65}{T} too.{05 05 05}If the regular army has halted, we have no choice but to withdraw too...{05 05 05}If the main force has withdrawn, it can't be helped... We pull back too.{05 05 05}If the regular army has stopped, we can only follow suit...{05 05 05}
+MSG-019-034	{02 15 66}{T}'s reinforcements also seem to be heading for {02 0B 65}{T} in {02 16 66}{T}'s territory.{05 05 05}
+MSG-019-035	{#1}My lord, {02 0B 65}{T} is now under {02 15 66}{T}'s control.{05 05 05}My lord, {02 15 66}{T}'s army seems to have already occupied {02 0B 65}{T}.{05 05 05}My lord, {02 0B 65}{T} seems to have been taken by {02 15 66}{T}'s army first.{05 05 05}My lord, {02 15 66}{T}'s army seems to have taken {02 0B 65}{T} before we arrived.{05 05 05}
+MSG-019-036	{#1}Hmm... so the rumor that {02 15 66}{T}'s army took {02 0B 65}{T} was true.{#2*}{T} has fallen... beaten to it by {02 15 66}{T}.{05 05 05}What... {02 15 66}{T}'s army took {02 0B 65}{T} before us...{05 05 05}...Beaten by {02 15 66}{T}'s army, who took {02 0B 65}{T}...{05 05 05}
+MSG-019-037	{#1}My lord, {02 0B 65}{T} is currently under no one's control.{05 05 05}My lord, {02 0B 65}{T} currently belongs to no one.{05 05 05}My lord, {02 0B 65}{T} is now ruled by no one.{05 05 05}
+MSG-019-038	{#1}Hmm, {02 0B 65}{T} seems to be under no one's control.{05 05 05}Hmm, {02 0B 65}{T} seems to belong to no one.{#2*}{T} seems to be ruled by no one now.{05 05 05}
+MSG-019-039	{#1}My lord, {02 15 65}{T}'s army seems to have reached the battlefield. We should hurry too.{05 05 05}My lord, {02 15 66}{T}'s army has reached the battlefield. We must not fall behind. Let us hurry.{05 05 05}My lord, {02 15 65}{T}'s army should reach the battlefield soon. Let us hurry.{05 05 05}My lord, {02 15 66}{T}'s main force is already on the battlefield... Let us hurry to join them.{05 05 05}
+MSG-019-040	{#1*}{T}'s army seems to have reached the battlefield... We must hurry too.{#2*}{T}'s army is already on the battlefield... It would be a disaster to fall behind. We must hurry.{#3*}{T}'s army should be reaching the battlefield soon. They must be waiting for us.{#4*}{T}'s army seems to have arrived. We must hurry.{05 05 05}
+MSG-019-041	{#1}So we will return to {02 0C 65}{T} too.{05 05 05}With things as they are, we have no choice but to withdraw.{05 05 05}It can't be helped... We will withdraw too.{05 05 05}Regrettably, with {02 15 66}{T}'s army withdrawn, we can only follow.{05 05 05}
+MSG-019-042	{#1}My lord, {02 15 66}{T}'s army turned back before reaching {02 0B 65}{T}.{05 05 05}My lord, {02 15 65}{T}'s army withdrew with {02 0B 65}{T} right before them.{05 05 05}
+MSG-019-043	{#1}If {02 15 66}{T}'s army has pulled back, there's nothing for it... We return to {02 0C 65}{T}.{05 05 05}Did they lose their nerve before {02 0B 65}{T}? Then we too must withdraw.{05 05 05}Hmm, with {02 15 66}{T}'s army withdrawn, it can't be helped... We return to {02 0C 65}{T}.{05 05 05}Hmm, if {02 15 66}{T}'s army has withdrawn, we can only follow.{05 05 05}
+MSG-019-044	{#1}What?! {02 15 66}{T}'s army turned back before {02 0B 65}{T}?!{05 05 05}What?! {02 15 65}{T}'s army turned back with {02 0B 65}{T} right before them...{05 05 05}
+MSG-019-045	{02 16 66}{T}'s army seems to be heading for {02 0B 65}{T} in a joint attack with {02 15 66}{T}.{05 05 05}
+MSG-019-046	{02 16 66}{T}'s army, attacking jointly with {02 15 66}{T}, has turned back.{05 05 05}
+MSG-019-047	Choose an action for the officers in {02 0B 65}{T}.{05 05 05}
+MSG-019-048	Select the city to retreat to.{05 05 05}
+MSG-019-049	Abandon {02 0B 65}{T} and retreat to {02 0C 65}{T}?{05 05 05}
+MSG-019-050	Set fire to {02 0B 65}{T} and retreat to {02 0C 65}{T}?{05 05 05}
+MSG-019-051	{02 15 66}{T}'s army in {02 0B 65}{T} appears to be in confusion.{05 05 05}
+MSG-019-052	{02 15 66}{T}'s army in {02 0B 65}{T} appears to have come out to intercept.{05 05 05}
+MSG-019-053	{02 15 66}{T}'s army appears to have abandoned {02 0B 65}{T} and retreated.{05 05 05}
+MSG-019-054	{02 15 66}{T}'s army appears to have set fire to {02 0B 65}{T} and retreated.{05 05 05}
+MSG-019-055	{02 15 66}{T}'s army appears to be holding out in {02 0B 65}{T}.{05 05 05}
+MSG-019-056	The people of {02 0B 65}{T} are leaving one after another.{05 05 05}
+MSG-019-057	{02 15 65}{T}'s folly in burning the city has drawn condemnation from all sides.{05 05 05}
+MSG-019-058	{#1}It seems we can retreat safely to {02 0B 65}{T}... Because we knew the enemy's movements in advance.{#2*}{T} can be reached safely... Because we knew the enemy's movements.{05 05 05}We should just make it to {02 0B 65}{T}... A little longer and we couldn't have retreated at all.{05 05 05}That was close... Had we not known the enemy's movements, who knows what would have happened.{05 05 05}
+MSG-019-059	{#1}W-what... The people of {02 0B 65}{T} love you, my lord, and are moving to {02 0C 65}{T}!{05 05 05}Oh! The people of {02 0B 65}{T} are moving to {02 0C 65}{T}! This shows your virtue, my lord.{05 05 05}Th-this is... The people of {02 0B 65}{T} are following us to settle there! They must love you, my lord.{05 05 05}
+MSG-019-060	{#1}W-what... The people of {02 0B 65}{T} are moving to {02 0C 65}{T}! Proof that the people are with us!{05 05 05}Oh! The people of {02 0B 65}{T} are following me to {02 0C 65}{T}! Nothing makes me happier than the people's love.{05 05 05}Th-this... The people of {02 0B 65}{T} are moving to {02 0C 65}{T}... They will come with me...{05 05 05}
+MSG-019-061	{#1}But burning {02 0B 65}{T}... Condemnation from all sides is certain.{05 05 05}But burning {02 0B 65}{T}... It will stain your name, my lord.{05 05 05}But burning {02 0B 65}{T}... Even some of our own men will be ashamed of it.{05 05 05}
+MSG-019-062	{#1*}{T} has been burned. We must accept the condemnation.{#2*}{T} had to be set ablaze; there was no other choice, but...{#3*}{T} was set on fire. I have no excuse, however I am blamed...{05 05 05}
+MSG-019-063	{#1}Ugh... to have no troops at a time like this...{05 05 05}To be attacked just when we have no troops...{05 05 05}What, no troops?! What a disaster!{05 05 05}
+MSG-019-064	{#1}The enemy seems to be coming out to meet us. We will face them near here.{05 05 05}The enemy seems ready to sally forth. We will face them around here.{05 05 05}The enemy is poised to intercept us. Let us crush them in one push.{05 05 05}The enemy seems intent on fighting outside the castle. Let us make camp at once.{05 05 05}
+MSG-019-065	{#1}The enemy means to sally forth. I'll give them credit for spirit.{05 05 05}So they mean to intercept me. Right, make camp!{05 05 05}As expected, the enemy is coming out. We'll face them around here.{05 05 05}The enemy means to fight outside the castle. Ready? We scatter them in one blow!{05 05 05}
+MSG-019-066	{#1}The enemy seems to have abandoned {02 0B 65}{T} and fled.{05 05 05}The enemy seems to have abandoned {02 0B 65}{T} and retreated... They feared our strength.{05 05 05}The enemy seems to have abandoned {02 0B 65}{T}... We've taken it without a fight.{05 05 05}The enemy seems to have abandoned {02 0B 65}{T} and fled. The castle is already empty.{05 05 05}
+MSG-019-067	{#1}The enemy abandoned {02 0B 65}{T} and fled... A victory without losses is best of all.{05 05 05}The enemy abandoned {02 0B 65}{T} and retreated... No one fights a battle he knows he'll lose.{05 05 05}The enemy abandoned {02 0B 65}{T} and retreated... They feared my strength.{05 05 05}The castle is already empty... The enemy has abandoned {02 0B 65}{T} and fled.{05 05 05}
+MSG-019-068	{#1}The enemy set fire to {02 0B 65}{T} and fled!{05 05 05}The enemy burned {02 0B 65}{T} and retreated... Such cruelty cannot be forgiven!{05 05 05}W-what! The enemy set fire to {02 0B 65}{T} and retreated! Desperate or not, we cannot let such an outrage pass!{05 05 05}The enemy set fire to {02 0B 65}{T} and fled in the confusion.{05 05 05}
+MSG-019-069	{#1}The enemy set fire to {02 0B 65}{T} and fled... What folly...{05 05 05}What? They set fire to {02 0B 65}{T} and retreated? To think they'd stoop to such an outrage...{#2*}{T} set ablaze to cover a retreat... How despicable. Don't they see they only disgrace themselves?{05 05 05}Wh... The castle is burning! Setting fire to {02 0B 65}{T} was reckless indeed.{05 05 05}
+MSG-019-070	{#1}The enemy seems unable to mount an organized defense!{05 05 05}The enemy is in confusion... Now is our chance!{05 05 05}The enemy seems to be in confusion. We must not miss this chance!{05 05 05}The enemy seems to lack the strength to resist us!{05 05 05}
+MSG-019-071	{#1}The enemy seems unable to mount an organized defense.{05 05 05}The enemy is in confusion... Now is our chance!{05 05 05}The enemy seems to be in confusion. We must not miss this chance.{05 05 05}The enemy seems to lack the strength to resist me.{05 05 05}
+MSG-019-072	{#1}The enemy means to fight from the castle. Let us take {02 0B 65}{T} in one stroke!{05 05 05}The enemy means to hold out in a siege. Let us settle it at once!{05 05 05}The enemy means to use the castle as a shield. We now storm the enemy castle!{05 05 05}The enemy seems set on a siege. Let us storm in and take {02 0B 65}{T}!{05 05 05}
+MSG-019-073	{#1}The enemy seems to mean to fight from the castle...{05 05 05}The enemy means to hold out in a siege... Right, prepare for the assault!{05 05 05}The enemy means to use the castle as a shield... Right, we storm in at once!{05 05 05}So the enemy chose to hole up... Right, it's a siege! Make ready!{05 05 05}
+MSG-019-074	{#1}What's happening?! The people are leaving {02 0B 65}{T} in droves!{05 05 05}What is this?! The people of {02 0B 65}{T} are leaving one after another!{05 05 05}W-what?! The people of {02 0B 65}{T} are flowing out elsewhere!{05 05 05}
+MSG-019-075	{#1}What is this?! The people of {02 0B 65}{T} are flowing out elsewhere!{05 05 05}Wh-what is this?! The people of {02 0B 65}{T} are leaving one after another!{05 05 05}Wh... the people... the people are leaving {02 0B 65}{T} in droves!{05 05 05}
+MSG-019-076	Watch this battle?{05 05 05}
+MSG-019-077	{02 15 66}{T}'s army has invaded {02 0B 65}{T}.{05 05 05}
+MSG-019-078	{02 15 66}{T}'s reinforcements also seem to be heading for {02 0B 65}{T}.{05 05 05}
+MSG-019-079	{#1}My lord, {02 03 65}{T}, who rules {02 0B 65}{T}, is a vassal of our ally {02 04 65}{T}. We have no choice but to withdraw.{05 05 05}My lord, {02 03 65}{T}, who rules {02 0B 65}{T}, is a vassal of our ally {02 04 65}{T}. Let us withdraw and await another chance.{05 05 05}My lord, {02 03 65}{T}, who rules {02 0B 65}{T}, is a vassal of our ally {02 04 65}{T}. We must call off the attack on {02 0B 65}{T}.{05 05 05}
+MSG-019-080	{#1}Hmm... {02 03 65}{T}, who rules {02 0B 65}{T}, serves our ally {02 04 65}{T}. It can't be helped. We withdraw.{05 05 05}Hmm... {02 03 65}{T}, who rules {02 0B 65}{T}, serves our ally {02 04 65}{T}. We pull back and await another chance.{05 05 05}Hmm... {02 03 65}{T}, who rules {02 0B 65}{T}, serves our ally {02 04 65}{T}. We must call off the attack on {02 0B 65}{T}.{05 05 05}
+MSG-019-081	{02 15 66}{T}'s army has defeated {02 16 66}{T}'s army, which came out of {02 0B 65}{T} to intercept.{05 05 05}
+MSG-019-082	{02 15 66}{T}'s army was defeated by {02 16 66}{T}'s army, which came out of {02 0B 65}{T} to intercept.{05 05 05}
+MSG-019-083	The field battle near {02 0B 65}{T} between {02 15 66}{T} and {02 16 66}{T} ended without a decision.{05 05 05}
+MSG-019-084	{02 15 66}{T}'s army has defeated {02 16 66}{T}'s army, which held out in {02 0B 65}{T}.{05 05 05}
+MSG-019-085	{02 15 66}{T}'s army was defeated by {02 16 66}{T}'s army, which held out in {02 0B 65}{T}.{05 05 05}
+MSG-019-086	The siege of {02 16 66}{T}'s army in {02 0B 65}{T} by {02 15 66}{T} ended without a decision.{05 05 05}
+MSG-019-087	{02 15 66}{T}'s army has occupied {02 0B 65}{T}.{05 05 05}
+MSG-019-088	{02 15 66}{T}'s army has occupied {02 0B 65}{T}, ruled by {02 16 66}{T}.{05 05 05}
+MSG-019-089	{02 15 66}{T}'s army failed to occupy {02 0B 65}{T}.{05 05 05}
+MSG-019-090	{02 15 66}{T}'s army failed to occupy {02 0B 65}{T}, ruled by {02 16 66}{T}.{05 05 05}
+MSG-019-091	{#1*}{T}, {02 15 66}{T}'s army has invaded {02 0B 65}{T}, but there is no officer to command!{#2*}{T}, {02 15 66}{T}'s army is bearing down on {02 0B 65}{T}, but with no officer here, we alone cannot...{#3*}{T}, {02 15 66}{T}'s army has invaded {02 0B 65}{T}. But without an officer...{05 05 05}
+MSG-019-092	{#1}My lord, the enemy seems to have invaded {02 0B 65}{T}. I'll hurry to its aid.{05 05 05}My lord, the enemy seems to have invaded {02 0B 65}{T}. I'll hurry to its aid.{05 05 05}
+MSG-019-093	{#1*}{T} has been invaded by the enemy, it seems. I'll hurry to its aid.{05 05 05}Hmm, the enemy has invaded {02 0B 65}{T}... Right! I hurry to its aid!{05 05 05}
+MSG-019-094	{#1}My lord, {02 15 66}{T}'s army is at {02 0B 65}{T}... but the city has no troops.{05 05 05}
+MSG-019-095	Curse you, {02 15 65}{T}! Attacking {02 0B 65}{T} just when we have no troops!{05 05 05}
+MSG-019-096	Move to %s (coordinates %u,%u)\n(then act according to policy){05 05 05}
+MSG-019-097	Pursue and attack {02 01 65}{T}'s unit\n(after destroying it, act according to policy){05 05 05}
+MSG-019-098	Pursue and charge {02 01 65}{T}'s unit\n(after destroying it, act according to policy){05 05 05}
+MSG-019-099	Pursue {02 01 65}{T}'s unit and challenge it to a duel\n(then act according to policy){05 05 05}
+MSG-019-100	Pursue {02 01 65}{T}'s unit and stop its movement{05 05 05}
+MSG-019-101	Set fire to the designated spot (%s)\n(then act according to policy){05 05 05}
+MSG-019-102	Provoke {02 01 65}{T} and draw his unit out\n(if it fails, act according to policy){05 05 05}
+MSG-019-103	Destroy %s\n(once the gate is destroyed, act according to policy){05 05 05}
+MSG-019-104	Defend %s\n(if the gate is destroyed, act according to policy){05 05 05}
+MSG-019-105	Wait in place until the next order{05 05 05}
+MSG-019-106	Retreat to {02 0B 65}{T} at once{05 05 05}
+MSG-019-107	Retreat into the castle at once{05 05 05}
+MSG-019-108	Act according to policy{05 05 05}
+MSG-019-109	Select the destination for day %d\n\n(showing one day's movement range){05 05 05}
+MSG-019-110	Select the enemy unit to pursue\n\n{05 05 05}
+MSG-019-111	Select the spot to set on fire\n\n{05 05 05}
+MSG-019-112	Select the enemy unit to provoke\n\n(showing provocation range){05 05 05}
+MSG-019-113	Select the gate to destroy\n\n{05 05 05}
+MSG-019-114	Select the gate to defend\n\n{05 05 05}
+MSG-019-115	Waiting here until the next order\n{05 05 05}
+MSG-019-116	Select the destination or retreat point\n(showing one day's movement range){05 05 05}
+MSG-019-117	Acting according to policy\n\n{05 05 05}
+MSG-019-118	Select the unit to turn{05 05 05}
+MSG-019-119	Incite the people of the city{05 05 05}
+MSG-019-120	Select the enemy unit to send a false order to{05 05 05}
+MSG-019-121	Search for traps that have been set{05 05 05}
+MSG-019-122	Storm the castle and seize the government office{05 05 05}
+MSG-019-123	Storm the castle and slay the enemy commander{05 05 05}
+MSG-019-124	Storm the castle and annihilate the enemy units{05 05 05}
+MSG-019-125	Wait in place until the next order{05 05 05}
+MSG-019-126	Wait inside the castle and defend it{05 05 05}
+MSG-019-127	Sally forth and slay the enemy commander{05 05 05}
+MSG-019-128	Sally forth and annihilate the enemy units{05 05 05}
+MSG-019-129	Seize the enemy headquarters{05 05 05}
+MSG-019-130	Slay the enemy commander{05 05 05}
+MSG-019-131	Annihilate the enemy units{05 05 05}
+MSG-019-132	Retreat to {02 0B 65}{T}?{05 05 05}
+MSG-019-133	{#1}Please select a destination.{05 05 05}
+MSG-019-134	Where shall I move?{05 05 05}
+MSG-019-135	{#1}Please select the unit to attack.{05 05 05}
+MSG-019-136	Which unit shall I attack?{05 05 05}
+MSG-019-137	{#1}Please select the unit to charge.{05 05 05}
+MSG-019-138	Which unit shall I charge?{05 05 05}
+MSG-019-139	{#1}Please select the unit to challenge to a duel.{05 05 05}
+MSG-019-140	No one can beat me in a duel!{05 05 05}
+MSG-019-141	Duels are my specialty.{05 05 05}
+MSG-019-142	Which unit shall I challenge to a duel?{05 05 05}
+MSG-019-143	{#1}Please select the unit to hold back.{05 05 05}
+MSG-019-144	Which unit shall I hold back?{05 05 05}
+MSG-019-145	{#1}Please select the spot to set on fire.{05 05 05}
+MSG-019-146	Fire attacks are my specialty.{05 05 05}
+MSG-019-147	Where shall I set the fire?{05 05 05}
+MSG-019-148	{#1}With the rain, a fire attack is less likely to succeed...{05 05 05}
+MSG-019-149	With the rain, a fire attack is less likely to succeed.{05 05 05}
+MSG-019-150	{#1}In a downpour, a fire attack cannot succeed.{05 05 05}
+MSG-019-151	In a downpour, a fire attack cannot succeed.{05 05 05}
+MSG-019-152	{#1}Please select the unit to provoke.{05 05 05}
+MSG-019-153	Which unit shall I provoke?{05 05 05}
+MSG-019-154	{#1}There are no enemy units within provocation range.{05 05 05}
+MSG-019-155	There are no enemy units within provocation range.{05 05 05}
+MSG-019-156	{#1}Please select the gate to destroy.{05 05 05}
+MSG-019-157	Which gate shall I destroy?{05 05 05}
+MSG-019-158	{#1}Please select the gate to defend.{05 05 05}
+MSG-019-159	Which gate shall I defend?{05 05 05}
+MSG-019-160	{#1}I will wait here and watch the enemy's moves.{05 05 05}
+MSG-019-161	I will wait here and watch the enemy's moves.{05 05 05}
+MSG-019-162	{#1}Please select where to retreat.{05 05 05}
+MSG-019-163	Where shall I retreat?{05 05 05}
+MSG-019-164	{#1}I will act according to policy.{05 05 05}
+MSG-019-165	I will act according to policy.{05 05 05}
+MSG-019-166	Which unit shall we turn?{05 05 05}
+MSG-019-167	I will incite the people of the city.{05 05 05}
+MSG-019-168	Which unit shall we send a false order to?{05 05 05}
+MSG-019-169	I will search for traps that have been set.{05 05 05}
+MSG-019-170	I will assist the corps commander.{05 05 05}
+MSG-019-171	{#1}The enemy is a tribal officer. He won't accept a duel.{05 05 05}
+MSG-019-172	The enemy is a tribal officer. He won't accept a duel.{05 05 05}
+MSG-019-173	You cannot give orders to {02 01 65}{T}'s unit.{05 05 05}
+MSG-019-174	Let us send a messenger to {02 02 65}{T} and tell him to defect.{05 05 05}
+MSG-019-175	{#1*}{T} is inside the castle, so it will be very hard, but I'll try.{05 05 05}
+MSG-019-176	{#1}From inside the castle, I'm not sure... if only our agent can slip into {02 02 65}{T}'s unit...{05 05 05}We're inside the castle and the enemy is outside. Whether our agent can slip into {02 02 65}{T}'s unit...{05 05 05}
+MSG-019-177	{#1*}{T}: let us send a false order and throw them into confusion.{05 05 05}
+MSG-019-178	Confusing {02 02 65}{T} will be easy. Leave it to me.{05 05 05}
+MSG-019-179	I will surely throw {02 02 65}{T} into confusion.{05 05 05}
+MSG-019-180	I don't think I can confuse {02 02 65}{T}...{05 05 05}
+MSG-019-181	I doubt a man like {02 02 65}{T} will fall for a trick so easily...{05 05 05}
+MSG-019-182	{#1*}{T}'s unit is a bit far, but I'll try somehow.{05 05 05}
+MSG-019-183	{#1*}{T}'s unit is quite far. Whether our agent can slip in...{05 05 05}

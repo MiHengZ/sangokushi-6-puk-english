@@ -1,0 +1,2003 @@
+﻿key,japanese,english
+MENU-123-0,ﾌｧｲﾙ(&F),&File
+MENU-123-0.0,ﾛｰﾄﾞ(&L)...,&Load...
+MENU-123-0.1,ｾｰﾌﾞ(&S)...,&Save...
+MENU-123-0.3,環境設定(&E)...,&Options...
+MENU-123-0.4,機能(&K),Contro&l
+MENU-123-0.4.0,初期設定に戻る(&S)...,Re&store Defaults...
+MENU-123-0.4.1,ｺﾝﾋﾟｭｰﾀに任せる(&C)...,Let &Computer Play...
+MENU-123-0.4.2,全員ｺﾝﾋﾟｭｰﾀに任せる(&A)...,&All Computer...
+MENU-123-0.6,終了(&X)...,E&xit...
+MENU-123-1,編集(&E),&Edit
+MENU-123-1.0,群雄エディタ(&K)...,&Ruler Editor...
+MENU-123-1.1,都市エディタ(&T)...,&City Editor...
+MENU-123-1.2,武将エディタ(&B)...,&Officer Editor...
+MENU-123-2,情報(&I),&Info
+MENU-123-2.0,群雄情報(&K)...,&Rulers...
+MENU-123-2.1,都市情報(&T)...,&Cities...
+MENU-123-2.2,武将情報(&B)...,&Officers...
+MENU-123-2.3,官爵情報(&R)...,&Titles...
+MENU-123-2.4,将軍情報(&S)...,&Generals...
+MENU-123-2.5,軍団情報(&G)...,C&orps...
+MENU-123-2.6,勢力地図(&M)...,Power &Map...
+MENU-123-2.7,古戦場(&O),Old &Battlefields
+MENU-123-2.7.0,夷陵(&A)...,&A Yiling...
+MENU-123-2.7.1,易京(&B)...,&B Yijing...
+MENU-123-2.7.2,界橋(&C)...,&C Jieqiao...
+MENU-123-2.7.3,街亭(&D)...,&D Jieting...
+MENU-123-2.7.4,合肥(&E)...,&E Hefei...
+MENU-123-2.7.5,函谷関(&F)...,&F Hangu Pass...
+MENU-123-2.7.6,官渡(&G)...,&G Guandu...
+MENU-123-2.7.7,祁山(&H)...,&H Qishan...
+MENU-123-2.7.8,剣閣(&I),&I Jiange
+MENU-123-2.7.9,壺関(&J)...,&J Hu Pass...
+MENU-123-2.7.10,五丈原(&K)...,&K Wuzhang Plains...
+MENU-123-2.7.11,虎牢関(&L)...,&L Hulao Gate...
+MENU-123-2.7.12,濡須口(&M)...,&M Ruxu...
+MENU-123-2.7.13,西塞山(&N)...,&N Xisai Mountain...
+MENU-123-2.7.14,赤壁(&O)...,&O Chibi...
+MENU-123-2.7.15,定陶(&P)...,&P Dingtao...
+MENU-123-2.7.16,狄道(&Q)...,&Q Didao...
+MENU-123-2.7.17,潼関(&R)...,&R Tong Pass...
+MENU-123-2.7.18,当陽(&S)...,&S Dangyang...
+MENU-123-2.7.19,白馬(&T)...,&T Baima...
+MENU-123-2.7.20,博望坡(&U)...,&U Bowang...
+MENU-123-2.7.21,白狼山(&V)...,&V White Wolf Mountain...
+MENU-123-2.7.22,武関(&W)...,&W Wu Pass...
+MENU-123-2.7.23,綿竹関(&X)...,&X Mianzhu Pass...
+MENU-123-2.7.24,斜谷(&Y)...,&Y Xie Valley...
+MENU-123-2.7.25,陽平関(&Z)...,&Z Yangping Pass...
+MENU-123-3,ｺﾏﾝﾄﾞ(&C),&Command
+MENU-123-3.0,内政(&N)...,Do&mestic...
+MENU-123-3.1,軍事(&G),M&ilitary
+MENU-123-3.1.0,出陣(&S)...,&Sortie...
+MENU-123-3.1.1,増援(&Z)...,&Reinforce...
+MENU-123-3.1.2,徴兵(&T)...,&Draft...
+MENU-123-3.1.3,略奪(&R)...,&Plunder...
+MENU-123-3.1.4,罠(&W)...,&Traps...
+MENU-123-3.2,移動(&I),&Move
+MENU-123-3.2.0,将兵(&S)...,&Troops...
+MENU-123-3.2.1,武将(&B)...,&Officers...
+MENU-123-3.3,外交(&O),&Diplomacy
+MENU-123-3.3.0,同盟(&D)...,&Alliance...
+MENU-123-3.3.1,共同(&T)...,&Joint Attack...
+MENU-123-3.3.2,進物(&S)...,&Gift...
+MENU-123-3.3.3,勧告(&K)...,&Demand Surrender...
+MENU-123-3.3.4,捕虜(&H)...,&Captives...
+MENU-123-3.3.5,破棄(&Y)...,&Break Alliance...
+MENU-123-3.4,人事(&J),&Personnel
+MENU-123-3.4.0,捜索(&S)...,&Search...
+MENU-123-3.4.1,登用(&T)...,&Recruit...
+MENU-123-3.4.2,ｱｲﾃﾑ(&I)...,&Items...
+MENU-123-3.5,任免(&M),&Appoint
+MENU-123-3.5.0,軍師(&G)...,&Strategist...
+MENU-123-3.5.1,太守(&H)...,&Prefect...
+MENU-123-3.5.2,将軍(&S)...,&General...
+MENU-123-3.5.3,諜報(&T)...,&Espionage...
+MENU-123-3.5.4,解雇(&K)...,&Dismiss...
+MENU-123-3.6,計略(&K),&Schemes
+MENU-123-3.6.0,作敵(&T)...,&Sow Discord...
+MENU-123-3.6.1,駆虎(&K)...,&Rival Tigers...
+MENU-123-3.6.2,扇動(&S)...,&Incite...
+MENU-123-3.6.3,流言(&R)...,&Rumor...
+MENU-123-3.6.4,埋伏(&M)...,&Infiltrate...
+MENU-123-3.7,特別(&T),S&pecial
+MENU-123-3.7.0,取引(&T)...,&Trade...
+MENU-123-3.7.1,会見(A)...,&Meeting...
+MENU-123-3.7.2,官爵(&K)...,&Title...
+MENU-123-3.7.3,謁見(&E)...,&Audience...
+MENU-123-3.7.4,移転(&I)...,&Relocate Base...
+MENU-123-3.8,休養(&Q),&Rest
+MENU-123-4,三國私史(&R),&Records
+MENU-123-4.0,群雄年表(&N)...,Ruler &Chronology...
+MENU-123-4.1,傑士回顧録(&R)...,&Heroes' Memoirs...
+MENU-123-5,表示(&V),&View
+MENU-123-5.0,属領(&Z),&Territories
+MENU-123-5.1,本拠(&H),&Base
+MENU-123-5.3,地図切替(&T),&Toggle Map
+MENU-123-6,ﾍﾙﾌﾟ(&H),&Help
+MENU-123-6.0,ﾊﾞｰｼﾞｮﾝ情報(&A)...,&About...
+MENU-166-0,ﾌｧｲﾙ(&F),&File
+MENU-166-0.0,環境設定(&E)...,&Options...
+MENU-166-0.2,終了(&X)...,E&xit...
+MENU-166-1,表示(&V),&View
+MENU-166-1.0,HEX戦部隊情報(&B)...,Battle &Units...
+MENU-166-1.1,HEX戦地形情報(&T)...,Battle &Terrain...
+MENU-166-2,ﾍﾙﾌﾟ(&H),&Help
+MENU-166-2.0,ﾊﾞｰｼﾞｮﾝ情報(&A)...,&About...
+MENU-274-0,メイン,Main
+MENU-274-0.0,メイン情報,Main Info
+MENU-274-0.0.0,コマンド,Command
+MENU-274-0.0.0.0,内政,Domestic
+MENU-274-0.0.0.1,軍事,Military
+MENU-274-0.0.0.2,移動,Move
+MENU-274-0.0.0.3,外交,Diplomacy
+MENU-274-0.0.0.4,人事,Personnel
+MENU-274-0.0.0.5,計略,Schemes
+MENU-274-0.0.0.6,群雄,Ruler
+MENU-274-0.0.0.7,休養,Rest
+MENU-274-0.0.0.8,全武将,All Officers
+MENU-274-0.0.0.9,都市武将,City Officers
+MENU-274-0.0.1,群雄名,Ruler
+MENU-274-0.0.2,本拠名,Base
+MENU-274-0.0.3,人徳,Virtue
+MENU-274-0.0.4,軍師,Strategist
+MENU-274-0.0.5,情報,Info
+MENU-274-0.0.6,金,Gold
+MENU-274-0.0.7,米,Food
+MENU-274-0.0.8,総兵士数,Total Troops
+MENU-274-0.0.9,人口,Population
+MENU-274-0.0.10,開発,Farming
+MENU-274-0.0.11,最大開発力,Max Farming
+MENU-274-0.0.12,商業,Commerce
+MENU-274-0.0.13,最大商業力,Max Commerce
+MENU-274-0.0.14,治安,Order
+MENU-274-0.0.15,行動可能武将,Ready Officers
+MENU-274-0.0.16,所在武将数,Officers Present
+MENU-274-0.0.17,在野,Free Officers
+MENU-274-0.0.18,歩兵,Infantry
+MENU-274-0.0.19,騎兵,Cavalry
+MENU-274-0.0.20,山岳,Mountain
+MENU-274-0.0.21,水軍兵,Navy
+MENU-274-0.0.22,蛮族兵,Tribal Troops
+MENU-274-0.0.23,鉄騎兵,Armored Cavalry
+MENU-274-0.0.24,山越兵,Shanyue Troops
+MENU-274-0.0.25,都市総兵士数,City Troops
+MENU-274-0.0.26,君主総兵士数,Ruler Troops
+MENU-274-0.0.27,武将行動済み,Officer Done
+MENU-274-0.0.28,太守　太守武将,Prefect
+MENU-274-0.1,罠ｺﾏﾝﾄﾞ,Trap Command
+MENU-274-0.1.0,都市選択,Select City
+MENU-274-0.1.1,都市名,City
+MENU-274-0.1.2,実行武将,Officer
+MENU-274-0.1.3,武将名,Officer
+MENU-274-0.1.4,費用,Cost
+MENU-274-0.1.5,費用金額,Cost (Gold)
+MENU-274-0.1.6,説明文,Description
+MENU-274-0.1.7,種類,Type
+MENU-274-0.1.8,火計,Fire Attack
+MENU-274-0.1.9,火計数,Fire Attacks
+MENU-274-0.1.10,水計,Flood Attack
+MENU-274-0.1.11,水計数,Flood Attacks
+MENU-274-0.1.12,落石,Rockslide
+MENU-274-0.1.13,落石数,Rockslides
+MENU-274-0.1.14,落穴,Pitfall
+MENU-274-0.1.15,落穴数,Pitfalls
+MENU-274-0.1.16,伏兵,Ambush
+MENU-274-0.1.17,伏兵数,Ambushes
+MENU-274-0.1.18,決定,OK
+MENU-274-0.1.19,更新,Update
+MENU-274-0.1.20,中止,Cancel
+MENU-274-0.1.21,ﾍﾙﾌﾟ,Help
+MENU-274-0.1.22,都市名,City
+MENU-274-0.2,ｸﾘｱ条件,Victory Conditions
+MENU-274-1,HEX戦,Battle
+MENU-274-1.0,新HEX戦ｺﾏﾝﾄﾞ,Battle Commands
+MENU-274-1.0.0,移動ﾎﾞﾀﾝ,Move Button
+MENU-274-1.0.1,追撃ﾎﾞﾀﾝ,Pursue Button
+MENU-274-1.0.2,計略ﾎﾞﾀﾝ,Scheme Button
+MENU-274-1.0.3,城門ﾎﾞﾀﾝ,Gate Button
+MENU-274-1.0.4,待機ﾎﾞﾀﾝ,Wait Button
+MENU-274-1.0.5,退却ﾎﾞﾀﾝ,Retreat Button
+MENU-274-1.0.6,方針ﾎﾞﾀﾝ,Policy Button
+MENU-274-1.0.7,参軍ﾎﾞﾀﾝ,Staff Button
+MENU-274-1.0.9,行軍方法,March Mode
+MENU-274-1.0.9.0,通常,Normal
+MENU-274-1.0.9.1,突撃,Charge
+MENU-274-1.0.9.2,臨戦,Alert
+MENU-274-1.0.10,矢の種類,Arrow Type
+MENU-274-1.0.10.0,普通,Normal
+MENU-274-1.0.10.1,火矢,Fire Arrows
+MENU-274-1.0.10.2,狙撃,Snipe
+MENU-274-1.0.12,決定,OK
+MENU-274-1.0.13,中止,Cancel
+MENU-274-1.1,可否入力,Confirm Input
+MENU-274-1.1.0,入力終了,Done
+MENU-274-1.1.1,キャンセル,Cancel
+MENU-275-0,ﾌｧｲﾙ(&F),&File
+MENU-275-0.0,ﾛｰﾄﾞ(&L)...,&Load...
+MENU-275-0.1,ｾｰﾌﾞ(&S)...,&Save...
+MENU-275-0.3,環境設定(&E)...,&Options...
+MENU-275-0.4,機能(&K),Contro&l
+MENU-275-0.4.0,初期設定に戻る(&S)...,Re&store Defaults...
+MENU-275-0.4.1,ｺﾝﾋﾟｭｰﾀに任せる(&C)...,Let &Computer Play...
+MENU-275-0.4.2,全員ｺﾝﾋﾟｭｰﾀに任せる(&A)...,&All Computer...
+MENU-275-0.4.3,ﾕｰｻﾞｰ割り込み(&U)...,Player &Interrupt...
+MENU-275-0.6,終了(&X)...,E&xit...
+MENU-275-1,編集(&E),&Edit
+MENU-275-1.0,群雄エディタ(&K)...,&Ruler Editor...
+MENU-275-1.1,都市エディタ(&T)...,&City Editor...
+MENU-275-1.2,武将エディタ(&B)...,&Officer Editor...
+MENU-275-1.4,戦術シミュレーション軍団エディタ(&G)...,&Tactical Simulation Corps Editor...
+MENU-275-2,情報(&I),&Info
+MENU-275-2.0,群雄情報(&K)...,&Rulers...
+MENU-275-2.1,都市情報(&T)...,&Cities...
+MENU-275-2.2,武将情報(&B)...,&Officers...
+MENU-275-2.3,官爵情報(&R)...,&Titles...
+MENU-275-2.4,将軍情報(&S)...,&Generals...
+MENU-275-2.5,軍団情報(&G)...,C&orps...
+MENU-275-2.6,勢力地図(&M)...,Power &Map...
+MENU-275-2.7,古戦場(&O),Old &Battlefields
+MENU-275-2.7.0,夷陵(&A)...,&A Yiling...
+MENU-275-2.7.1,易京(&B)...,&B Yijing...
+MENU-275-2.7.2,界橋(&C)...,&C Jieqiao...
+MENU-275-2.7.3,街亭(&D)...,&D Jieting...
+MENU-275-2.7.4,合肥(&E)...,&E Hefei...
+MENU-275-2.7.5,函谷関(&F)...,&F Hangu Pass...
+MENU-275-2.7.6,官渡(&G)...,&G Guandu...
+MENU-275-2.7.7,祁山(&H)...,&H Qishan...
+MENU-275-2.7.8,剣閣(&I),&I Jiange
+MENU-275-2.7.9,壺関(&J)...,&J Hu Pass...
+MENU-275-2.7.10,五丈原(&K)...,&K Wuzhang Plains...
+MENU-275-2.7.11,虎牢関(&L)...,&L Hulao Gate...
+MENU-275-2.7.12,濡須口(&M)...,&M Ruxu...
+MENU-275-2.7.13,西塞山(&N)...,&N Xisai Mountain...
+MENU-275-2.7.14,赤壁(&O)...,&O Chibi...
+MENU-275-2.7.15,定陶(&P)...,&P Dingtao...
+MENU-275-2.7.16,狄道(&Q)...,&Q Didao...
+MENU-275-2.7.17,潼関(&R)...,&R Tong Pass...
+MENU-275-2.7.18,当陽(&S)...,&S Dangyang...
+MENU-275-2.7.19,白馬(&T)...,&T Baima...
+MENU-275-2.7.20,博望坡(&U)...,&U Bowang...
+MENU-275-2.7.21,白狼山(&V)...,&V White Wolf Mountain...
+MENU-275-2.7.22,武関(&W)...,&W Wu Pass...
+MENU-275-2.7.23,綿竹関(&X)...,&X Mianzhu Pass...
+MENU-275-2.7.24,斜谷(&Y)...,&Y Xie Valley...
+MENU-275-2.7.25,陽平関(&Z)...,&Z Yangping Pass...
+MENU-275-2.9,ｱｲﾃﾑ情報（&I）...,&Items...
+MENU-275-3,ｺﾏﾝﾄﾞ(&C),&Command
+MENU-275-3.0,内政(&N)...,Do&mestic...
+MENU-275-3.1,軍事(&G),M&ilitary
+MENU-275-3.1.0,出陣(&S)...,&Sortie...
+MENU-275-3.1.1,増援(&Z)...,&Reinforce...
+MENU-275-3.1.2,徴兵(&T)...,&Draft...
+MENU-275-3.1.3,略奪(&R)...,&Plunder...
+MENU-275-3.1.4,罠(&W)...,&Traps...
+MENU-275-3.2,移動(&I),&Move
+MENU-275-3.2.0,将兵(&S)...,&Troops...
+MENU-275-3.2.1,武将(&B)...,&Officers...
+MENU-275-3.3,外交(&O),&Diplomacy
+MENU-275-3.3.0,同盟(&D)...,&Alliance...
+MENU-275-3.3.1,共同(&T)...,&Joint Attack...
+MENU-275-3.3.2,進物(&S)...,&Gift...
+MENU-275-3.3.3,勧告(&K)...,&Demand Surrender...
+MENU-275-3.3.4,捕虜(&H)...,&Captives...
+MENU-275-3.3.5,破棄(&Y)...,&Break Alliance...
+MENU-275-3.4,人事(&J),&Personnel
+MENU-275-3.4.0,捜索(&S)...,&Search...
+MENU-275-3.4.1,登用(&T)...,&Recruit...
+MENU-275-3.4.2,ｱｲﾃﾑ(&I)...,&Items...
+MENU-275-3.5,任免(&M),&Appoint
+MENU-275-3.5.0,軍師(&G)...,&Strategist...
+MENU-275-3.5.1,太守(&H)...,&Prefect...
+MENU-275-3.5.2,将軍(&S)...,&General...
+MENU-275-3.5.3,諜報(&T)...,&Espionage...
+MENU-275-3.5.4,解雇(&K)...,&Dismiss...
+MENU-275-3.6,計略(&K),&Schemes
+MENU-275-3.6.0,作敵(&T)...,&Sow Discord...
+MENU-275-3.6.1,駆虎(&K)...,&Rival Tigers...
+MENU-275-3.6.2,扇動(&S)...,&Incite...
+MENU-275-3.6.3,流言(&R)...,&Rumor...
+MENU-275-3.6.4,埋伏(&M)...,&Infiltrate...
+MENU-275-3.7,特別(&T),S&pecial
+MENU-275-3.7.0,取引(&T)...,&Trade...
+MENU-275-3.7.1,会見(&A)...,&Meeting...
+MENU-275-3.7.2,官爵(&K)...,&Title...
+MENU-275-3.7.3,謁見(&E)...,&Audience...
+MENU-275-3.7.4,移転(&I)...,&Relocate Base...
+MENU-275-3.8,休養(&Q),&Rest
+MENU-275-4,三國私史(&R),&Records
+MENU-275-4.0,群雄年表(&N)...,Ruler &Chronology...
+MENU-275-4.1,傑士回顧録(&R)...,&Heroes' Memoirs...
+MENU-275-5,表示(&V),&View
+MENU-275-5.0,属領(&Z),&Territories
+MENU-275-5.1,本拠(&H),&Base
+MENU-275-5.3,地図切替(&T),&Toggle Map
+MENU-275-6,ﾍﾙﾌﾟ(&H),&Help
+MENU-275-6.0,ﾊﾞｰｼﾞｮﾝ情報 (&A)...,&About...
+MENU-275-7.0,武将パラメータデバック,Officer Parameter Debug
+MENU-275-7.0.0,不満度,Discontent
+MENU-275-7.0.1,忠誠度,Loyalty
+MENU-275-7.0.2,殺す,Kill
+MENU-275-7.0.3,行動可能,Ready
+MENU-275-7.0.4,その他１,Other 1
+MENU-275-7.0.5,その他２,Other 2
+MENU-275-7.2,一騎討ち,Duel
+MENU-275-7.4,ﾃｽﾄ ☆ 一騎討ちｱﾆﾒｰｼｮﾝ,Test - Duel Animation
+MENU-275-7.5,ﾃｽﾄ ☆ ﾌﾟﾚｴﾝﾃﾞｨﾝｸﾞ・ｱﾆﾒ‐ｼｮﾝ,Test - Pre-Ending Animation
+MENU-275-7.6,ﾃｽﾄ ☆ 数値入力ｺﾝﾄﾛｰﾙ,Test - Number Input Control
+MENU-275-7.7,ﾃｽﾄ ☆ CStretchDIB,Test - CStretchDIB
+MENU-275-7.8,ﾃｽﾄ,Test
+MENU-275-7.8.0,ﾒｯｾｰｼﾞﾃｽﾄ,Message Test
+MENU-275-7.8.1,武将年表追加（固定）,Add Officer Chronology (Fixed)
+MENU-275-7.8.2,武将年表追加（破棄可能）,Add Officer Chronology (Removable)
+MENU-275-7.8.3,武将の顔ＣＧをみる,View Officer Portraits
+MENU-275-7.10,武将の顔ＣＧをみる,View Officer Portraits
+MENU-275-7.12,シナリオコンバータ,Scenario Converter
+MENU-275-7.14,マップ切り替え,Switch Map
+MENU-275-7.15,橋切り替え,Switch Bridge
+MENU-275-7.16,罠アニメ,Trap Animation
+MENU-275-7.16.0,火計,Fire Attack
+MENU-275-7.16.1,水計,Flood Attack
+MENU-275-7.16.2,落石,Rockslide
+MENU-275-7.16.3,落穴,Pitfall
+MENU-275-7.16.4,伏兵,Ambush
+MENU-275-7.17,捕虜ﾀﾞｲｱﾛｸﾞﾃｽﾄ,Captive Dialog Test
+MENU-275-7.18,補給線,Supply Lines
+MENU-275-7.20,イベントアニメ,Event Animation
+MENU-275-7.21,テスト,Test
+MENU-275-8.0,都市武将情報,City Officers
+MENU-275-8.1,メッセージテスト,Message Test
+MENU-275-8.3,初期設定に戻る,Restore Defaults
+MENU-275-8.4,コンピュータに任す,Let Computer Play
+MENU-275-8.5,全員コンピュータに任す,All Computer
+MENU-275-8.6,ﾕｰｻﾞｰ割り込み(&U),Player &Interrupt
+MENU-275-8.8,デバックモード1,Debug Mode 1
+MENU-275-8.9,デバックモード2,Debug Mode 2
+MENU-275-8.10,デバックモード3,Debug Mode 3
+MENU-275-8.11,デバックモード4,Debug Mode 4
+MENU-275-8.12,デバックモード5,Debug Mode 5
+MENU-275-8.13,デバックモード6,Debug Mode 6
+MENU-275-8.14,デバックモード7,Debug Mode 7
+MENU-275-8.15,デバックモード8,Debug Mode 8
+MENU-275-8.16,デバックモード9,Debug Mode 9
+MENU-275-8.17,デバックモード１0,Debug Mode 10
+DLG-121-T,ﾊﾞｰｼﾞｮﾝ情報,About
+DLG-121-01,三國志Ⅵ パワーアップキット,Romance of the Three Kingdoms VI Power Up Kit
+DLG-121-03,確認,OK
+DLG-121-04,Ｖｅｒｓｉｏｎ　１．０,Version 1.0
+DLG-127-01,ｷｬﾝｾﾙ,Cancel
+DLG-128-T,徴兵　(消費気力30),Draft  (Vigor 30)
+DLG-128-00,実行武将(&B)...,Officer (&B)...
+DLG-128-03,決定,OK
+DLG-128-04,中止,Cancel
+DLG-128-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-128-06,兵数,Troops
+DLG-128-07,金,Gold
+DLG-128-08,兵糧,Food
+DLG-128-11,情報,Info
+DLG-128-19,兵科,Type
+DLG-128-20,都市,City
+DLG-129-T,シナリオ作成,Create Scenario
+DLG-129-00,ｼﾅﾘｵ1,Scenario 1
+DLG-129-02,ｼﾅﾘｵ２,Scenario 2
+DLG-129-03,ｼﾅﾘｵ３,Scenario 3
+DLG-129-04,ｼﾅﾘｵ４,Scenario 4
+DLG-129-05,ｼﾅﾘｵ５,Scenario 5
+DLG-129-06,ｼﾅﾘｵ６,Scenario 6
+DLG-129-07,ｼﾅﾘｵ7,Scenario 7
+DLG-129-09,ｼｮｰﾄｼﾅﾘｵ1,Short Scenario 1
+DLG-129-10,ｼｮｰﾄｼﾅﾘｵ2,Short Scenario 2
+DLG-129-11,ｼｮｰﾄｼﾅﾘｵ3,Short Scenario 3
+DLG-129-12,ｼｮｰﾄｼﾅﾘｵ4,Short Scenario 4
+DLG-129-13,ｼｮｰﾄｼﾅﾘｵ5,Short Scenario 5
+DLG-129-14,ｼｮｰﾄｼﾅﾘｵ6,Short Scenario 6
+DLG-129-15,ｼｮｰﾄｼﾅﾘｵ7,Short Scenario 7
+DLG-129-16,一騎討ちｼﾅﾘｵ,Duel Scenario
+DLG-129-17,ｼﾅﾘｵ8,Scenario 8
+DLG-129-18,ｼﾅﾘｵ9,Scenario 9
+DLG-129-19,ｼﾅﾘｵ10,Scenario 10
+DLG-129-20,ｼｮｰﾄｼﾅﾘｵ8,Short Scenario 8
+DLG-129-21,ｼｮｰﾄｼﾅﾘｵ9,Short Scenario 9
+DLG-129-22,ｼｮｰﾄｼﾅﾘｵ10,Short Scenario 10
+DLG-129-23,ｼｮｰﾄｼﾅﾘｵ11,Short Scenario 11
+DLG-129-24,ｼｮｰﾄｼﾅﾘｵ12,Short Scenario 12
+DLG-130-T,一騎討ち作戦指定,Duel Tactics
+DLG-130-00,方針/使用可能作戦数,Policy / Usable Tactics
+DLG-130-01,捨て身で突進,All-out charge
+DLG-130-02,強気に攻撃,Attack boldly
+DLG-130-03,絶対生け捕る　　３,Capture at all costs   3
+DLG-130-04,護身を重視,Play it safe
+DLG-130-05,作戦,Tactics
+DLG-130-17,決定,OK
+DLG-130-18,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-130-19,武将情報,Officer Info
+DLG-130-27,武力,WAR
+DLG-130-28,体力,Stamina
+DLG-130-29,所属,Force
+DLG-130-30,健康,Health
+DLG-130-31,ｱｲﾃﾑ,Items
+DLG-130-39,５,5
+DLG-130-40,４,4
+DLG-130-41,３,3
+DLG-130-42,２,2
+DLG-130-44,壱,I
+DLG-130-45,弐,II
+DLG-130-46,参,III
+DLG-130-47,肆,IV
+DLG-130-48,伍,V
+DLG-130-54,敵将所持作戦,Enemy Tactics
+DLG-131-T,機能ﾃｽﾄ ﾀﾞｲｱﾛｸﾞ,Function Test Dialog
+DLG-131-00,閉じる,Close
+DLG-131-01,吹き出しDLG,Balloon DLG
+DLG-131-03,一騎討ち Wnd,Duel Wnd
+DLG-132-T,内政　(消費気力20),Domestic  (Vigor 20)
+DLG-132-00,武将選択(&D)...,Select Officer (&D)...
+DLG-132-02,武将選択(&S)...,Select Officer (&S)...
+DLG-132-04,武将選択(&C)...,Select Officer (&C)...
+DLG-132-06,決定,OK
+DLG-132-07,中止,Cancel
+DLG-132-08,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-132-12,開発,Farming
+DLG-132-13,／,/
+DLG-132-17,商業,Commerce
+DLG-132-18,／,/
+DLG-132-22,治安,Order
+DLG-132-23,／,/
+DLG-132-25,商業担当官,Commerce Officer
+DLG-132-26,治安担当官,Order Officer
+DLG-132-27,開発担当官,Farming Officer
+DLG-132-28,都市,City
+DLG-135-T,移動－移動(消費気力25),Move  (Vigor 25)
+DLG-135-00,歩兵,Infantry
+DLG-135-01,騎兵,Cavalry
+DLG-135-02,山岳兵,Mountain Troops
+DLG-135-03,水軍兵,Navy
+DLG-135-04,蛮族兵,Tribal Troops
+DLG-135-05,鉄騎兵,Armored Cavalry
+DLG-135-06,山越兵,Shanyue Troops
+DLG-135-07,能力,Abilities
+DLG-135-08,作戦１,Tactics 1
+DLG-135-09,作戦２,Tactics 2
+DLG-135-10,その他,Other
+DLG-135-26,決定,OK
+DLG-135-27,中止,Cancel
+DLG-135-28,都市,City
+DLG-135-30,移動先,Destination
+DLG-135-32,都市,City
+DLG-135-33,移動元,Origin
+DLG-135-34,兵士,Troops
+DLG-135-37,全選択,Select All
+DLG-135-44,歩兵,Infantry
+DLG-135-45,騎兵,Cavalry
+DLG-135-46,山岳兵,Mountain Troops
+DLG-135-47,水軍兵,Navy
+DLG-135-48,蛮族兵,Tribal Troops
+DLG-135-49,鉄騎兵,Armored Cavalry
+DLG-135-50,山越兵,Shanyue Troops
+DLG-135-58,残り兵数,Remaining
+DLG-135-59,移動兵数,Moving
+DLG-135-60,更新,Update
+DLG-135-61,ﾍﾙﾌﾟ,Help
+DLG-135-62,全撤回,Clear All
+DLG-136-00,決定,OK
+DLG-136-01,中止,Cancel
+DLG-136-04,選,Sel
+DLG-136-05,消,Clr
+DLG-140-T,将兵　(消費気力25),Troops  (Vigor 25)
+DLG-140-00,移動先(&T)...,Destination (&T)...
+DLG-140-01,武将(&B)...,Officers (&B)...
+DLG-140-10,決定,OK
+DLG-140-11,中止,Cancel
+DLG-140-12,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-140-14,移動武将,Officers Moving
+DLG-140-15,移動兵士,Troops Moving
+DLG-140-17,歩兵,Infantry
+DLG-140-18,騎兵,Cavalry
+DLG-140-19,山岳兵,Mountain Troops
+DLG-140-20,水軍兵,Navy
+DLG-140-21,蛮族兵,Tribal Troops
+DLG-140-22,鉄騎兵,Armored Cavalry
+DLG-140-23,山越兵,Shanyue Troops
+DLG-140-25,残り兵数,Remaining
+DLG-140-26,移動兵数,Moving
+DLG-140-40,移動先兵数,Troops at Destination
+DLG-149-T,登用　(消費気力30),Recruit  (Vigor 30)
+DLG-149-00,対象武将(&O)...,Officer (&O)...
+DLG-149-01,実行武将(&B)...,Officer (&B)...
+DLG-149-02,ｱｲﾃﾑ(&I)...,Items (&I)...
+DLG-149-03,将軍位(&S)...,Rank (&S)...
+DLG-149-04,金(&M)...,Gold (&M)...
+DLG-149-05,消(&C),Clear (&C)
+DLG-149-06,決定,OK
+DLG-149-07,中止,Cancel
+DLG-149-08,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-149-11,条件,Terms
+DLG-150-T,捜索　(消費気力30),Search  (Vigor 30)
+DLG-150-00,対象都市(&T)...,Target City (&T)...
+DLG-150-01,実行武将(&B)...,Officer (&B)...
+DLG-150-02,長期捜索,Long Search
+DLG-150-03,決定,OK
+DLG-150-04,中止,Cancel
+DLG-150-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-152-T,軍師,Strategist
+DLG-152-00,軍師(&B)...,Strategist (&B)...
+DLG-152-01,消(&C),Clear (&C)
+DLG-152-02,決定,OK
+DLG-152-03,中止,Cancel
+DLG-152-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-153-T,人事－任免－太守,Appoint Prefect
+DLG-153-00,決定,OK
+DLG-153-01,中止,Cancel
+DLG-153-02,都市,City
+DLG-153-05,ﾍﾙﾌﾟ,Help
+DLG-153-06,更新,Update
+DLG-153-07,能力,Abilities
+DLG-153-08,作戦1,Tactics 1
+DLG-153-09,作戦2,Tactics 2
+DLG-153-10,その他,Other
+DLG-154-T,人事－任免－将軍,Appoint General
+DLG-154-00,決定,OK
+DLG-154-01,中止,Cancel
+DLG-154-02,ﾍﾙﾌﾟ...,Help...
+DLG-155-T,諜報,Espionage
+DLG-155-00,武将選択(&B)...,Select Officer (&B)...
+DLG-155-02,決定,OK
+DLG-155-03,中止,Cancel
+DLG-155-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-155-05,諜報官,Spy
+DLG-156-T,解雇,Dismiss
+DLG-156-00,解雇武将(&B)...,Officer (&B)...
+DLG-156-01,決定,OK
+DLG-156-02,中止,Cancel
+DLG-156-03,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-157-T,アイテム,Items
+DLG-157-00,授与,Grant
+DLG-157-01,没収,Confiscate
+DLG-157-02,対象武将(&B)...,Officer (&B)...
+DLG-157-03,アイテム(&I)...,Item (&I)...
+DLG-157-04,決定,OK
+DLG-157-05,中止,Cancel
+DLG-157-06,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-157-07,与奪,Grant/Take
+DLG-159-T,埋伏　(消費気力40),Infiltrate  (Vigor 40)
+DLG-159-00,対象都市(&T)...,Target City (&T)...
+DLG-159-01,実行武将(&B)...,Officer (&B)...
+DLG-159-02,決定,OK
+DLG-159-03,中止,Cancel
+DLG-159-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-160-T,人事－委任－州,Delegate Province
+DLG-160-00,決定,OK
+DLG-160-01,中止,Cancel
+DLG-160-02,委任,Delegate
+DLG-160-03,解除,Revoke
+DLG-160-04,州,Province
+DLG-160-06,方針,Policy
+DLG-160-09,都市数,Cities
+DLG-160-10,州都太守,Provincial Prefect
+DLG-160-12,情報,Info
+DLG-160-13,更新,Update
+DLG-160-14,ﾍﾙﾌﾟ,Help
+DLG-161-T,人事－委任－都市,Delegate City
+DLG-161-00,決定,OK
+DLG-161-01,中止,Cancel
+DLG-161-02,委任,Delegate
+DLG-161-03,解除,Revoke
+DLG-161-04,都市,City
+DLG-161-06,方針,Policy
+DLG-161-08,更新,Update
+DLG-161-09,ﾍﾙﾌﾟ,Help
+DLG-161-10,情報,Info
+DLG-161-11,太守,Prefect
+DLG-161-12,総兵,Troops
+DLG-162-T,略奪　(消費気力40),Plunder  (Vigor 40)
+DLG-162-00,実行武将(&B)...,Officer (&B)...
+DLG-162-01,決定,OK
+DLG-162-02,中止,Cancel
+DLG-162-03,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-163-00,実行武将(&B)...,Officer (&B)...
+DLG-163-01,火計,Fire
+DLG-163-02,水計,Flood
+DLG-163-03,落石,Rocks
+DLG-163-04,落穴,Pitfall
+DLG-163-05,伏兵,Amb.
+DLG-163-06,決定,OK
+DLG-163-07,更新(&A),Update (&A)
+DLG-163-08,中止,Cancel
+DLG-163-09,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-163-16,種類　既設置数,Type  Placed
+DLG-163-17,費用,Cost
+DLG-163-21,都市,City
+DLG-163-22,情報,Info
+DLG-163-23,所持金,Gold
+DLG-165-T,チュートリアル,Tutorial
+DLG-171-T,作敵　(消費気力40),Sow Discord  (Vigor 40)
+DLG-171-00,対象武将(&O)...,Officer (&O)...
+DLG-171-01,実行武将(&B)...,Officer (&B)...
+DLG-171-02,決定,OK
+DLG-171-03,中止,Cancel
+DLG-171-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-172-T,駆虎　(消費気力40),Rival Tigers  (Vigor 40)
+DLG-172-00,対象都市(&T)...,Target City (&T)...
+DLG-172-01,実行武将(&B)...,Officer (&B)...
+DLG-172-02,決定,OK
+DLG-172-03,中止,Cancel
+DLG-172-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-172-06,太守,Prefect
+DLG-173-T,扇動　(消費気力40),Incite  (Vigor 40)
+DLG-173-00,対象都市(&T)...,Target City (&T)...
+DLG-173-01,実行武将(&B)...,Officer (&B)...
+DLG-173-02,決定,OK
+DLG-173-03,中止,Cancel
+DLG-173-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-176-T,流言　(消費気力40),Rumor  (Vigor 40)
+DLG-176-00,対象都市(&T)...,Target City (&T)...
+DLG-176-01,実行武将(&B)...,Officer (&B)...
+DLG-176-02,決定,OK
+DLG-176-03,中止,Cancel
+DLG-176-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-179-T,偽報　(消費気力40),False Report  (Vigor 40)
+DLG-179-00,出陣都市(&S)...,From City (&S)...
+DLG-179-01,目標都市(&T)...,Target City (&T)...
+DLG-179-02,実行武将(&B)...,Officer (&B)...
+DLG-179-03,決定,OK
+DLG-179-04,中止,Cancel
+DLG-179-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-181-T,同盟　(消費気力４０),Alliance  (Vigor 40)
+DLG-181-00,対象群雄(S)...,&Ruler...
+DLG-181-01,実行武将(&B)...,Officer (&B)...
+DLG-181-02,ｱｲﾃﾑ(&I)...,Items (&I)...
+DLG-181-03,官爵(&K)...,Title (&K)...
+DLG-181-04,金(&M)...,Gold (&M)...
+DLG-181-05,兵糧(&R)...,Food (&R)...
+DLG-181-06,消(&C),Clear (&C)
+DLG-181-07,決定,OK
+DLG-181-08,中止,Cancel
+DLG-181-09,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-181-13,条件,Terms
+DLG-182-T,進物　(消費気力４０),Gift  (Vigor 40)
+DLG-182-00,対象群雄(&G)...,Ruler (&G)...
+DLG-182-01,実行武将(&B)...,Officer (&B)...
+DLG-182-02,ｱｲﾃﾑ(&I)...,Items (&I)...
+DLG-182-03,官爵(&K)...,Title (&K)...
+DLG-182-04,金(&M)...,Gold (&M)...
+DLG-182-05,兵糧(&R)...,Food (&R)...
+DLG-182-06,消(&C),Clear (&C)
+DLG-182-07,決定,OK
+DLG-182-08,中止,Cancel
+DLG-182-09,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-182-12,条件,Terms
+DLG-183-T,勧告　(消費気力４０),Demand Surrender  (Vigor 40)
+DLG-183-00,対象群雄(&G)...,Ruler (&G)...
+DLG-183-01,実行武将(&B)...,Officer (&B)...
+DLG-183-02,決定,OK
+DLG-183-03,中止,Cancel
+DLG-183-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-200-T,外交－従属　(消費気力４０),Vassalage  (Vigor 40)
+DLG-200-00,決定,OK
+DLG-200-01,中止,Cancel
+DLG-200-02,対象群雄,Ruler
+DLG-200-03,ﾍﾙﾌﾟ...,Help...
+DLG-200-04,実行武将,Officer
+DLG-201-T,破棄,Break Alliance
+DLG-201-00,対象群雄(&G)...,Ruler (&G)...
+DLG-201-01,決定,OK
+DLG-201-02,中止,Cancel
+DLG-201-03,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-203-T,新武将作成,Create Officer
+DLG-203-00,基本,Basics
+DLG-203-01,姓(&A),Family (&A)
+DLG-203-03,名(&B),Given (&B)
+DLG-203-05,字(&C),Style (&C)
+DLG-203-07,ﾙﾋﾞ(&D),Reading (&D)
+DLG-203-09,性別,Gender
+DLG-203-10,男性(&M),Male (&M)
+DLG-203-11,女性(&F),Female (&F)
+DLG-203-12,顔変更(&K)...,Portrait (&K)...
+DLG-203-14,誕生年,Born
+DLG-203-15,各ｼﾅﾘｵ開始時の年齢,Age at the start of each scenario
+DLG-203-16,ｼﾅﾘｵ1 (183年) : ,Scenario 1 (183): 
+DLG-203-17,ｼﾅﾘｵ2 (183年) : ,Scenario 2 (183): 
+DLG-203-18,ｼﾅﾘｵ3 (183年) : ,Scenario 3 (183): 
+DLG-203-19,ｼﾅﾘｵ4 (183年) : ,Scenario 4 (183): 
+DLG-203-20,ｼﾅﾘｵ5 (183年) : ,Scenario 5 (183): 
+DLG-203-21,ｼﾅﾘｵ 6 (183年) : ,Scenario 6 (183): 
+DLG-203-22,ｼﾅﾘｵ 7 (183年) : ,Scenario 7 (183): 
+DLG-203-23,能力,Abilities
+DLG-203-24,武将ﾀｲﾌﾟ(&T),Type (&T)
+DLG-203-26,能力値変更(&N),Change Stats (&N)
+DLG-203-27,ﾎﾞｰﾅｽ値,Bonus
+DLG-203-28,ﾎﾞｰﾅｽ値を各能力に振り分けてください,Distribute the bonus points among the stats
+DLG-203-29,統率力,LDR
+DLG-203-30,武力,WAR
+DLG-203-31,知力,INT
+DLG-203-32,政治力,POL
+DLG-203-33,魅力,CHR
+DLG-203-34,決定,OK
+DLG-203-35,中止,Cancel
+DLG-203-36,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-203-51,※姓・名・字は各全角２文字まで、ルビは半角カタカナ１０文字まで入力できます,"* Family, given and style names: up to 4 letters each. Reading: up to 10 letters."
+DLG-203-54,名前,Name
+DLG-203-55,夢(&Y),Dream (&Y)
+DLG-203-58,ｼﾅﾘｵ 8 (183年) : ,Scenario 8 (183): 
+DLG-203-59,ｼﾅﾘｵ 9 (183年) : ,Scenario 9 (183): 
+DLG-203-60,ｼﾅﾘｵ10 (183年) : ,Scenario 10 (183): 
+DLG-204-T,登録武将の血縁設定,Registered Officer Relatives
+DLG-204-00,血縁関係(&K),Relation (&K)
+DLG-204-03,登録されている武将(&B),Registered Officers (&B)
+DLG-204-08,決定,OK
+DLG-204-09,中止,Cancel
+DLG-204-10,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-205-T,武将顔選択,Select Portrait
+DLG-205-00,マウスで顔を選択してください,Click a portrait to select it
+DLG-205-01,前項(&P),Previous (&P)
+DLG-205-02,次項(&N),Next (&N)
+DLG-205-03,決定,OK
+DLG-205-04,中止,Cancel
+DLG-207-T,初期設定,Setup
+DLG-207-00,通常シナリオ(&N),Normal Scenario (&N)
+DLG-207-01,ショートシナリオ(&S),Short Scenario (&S)
+DLG-207-02,前の選択に戻る(&B),Back (&B)
+DLG-207-03,どれをプレイしますか,Which would you like to play?
+DLG-209-T,選択ﾀﾞｲｱﾛｸﾞ,Select
+DLG-209-00,ｼﾅﾘｵ(&S),Scenario (&S)
+DLG-209-02,決定,OK
+DLG-209-03,中止,Cancel
+DLG-210-T,捕虜　(消費気力４０),Captives  (Vigor 40)
+DLG-210-00,実行武将(&B)...,Officer (&B)...
+DLG-210-01,返還捕虜(&P)...,Captive (&P)...
+DLG-210-02,ｱｲﾃﾑ(&I)...,Items (&I)...
+DLG-210-03,官爵(&K)...,Title (&K)...
+DLG-210-04,金(&M)...,Gold (&M)...
+DLG-210-05,兵糧(&R)...,Food (&R)...
+DLG-210-06,消(&C),Clear (&C)
+DLG-210-07,決定,OK
+DLG-210-08,中止,Cancel
+DLG-210-09,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-210-12,交渉群雄,Ruler
+DLG-210-14,条件,Terms
+DLG-211-T,共同　(消費気力４０),Joint Attack  (Vigor 40)
+DLG-211-00,目標都市(&T)...,Target City (&T)...
+DLG-211-01,共同群雄(&G)...,Ally (&G)...
+DLG-211-02,実行武将(&B)...,Officer (&B)...
+DLG-211-03,ｱｲﾃﾑ(&I)...,Items (&I)...
+DLG-211-04,官爵(&K)...,Title (&K)...
+DLG-211-05,金(&M)...,Gold (&M)...
+DLG-211-06,兵糧(&R)...,Food (&R)...
+DLG-211-07,消(&C),Clear (&C)
+DLG-211-08,決定,OK
+DLG-211-09,中止,Cancel
+DLG-211-10,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-211-14,条件,Terms
+DLG-216-T,勢力地図,Power Map
+DLG-216-00,勢力,Forces
+DLG-216-01,同盟,Alliances
+DLG-216-02,従属,Vassals
+DLG-216-03,軍団,Corps
+DLG-216-04,兵科,Type
+DLG-216-05,後漢皇帝,Han Emperor
+DLG-216-06,政治範囲,Influence
+DLG-216-07,疫病,Plague
+DLG-216-08,イナゴ,Locusts
+DLG-216-09,洪水,Flood
+DLG-216-10,台風,Typhoon
+DLG-216-11,豊作,Good Harvest
+DLG-216-12,凶作,Poor Harvest
+DLG-216-13,終了(&X),Close (&X)
+DLG-216-14,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-217-T,取引　(消費気力２０),Trade  (Vigor 20)
+DLG-217-00,実行武将(&B)...,Officer (&B)...
+DLG-217-02,決定,OK
+DLG-217-03,中止,Cancel
+DLG-217-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-217-06,相場　(金１につき),Rate  (per 1 gold)
+DLG-217-07,米売り,Sell Food
+DLG-217-09,米買い,Buy Food
+DLG-217-11,取引後,After
+DLG-217-12,兵糧,Food
+DLG-217-14,金,Gold
+DLG-217-18,現在値,Now
+DLG-217-19,兵糧,Food
+DLG-217-20,金,Gold
+DLG-218-T,群雄－評定(消費気力３０),Council  (Vigor 30)
+DLG-218-00,決定,OK
+DLG-218-01,中止,Cancel
+DLG-218-02,評定,Council
+DLG-218-03,参加武将数,Attendees
+DLG-218-04,前回目標,Last Goal
+DLG-218-05,達成,Achieved
+DLG-218-09,助言...,Advice...
+DLG-219-T,官爵　(消費気力５０),Title  (Vigor 50)
+DLG-219-00,対象群雄(&G)...,Ruler (&G)...
+DLG-219-01,官爵(&K)...,Title (&K)...
+DLG-219-02,討伐群雄(&T)...,Target Ruler (&T)...
+DLG-219-03,決定,OK
+DLG-219-04,中止,Cancel
+DLG-219-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-220-T,謁見　(消費気力５０),Audience  (Vigor 50)
+DLG-220-00,決定,OK
+DLG-220-01,中止,Cancel
+DLG-220-06,人徳,Virtue
+DLG-220-07,人徳,Virtue
+DLG-220-08,官爵,Title
+DLG-220-11,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-221-T,移転,Relocate Base
+DLG-221-00,移転先(&T)...,New Base (&T)...
+DLG-221-01,決定,OK
+DLG-221-02,中止,Cancel
+DLG-221-03,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-221-04,情報,Info
+DLG-221-05,現本拠,Current Base
+DLG-221-06,城規模,Castle Size
+DLG-221-07,状態,Status
+DLG-230-T,移転,Relocate Base
+DLG-230-00,移転先(&T)...,New Base (&T)...
+DLG-230-01,武将選択(&B)...,Select Officer (&B)...
+DLG-230-03,決定,OK
+DLG-230-04,中止,Cancel
+DLG-230-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-230-06,情報,Info
+DLG-230-07,費用,Cost
+DLG-230-08,金,Gold
+DLG-230-09,人徳,Virtue
+DLG-230-17,移動武将,Officers Moving
+DLG-232-T,人事－ｱｲﾃﾑ,Items
+DLG-232-00,決定,OK
+DLG-232-01,中止,Cancel
+DLG-232-02,授与,Grant
+DLG-232-03,没収,Confiscate
+DLG-232-04,アイテム,Items
+DLG-232-07,更新,Update
+DLG-232-08,ﾍﾙﾌﾟ,Help
+DLG-245-T,捜索　(消費気力30),Search  (Vigor 30)
+DLG-245-00,実行武将(&B)...,Officer (&B)...
+DLG-245-01,長期捜索,Long Search
+DLG-245-02,決定,OK
+DLG-245-03,中止,Cancel
+DLG-245-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-245-07,都市,City
+DLG-250-T,数値入力,Enter Number
+DLG-250-00,決定,OK
+DLG-250-01,中止,Cancel
+DLG-251-T,初期設定,Setup
+DLG-251-00,メニューを選択してください,Please select an option
+DLG-251-01,新しくゲームを始める(&N),Start a New Game (&N)
+DLG-251-02,データをロードする(&L),Load a Saved Game (&L)
+DLG-251-03,新武将登録(&E),Register Officers (&E)
+DLG-251-04,サウンドモード(&S),Sound Mode (&S)
+DLG-251-05,戦術シミュレーションモード(&W),Tactical Simulation Mode (&W)
+DLG-251-06,一騎討ちモード(&I),Duel Mode (&I)
+DLG-251-07,新アイテム登録(&D),Register Items (&D)
+DLG-251-08,歴史イベントコレクション(&R),Historical Event Collection (&R)
+DLG-251-09,ゲームの終了(&X),Exit Game (&X)
+DLG-255-T,ショートシナリオ選択,Select Short Scenario
+DLG-255-00,     ｼﾅﾘｵ１  184年  義勇軍初陣(&G),     Scenario 1   184  The Volunteers' First Battle (&G)
+DLG-255-01,     ｼﾅﾘｵ２  196年  呂布討伐戦(&R),     Scenario 2   196  The Campaign against Lu Bu (&R)
+DLG-255-02,     ｼﾅﾘｵ３  197年  河北の統一(&K),     Scenario 3   197  Unification of Hebei (&K)
+DLG-255-03,     ｼﾅﾘｵ４  197年  皇帝袁術(&E),     Scenario 4   197  Emperor Yuan Shu (&E)
+DLG-255-04,     ｼﾅﾘｵ５  208年  赤壁の戦い(&T),     Scenario 5   208  Battle of Chibi (&T)
+DLG-255-05,     ｼﾅﾘｵ６  211年  復讐の馬超(&F),     Scenario 6   211  Ma Chao's Revenge (&F)
+DLG-255-06,     ｼﾅﾘｵ７  227年  出師の表(&S),     Scenario 7   227  The Memorial on the Northern Campaign (&S)
+DLG-255-07,     ｼﾅﾘｵ8    191年  白馬長史(&C),     Scenario 8   191  The White Horse Chief Clerk (&C)
+DLG-255-08,     ｼﾅﾘｵ９    200年  小覇王強襲(&H),     Scenario 9   200  The Little Conqueror Strikes (&H)
+DLG-255-09,     ｼﾅﾘｵ１０  202年  袁家駆逐(&M),     Scenario 10  202  Driving Out the Yuan (&M)
+DLG-255-10,     ｼﾅﾘｵ１１  249年  北伐強行(&N),     Scenario 11  249  The Forced Northern Expedition (&N)
+DLG-255-11,     ｼﾅﾘｵ１２  257年  諸葛誕決起(&A),     Scenario 12  257  Zhuge Dan's Uprising (&A)
+DLG-255-12,前の選択に戻る(&B),Back (&B)
+DLG-255-13,シナリオを選択してください,Please select a scenario
+DLG-256-T,勧告,Demand Surrender
+DLG-256-00,交渉群雄,Ruler
+DLG-256-01,承諾(&Y),Accept (&Y)
+DLG-256-02,拒否(&N),Refuse (&N)
+DLG-256-03,助言(&A),Advice (&A)
+DLG-256-04,情報(&I)...,Info (&I)...
+DLG-256-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-256-06,(敵対心,(Hostility
+DLG-257-T,共同,Joint Attack
+DLG-257-00,交渉群雄,Ruler
+DLG-257-01,承諾(&Y),Accept (&Y)
+DLG-257-02,拒否(&N),Refuse (&N)
+DLG-257-03,助言(&A),Advice (&A)
+DLG-257-04,情報(&I)...,Info (&I)...
+DLG-257-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-257-06,(敵対心,(Hostility
+DLG-257-09,ｱｲﾃﾑ,Items
+DLG-257-16,目標都市,Target City
+DLG-257-17,条件,Terms
+DLG-258-T,同盟・進物,Alliance / Gift
+DLG-258-00,交渉群雄,Ruler
+DLG-258-01,承諾(&Y),Accept (&Y)
+DLG-258-02,拒否(&N),Refuse (&N)
+DLG-258-03,助言(&A),Advice (&A)
+DLG-258-04,情報(&I)...,Info (&I)...
+DLG-258-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-258-06,(敵対心,(Hostility
+DLG-258-09,ｱｲﾃﾑ,Items
+DLG-258-12,条件,Terms
+DLG-260-T,アイテム情報,Item Info
+DLG-260-01,所有,Owner
+DLG-260-03,終了(&X),Close (&X)
+DLG-260-06,種類,Type
+DLG-262-T,武将情報,Officer Info
+DLG-262-00,終了(&X),Close (&X)
+DLG-262-03,所属,Force
+DLG-262-05,所在,Loc.
+DLG-262-07,仕官,Svc
+DLG-262-09,従事,Task
+DLG-262-11,身分,Status
+DLG-262-12,統率,LDR
+DLG-262-14,年齢,Age
+DLG-262-24,忠誠,LOY
+DLG-262-25,気力,VIG
+DLG-262-26,行動,Act.
+DLG-262-27,武力,WAR
+DLG-262-28,知力,INT
+DLG-262-29,政治,POL
+DLG-262-30,魅力,CHR
+DLG-262-31,軍経,MilXP
+DLG-262-32,内経,DomXP
+DLG-262-37,一撃必殺,Deathblow
+DLG-262-38,必殺技,Special
+DLG-262-39,虚報,Bluff
+DLG-262-40,暗器,Hidden
+DLG-262-41,列伝(&R)...,Bio (&R)...
+DLG-262-42,生捕り,Capture
+DLG-262-43,誘引,Lure
+DLG-262-44,大喝,Roar
+DLG-262-45,交替,Switch
+DLG-262-46,一騎討ち習得作戦,Duel Tactics Learned
+DLG-262-47,説得,Persuade
+DLG-262-48,先制弓矢,First Arrow
+DLG-262-49,偽退却,Feint
+DLG-262-50,側面攻撃,Flank
+DLG-262-52,夢,Dream
+DLG-262-54,字,Style
+DLG-262-57,健康,Health
+DLG-262-59,ｱｲﾃﾑ(&I)...,Items (&I)...
+DLG-262-60,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-264-T,都市武将情報,City Officers
+DLG-266-T,マップ選択,Select Map
+DLG-266-00,決定,OK
+DLG-266-01,中止,Cancel
+DLG-266-05,選,Sel
+DLG-266-06,消,Clr
+DLG-268-T,群雄年表,Ruler Chronology
+DLG-268-00,終了(&X),Close (&X)
+DLG-268-03,年表,Chronology
+DLG-268-04,史実,Historical
+DLG-268-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-269-T,傑士回顧録,Heroes' Memoirs
+DLG-269-00,終了(&X),Close (&X)
+DLG-269-05,字,Style
+DLG-269-09,～,-
+DLG-269-10,次へ(&N) >>,Next >> (&N)
+DLG-269-11,<< 前へ(&R),<< Prev (&R)
+DLG-269-12,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-270-T,メッセージチェック,Message Check
+DLG-270-00,武将,Officer
+DLG-270-01,都市,City
+DLG-270-02,君主,Ruler
+DLG-270-09,メッセージ作成,Create Message
+DLG-270-11,将軍,General
+DLG-270-12,官爵,Title
+DLG-270-13,州,Province
+DLG-270-14,戦場,Battlefield
+DLG-270-19,セクション,Section
+DLG-270-20,オフセット,Offset
+DLG-270-21,乱数初期化,Seed RNG
+DLG-270-23,ラベルスタック,Label Stack
+DLG-270-24,CALL回数,CALL count
+DLG-270-25,JUMP回数,JUMP count
+DLG-270-26,IF回数,IF count
+DLG-270-30,武将2,Officer 2
+DLG-270-31,武将3,Officer 3
+DLG-270-32,武将4,Officer 4
+DLG-270-33,武将5,Officer 5
+DLG-270-39,君主以外,Not Ruler
+DLG-270-40,太守以外,Not Prefect
+DLG-270-41,在野以外,Not Free
+DLG-270-42,未発見以外,Not Undiscovered
+DLG-270-43,死亡以外,Not Dead
+DLG-270-44,一般以外,Not Officer
+DLG-270-45,sp1との相性差が５以下,Compatibility with sp1 within 5
+DLG-270-46,待機以外,Not Standby
+DLG-270-47,すべてのメッセージ,All Messages
+DLG-272-T,一騎討ちアニメーション再生,Play Duel Animation
+DLG-272-00,全ｱﾆﾒｰｼｮﾝ,All Animations
+DLG-272-02,再生ｱﾆﾒｰｼｮﾝ,Playlist
+DLG-272-04,申込側アニメーション,Challenger Animation
+DLG-272-05,攻撃,Attack
+DLG-272-06,守備,Defense
+DLG-272-07,開始時の位置,Start Position
+DLG-272-08,中心,Center
+DLG-272-09,両端,Edges
+DLG-272-10,再生(&P),Play (&P)
+DLG-272-11,追加(&A),Add (&A)
+DLG-272-12,削除(&D),Delete (&D)
+DLG-272-13,全て削除(&R),Remove All (&R)
+DLG-272-14,閉じる,Close
+DLG-276-T,ﾀﾞｲｱﾛｸﾞ,Dialog
+DLG-276-00,閉じる,Close
+DLG-276-02,表示,Show
+DLG-276-04,メッセージを表示する,Show message
+DLG-276-05,グラフィック番号,Graphic No.
+DLG-276-06,表示するメッセージ,Message to show
+DLG-277-05,全,A
+DLG-277-11,将,O
+DLG-277-13,人口,Pop.
+DLG-277-15,在野,Free
+DLG-277-17,開発,Farm
+DLG-277-20,歩兵,Inf.
+DLG-277-22,蛮兵,Tribal
+DLG-277-24,商業,Com.
+DLG-277-28,騎兵,Cav.
+DLG-277-30,鉄騎,Arm.
+DLG-277-32,治安,Order
+DLG-277-36,山岳,Mtn.
+DLG-277-38,山越,Shan.
+DLG-277-40,武将,Offs.
+DLG-277-43,水軍,Navy
+DLG-277-45,総兵,Total
+DLG-277-47,本拠,Base
+DLG-277-49,軍師,Strat.
+DLG-277-51,金,Gold
+DLG-277-53,兵糧,Food
+DLG-277-55,総兵,Total
+DLG-277-57,徴兵可,Draft
+DLG-277-60,人徳,Virtue
+DLG-277-61,情報,Info
+DLG-281-T,CStretchDIB のﾃｽﾄ,CStretchDIB Test
+DLG-281-00,ﾌｧｲﾙ選択(&F)...,File (&F)...
+DLG-281-02,変更前,Before
+DLG-281-03,幅,Width
+DLG-281-05,高さ,Height
+DLG-281-07,表示(&S),Show (&S)
+DLG-281-08,変更後,After
+DLG-281-09,幅(&W),Width (&W)
+DLG-281-12,高さ(&H),Height (&H)
+DLG-281-15,表示(&D),Display (&D)
+DLG-281-16,終了,Close
+DLG-283-T,武将　(消費気力２５),Officers  (Vigor 25)
+DLG-283-02,決定,OK
+DLG-283-03,更新(&A),Update (&A)
+DLG-283-04,中止,Cancel
+DLG-283-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-283-08,都市名,City
+DLG-283-09,都市名,City
+DLG-283-11,選,Sel
+DLG-283-12,消,Clr
+DLG-283-13,選,Sel
+DLG-283-14,消,Clr
+DLG-289-T,出陣　(消費気力40),Sortie  (Vigor 40)
+DLG-289-00,目標都市(&T)...,Target City (&T)...
+DLG-289-01,武将(&B)...,Officers (&B)...
+DLG-289-17,武将(&S)...,Officers (&S)...
+DLG-289-18,消(&C),Clear (&C)
+DLG-289-20,決定,OK
+DLG-289-21,中止,Cancel
+DLG-289-22,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-289-23,軍団編成,Organize Corps
+DLG-289-24,金,Gold
+DLG-289-25,兵糧,Food
+DLG-289-32,歩兵,Infantry
+DLG-289-33,騎兵,Cavalry
+DLG-289-34,山岳兵,Mountain Troops
+DLG-289-35,水軍兵,Navy
+DLG-289-36,蛮族兵,Tribal Troops
+DLG-289-37,鉄騎兵,Armored Cavalry
+DLG-289-38,山越兵,Shanyue Troops
+DLG-289-39,総兵,Troops
+DLG-289-41,残り兵数,Remaining
+DLG-289-42,情報,Info
+DLG-289-50,軍団長,Commander
+DLG-289-51,兵科,Type
+DLG-289-52,兵数,Troops
+DLG-289-60,参軍,Staff
+DLG-292-T,シナリオ選択,Select Scenario
+DLG-292-00,      ｼﾅﾘｵ１  184年  黄巾の乱(&K),      Scenario 1   184  Yellow Turban Rebellion (&K)
+DLG-292-01,      ｼﾅﾘｵ２  189年  董卓の野望(&T),      Scenario 2   189  Dong Zhuo's Ambition (&T)
+DLG-292-02,      ｼﾅﾘｵ３  194年  群雄割拠(&G),      Scenario 3   194  Rival Warlords (&G)
+DLG-292-03,      ｼﾅﾘｵ４  200年  河北争乱(&R),      Scenario 4   200  Strife in Hebei (&R)
+DLG-292-04,      ｼﾅﾘｵ５  207年  臥龍と鳳雛(&H),      Scenario 5   207  Sleeping Dragon and Young Phoenix (&H)
+DLG-292-05,      ｼﾅﾘｵ６  219年  漢中王劉備(&O),"      Scenario 6   219  Liu Bei, King of Hanzhong (&O)"
+DLG-292-06,      ｼﾅﾘｵ７  234年  星落五丈原(&S),      Scenario 7   234  A Star Falls at Wuzhang (&S)
+DLG-292-07,      ｼﾅﾘｵ８    192年  董太師誅殺(&D),      Scenario 8   192  The Slaying of Grand Tutor Dong (&D)
+DLG-292-08,      ｼﾅﾘｵ９    210年  入蜀(&N),      Scenario 9   210  Into Shu (&N)
+DLG-292-09,      ｼﾅﾘｵ１０  223年  昭烈帝崩御(&E),      Scenario 10  223  Death of Emperor Zhaolie (&E)
+DLG-292-10,前の選択に戻る(&B),Back (&B)
+DLG-292-11,シナリオを選択してください,Please select a scenario
+DLG-296-T,捕虜,Captives
+DLG-296-00,承諾(&Y),Accept (&Y)
+DLG-296-01,拒否(&N),Refuse (&N)
+DLG-296-02,助言(&A),Advice (&A)
+DLG-296-03,情報(&I)...,Info (&I)...
+DLG-296-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-296-05,交渉群雄,Ruler
+DLG-296-06,(敵対心,(Hostility
+DLG-296-09,ｱｲﾃﾑ,Items
+DLG-296-13,返還捕虜,Captive to Return
+DLG-296-14,条件,Terms
+DLG-297-T,捕虜交換,Captive Exchange
+DLG-297-00,交換捕虜(&B)...,Exchange (&B)...
+DLG-297-01,決定,OK
+DLG-297-02,中止,Cancel
+DLG-297-03,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-297-04,交渉群雄,Ruler
+DLG-297-05,(敵対心,(Hostility
+DLG-297-10,返還捕虜,Captive to Return
+DLG-298-T,討伐令,Punitive Edict
+DLG-298-00,承諾(&Y),Accept (&Y)
+DLG-298-01,拒否(&N),Refuse (&N)
+DLG-298-02,助言(&A),Advice (&A)
+DLG-298-03,情報(&I)...,Info (&I)...
+DLG-298-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-298-05,官爵,Title
+DLG-298-06,(敵対心,(Hostility
+DLG-298-11,討伐勢力,Target Force
+DLG-299-10,将,O
+DLG-299-11,本拠,Base
+DLG-299-12,軍師,Strat.
+DLG-299-13,金,Gold
+DLG-299-14,兵糧,Food
+DLG-299-15,人徳,Virtue
+DLG-299-16,開発,Farm
+DLG-299-17,人口,Pop.
+DLG-299-18,商業,Com.
+DLG-299-19,治安,Order
+DLG-299-20,武将,Offs.
+DLG-299-21,情報,Info
+DLG-299-22,在野,Free
+DLG-299-23,歩兵,Inf.
+DLG-299-24,騎兵,Cav.
+DLG-299-25,水軍,Navy
+DLG-299-26,蛮兵,Tribal
+DLG-299-27,山岳,Mtn.
+DLG-299-28,鉄騎,Arm.
+DLG-299-29,山越,Shan.
+DLG-299-59,総兵,Total
+DLG-299-60,全,All
+DLG-299-62,総兵,Total
+DLG-299-64,徴兵可,Draft
+DLG-300-T,環境設定,Options
+DLG-300-00,選択シナリオ,Scenario
+DLG-300-02,選択群雄,Ruler
+DLG-300-04,史実,Historical
+DLG-300-05,仮想,Fictional
+DLG-300-06,モード,Mode
+DLG-300-07,初級,Beginner
+DLG-300-08,上級,Advanced
+DLG-300-09,レベル,Level
+DLG-300-11,短,Short
+DLG-300-12,長,Long
+DLG-300-13,メッセージ表示時間,Message display time
+DLG-300-14,登録武将を登場させる,Include registered officers
+DLG-300-15,他国の戦闘を見る,Watch other forces' battles
+DLG-300-16,BGMを流す,Play music
+DLG-300-17,効果音を鳴らす,Play sound effects
+DLG-300-18,シナリオオープニングを見る,Show scenario opening
+DLG-300-19,使者アニメを見る,Show envoy animations
+DLG-300-20,決定,OK
+DLG-300-21,中止,Cancel
+DLG-300-22,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-301-T,仮想モード詳細設定,Fictional Mode Settings
+DLG-301-00,血縁,Relatives
+DLG-301-01,史実,Historical
+DLG-301-02,仮想,Fictional
+DLG-301-03,相性,Compatibility
+DLG-301-04,史実,Historical
+DLG-301-05,仮想,Fictional
+DLG-301-06,性格,Personality
+DLG-301-07,史実,Historical
+DLG-301-08,仮想,Fictional
+DLG-301-09,特殊能力,Special Abilities
+DLG-301-10,史実,Historical
+DLG-301-11,仮想,Fictional
+DLG-301-12,所有アイテム,Items Owned
+DLG-301-13,史実,Historical
+DLG-301-14,仮想,Fictional
+DLG-301-15,敵対心,Hostility
+DLG-301-16,史実,Historical
+DLG-301-17,仮想,Fictional
+DLG-301-18,モード,Mode
+DLG-301-19,決定,OK
+DLG-301-20,中止,Cancel
+DLG-301-21,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-302-T,群雄選択,Select Ruler
+DLG-302-18,新群雄...,New Ruler...
+DLG-302-19,新群雄...,New Ruler...
+DLG-302-20,新群雄...,New Ruler...
+DLG-302-21,決定,OK
+DLG-302-22,中止,Cancel
+DLG-302-23,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-302-50,官爵,Title
+DLG-302-52,軍師,Strategist
+DLG-302-54,金,Gold
+DLG-302-56,兵糧,Food
+DLG-302-58,総兵,Troops
+DLG-302-60,人徳,Virtue
+DLG-302-62,武将,Officer
+DLG-302-64,本拠,Base
+DLG-302-66,群雄情報,Ruler Info
+DLG-303-T,ショートシナリオ終了条件,Short Scenario Conditions
+DLG-303-00,決定,OK
+DLG-303-01,中止,Cancel
+DLG-303-02,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-303-06,【群雄】,[Ruler]
+DLG-303-08,【期間】,[Time Limit]
+DLG-303-10,【勝利条件】,[Victory]
+DLG-303-19,【敗北条件】,[Defeat]
+DLG-303-25,官爵,Title
+DLG-303-27,軍師,Strategist
+DLG-303-29,金,Gold
+DLG-303-31,兵糧,Food
+DLG-303-33,総兵,Troops
+DLG-303-35,人徳,Virtue
+DLG-303-37,武将,Officer
+DLG-303-39,本拠,Base
+DLG-303-41,群雄情報,Ruler Info
+DLG-305-T,武将列伝,Officer Biography
+DLG-305-00,終了(&X),Close (&X)
+DLG-305-04,字,Style
+DLG-306-T,新群雄選択,New Ruler
+DLG-306-00,群雄(&G)...,Ruler (&G)...
+DLG-306-02,本拠(&T)...,Base (&T)...
+DLG-306-04,配下武将(&B)...,Officers (&B)...
+DLG-306-06,決定,OK
+DLG-306-07,中止,Cancel
+DLG-306-08,取消(&C),Clear (&C)
+DLG-307-T,捕虜処理,Captive
+DLG-307-00,登用(&T),Recruit (&T)
+DLG-307-01,解放(&K),Release (&K)
+DLG-307-02,捕虜(&P),Imprison (&P)
+DLG-307-03,斬首(&Z),Execute (&Z)
+DLG-307-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-307-07,所属,Force
+DLG-307-08,統率,LDR
+DLG-307-10,年齢,Age
+DLG-307-16,武力,WAR
+DLG-307-17,知力,INT
+DLG-307-18,政治,POL
+DLG-307-19,魅力,CHR
+DLG-307-20,軍経,MilXP
+DLG-307-21,内経,DomXP
+DLG-307-25,健康,Health
+DLG-308-T,増援　(消費気力　40),Reinforce  (Vigor 40)
+DLG-308-00,正規軍(&G)...,Army (&G)...
+DLG-308-01,決定,OK
+DLG-308-02,中止,Cancel
+DLG-308-03,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-308-05,所在都市,City
+DLG-308-09,目標都市,Target City
+DLG-309-T,会見　(消費気力5),Meeting  (Vigor 5)
+DLG-309-00,武将選択(&B)...,Select Officer (&B)...
+DLG-309-01,決定,OK
+DLG-309-02,中止,Cancel
+DLG-309-03,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-318-T,武将選択,Select Officer
+DLG-318-00,マウスで顔を選択してください,Click a portrait to select it
+DLG-318-03,決定,OK
+DLG-318-04,中止,Cancel
+DLG-319-T,守備側の行動選択,Defender's Action
+DLG-319-00,迎撃(&G),Intercept (&G)
+DLG-319-01,籠城(&R),Hold the Castle (&R)
+DLG-319-02,退却(&T),Retreat (&T)
+DLG-319-03,焦土(&S),Scorched Earth (&S)
+DLG-319-04,軍団情報(&I)...,Corps Info (&I)...
+DLG-319-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-319-07,開発,Farming
+DLG-319-08,人口,Population
+DLG-319-09,商業,Commerce
+DLG-319-10,治安,Order
+DLG-319-22,都市情報,City Info
+DLG-319-24,状態,Status
+DLG-319-25,補給線,Supply Lines
+DLG-321-T,環境設定,Options
+DLG-321-00,他国の戦闘を見る,Watch other forces' battles
+DLG-321-01,使者アニメを見る,Show envoy animations
+DLG-321-02,BGMを流す,Play music
+DLG-321-03,効果音を鳴らす,Play sound effects
+DLG-321-04,決定,OK
+DLG-321-05,中止,Cancel
+DLG-321-06,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-321-08,短,Short
+DLG-321-09,長,Long
+DLG-321-10,メッセージ表示時間,Message display time
+DLG-322-T,将軍位,General Rank
+DLG-322-02,決定,OK
+DLG-322-03,中止,Cancel
+DLG-322-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-323-T,新武将登録,Register Officers
+DLG-323-00,決定,OK
+DLG-323-01,中止,Cancel
+DLG-323-08,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-323-09,登録済武将数,Registered
+DLG-323-10,男,Male
+DLG-323-11,女,Female
+DLG-327-T,チュートリアル項目設定,Tutorial Topics
+DLG-327-01,ｷｬﾝｾﾙ,Cancel
+DLG-328-T,内政　(消費気力30),Domestic  (Vigor 30)
+DLG-328-00,都市(&T)...,City (&T)...
+DLG-328-01,武将選択(&D)...,Select Officer (&D)...
+DLG-328-03,武将選択(&S)...,Select Officer (&S)...
+DLG-328-05,武将選択(&C)...,Select Officer (&C)...
+DLG-328-07,決定,OK
+DLG-328-08,更新(&A),Update (&A)
+DLG-328-09,中止,Cancel
+DLG-328-10,ﾍﾙﾌﾟ(&H)...,Help (&H)...
+DLG-328-14,開発,Farming
+DLG-328-15,／,/
+DLG-328-19,商業,Commerce
+DLG-328-20,／,/
+DLG-328-24,治安,Order
+DLG-328-25,／,/
+DLG-328-27,商業担当官,Commerce Officer
+DLG-328-28,治安担当官,Order Officer
+DLG-328-29,開発担当官,Farming Officer
+DLG-329-T,チュートリアルまとめ,Tutorial Summary
+DLG-329-01,ｷｬﾝｾﾙ,Cancel
+DLG-329-02,まとめ,Summary
+DLG-330-T,軍議フェイズ,War Council
+DLG-330-00,遠征の中止(&C),Cancel the Campaign (&C)
+DLG-330-01,隣接都市から援軍を派遣(&R),Send Reinforcements from a Nearby City (&R)
+DLG-330-02,同盟国に援軍を要請(&D),Request Help from an Ally (&D)
+DLG-330-03,軍議を終了(&X),End the Council (&X)
+DLG-330-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-330-08,都市を選択すると情報が得られます,Select a city to see its information
+DLG-330-11,コマンド実行可能都市,Cities that can act
+DLG-333-T,セーブ or ロード,Save or Load
+DLG-333-00,中止,Cancel
+DLG-333-01,未　使　用,Empty
+DLG-333-02,未　使　用,Empty
+DLG-333-03,未　使　用,Empty
+DLG-333-04,未　使　用,Empty
+DLG-333-05,未　使　用,Empty
+DLG-333-06,未　使　用,Empty
+DLG-333-07,未　使　用,Empty
+DLG-333-08,未　使　用,Empty
+DLG-333-09,未　使　用,Empty
+DLG-333-10,未　使　用,Empty
+DLG-354-T,ﾊﾞｰｼﾞｮﾝ情報,About
+DLG-354-01,三國志Ⅵ for Windows95 店頭デモ版,Romance of the Three Kingdoms VI for Windows 95 Store Demo
+DLG-354-02,株式会社　光栄　Copyright (C) 1998,"KOEI Co., Ltd.  Copyright (C) 1998"
+DLG-354-04,Ｖｅｒｓｉｏｎ １．０,Version 1.0
+DLG-377-01,終了,Close
+DLG-377-02,中止,Cancel
+DLG-378-T,ｴﾝﾃﾞｨﾝｸﾞ・ｱﾆﾒｰｼｮﾝのﾃｽﾄ,Ending Animation Test
+DLG-378-00,君主選択(&K)...,Ruler (&K)...
+DLG-378-02,統一状態,Unification
+DLG-378-03,完全統一,Complete
+DLG-378-04,同盟統一,By Alliance
+DLG-378-05,再生(&P),Play (&P)
+DLG-378-06,終了,Close
+DLG-381-T,会見　(消費気力50),Meeting  (Vigor 50)
+DLG-381-00,武将選択(&B)...,Select Officer (&B)...
+DLG-381-02,決定,OK
+DLG-381-03,中止,Cancel
+DLG-381-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-382-T,CPhasedMessageDIBクラスのテスト,CPhasedMessageDIB Class Test
+DLG-382-00,表示するメッセージ,Message to show
+DLG-382-02,種類,Type
+DLG-382-03,ナレーション,Narration
+DLG-382-04,武将メッセージ,Officer Message
+DLG-382-05,行数,Lines
+DLG-382-07,表示(&V),View (&V)
+DLG-382-08,終了,Close
+DLG-409-01,武将情報,Officer Info
+DLG-409-03,年齢,Age
+DLG-409-05,体力,Stam.
+DLG-409-07,健康,Hlth.
+DLG-409-09,忠誠,LOY
+DLG-409-11,統率,LDR
+DLG-409-13,武力,WAR
+DLG-409-15,知力,INT
+DLG-409-17,政治,POL
+DLG-409-19,魅力,CHR
+DLG-409-21,部隊情報,Unit Info
+DLG-409-24,軍団長,Cmdr.
+DLG-409-26,参軍,Staff
+DLG-409-28,歩兵,Infantry
+DLG-409-29,命令,Order
+DLG-409-30,伝令,Msgr.
+DLG-409-31,（方針）,(Policy)
+DLG-409-33,状態,Status
+DLG-409-35,所属,Force
+DLG-409-37,部隊長,Leader
+DLG-409-38,種類,Type
+DLG-410-00,決定,OK
+DLG-410-01,中止,Cancel
+DLG-410-03,武将名前の部隊への命令,Orders to the officer's unit
+DLG-410-04,【方針】,[Policy]
+DLG-410-06,【伝令】,[Messenger]
+DLG-410-08,参軍の任務,Staff Duty
+DLG-410-09,偽伝令,False Orders
+DLG-410-10,通常,Normal
+DLG-410-11,猛進,Rush
+DLG-410-12,臨戦,Alert
+DLG-410-13,行軍方法,March Mode
+DLG-410-14,普通,Normal
+DLG-410-15,火矢,Fire
+DLG-410-16,狙撃,Snipe
+DLG-410-17,矢の種類,Arrow Type
+DLG-410-19,攻撃力,Attack
+DLG-410-21,防御力,Defense
+DLG-410-23,気勢,Morale
+DLG-410-26,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-411-T,援軍要請,Request Reinforcements
+DLG-411-00,対象群雄(&G)...,Ruler (&G)...
+DLG-411-01,実行武将(&B)...,Officer (&B)...
+DLG-411-02,決定,OK
+DLG-411-03,中止,Cancel
+DLG-411-04,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-422-00,地勢,Land
+DLG-422-02,地形,Land
+DLG-422-04,部隊,Unit
+DLG-424-T,チェック,Check
+DLG-424-00,終了,Close
+DLG-424-01,中止,Cancel
+DLG-424-02,アイテム,Items
+DLG-424-03,官爵,Title
+DLG-424-04,将軍位,General Rank
+DLG-424-05,文字入力,Text Input
+DLG-424-06,シナリオロード,Load Scenario
+DLG-424-07,誘引,Lure
+DLG-424-08,説得,Persuade
+DLG-424-09,虚報,Bluff
+DLG-424-10,大喝,Roar
+DLG-424-11,必殺,Special
+DLG-424-12,交替,Switch
+DLG-424-13,暗器,Hidden
+DLG-424-14,条件付き作戦,Conditional Tactics
+DLG-425-T,一騎討ちデバッグ,Duel Debug
+DLG-425-00,武将選択(&B)...,Select Officer (&B)...
+DLG-425-01,申込側武将,Challenger
+DLG-425-02,武将１,Officer 1
+DLG-425-03,武将２,Officer 2
+DLG-425-04,武将１,Officer 1
+DLG-425-06,ﾕｰｻﾞｰ,Player
+DLG-425-07,ｺﾝﾋﾟｭｰﾀ,Computer
+DLG-425-08,武将２,Officer 2
+DLG-425-10,ﾕｰｻﾞｰ,Player
+DLG-425-11,ｺﾝﾋﾟｭｰﾀ,Computer
+DLG-425-12,開始(&S),Start (&S)
+DLG-425-13,終了,Close
+DLG-426-T,ショートシナリオ終了条件,Short Scenario Conditions
+DLG-426-02,【群雄】,[Ruler]
+DLG-426-04,【期間】,[Time Limit]
+DLG-426-05,【勝利条件】,[Victory]
+DLG-426-14,【敗北条件】,[Defeat]
+DLG-426-19,終了(&X),Close (&X)
+DLG-427-T,文字入力,Text Input
+DLG-427-01,決定,OK
+DLG-427-02,中止,Cancel
+DLG-431-T,統一までの軌跡,Path to Unification
+DLG-431-01,群雄年表(&N)...,Ruler Chronology (&N)...
+DLG-431-02,武将回顧録(&R)...,Officer Memoirs (&R)...
+DLG-431-03,閉じる(&X),Close (&X)
+DLG-431-04,統一までの軌跡を振り返る,Look back on the path to unification
+DLG-435-T,戦術シミュレーションモードエディタ,Tactical Simulation Editor
+DLG-435-00,正規軍(&A)...,Regular Army (&A)...
+DLG-435-01,増援軍(&B)...,Reinforcements (&B)...
+DLG-435-02,共同軍(&C)...,Joint Army (&C)...
+DLG-435-03,迎撃軍(&D)...,Interceptors (&D)...
+DLG-435-04,救援軍(&E)...,Relief Army (&E)...
+DLG-435-05,同盟軍(&F)...,Allied Army (&F)...
+DLG-435-06,決定,OK
+DLG-435-07,中止,Cancel
+DLG-435-14,開く(&O)...,Open (&O)...
+DLG-436-T,戦術シミュレーションモード軍団エディタ,Tactical Simulation Corps Editor
+DLG-436-00,決定,OK
+DLG-436-01,中止,Cancel
+DLG-436-02,目標都市(&T)...,Target City (&T)...
+DLG-436-03,武将(&B)...,Officers (&B)...
+DLG-436-19,武将(&S)...,Officers (&S)...
+DLG-436-20,消(&C),Clear (&C)
+DLG-436-22,軍団編成,Organize Corps
+DLG-436-23,金,Gold
+DLG-436-24,兵糧,Food
+DLG-436-31,歩兵,Infantry
+DLG-436-32,騎兵,Cavalry
+DLG-436-33,山岳兵,Mountain Troops
+DLG-436-34,水軍兵,Navy
+DLG-436-35,蛮族兵,Tribal Troops
+DLG-436-36,鉄騎兵,Armored Cavalry
+DLG-436-37,山越兵,Shanyue Troops
+DLG-436-38,総兵,Troops
+DLG-436-40,残り兵数,Remaining
+DLG-436-41,情報,Info
+DLG-436-49,軍団長,Commander
+DLG-436-50,兵科,Type
+DLG-436-51,兵数,Troops
+DLG-436-59,参軍,Staff
+DLG-437-T,戦術シミュレーションモード,Tactical Simulation Mode
+DLG-437-00,新しくゲームを始める(&N),Start a New Game (&N)
+DLG-437-01,データをロードする(&L),Load a Saved Game (&L)
+DLG-437-02,前の選択に戻る(&B),Back (&B)
+DLG-438-T,戦術シミュレーションモード,Tactical Simulation Mode
+DLG-438-01,決定,OK
+DLG-438-02,中止,Cancel
+DLG-438-03,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-439-T,戦術シミュレーションモード,Tactical Simulation Mode
+DLG-439-00,データをセーブする(&S),Save (&S)
+DLG-439-01,次へ(&N),Next (&N)
+DLG-439-02,戦術シミュレーションモードの終了(&E),Exit Tactical Simulation (&E)
+DLG-442-T,セーブ,Save
+DLG-443-T,一騎討ちモード,Duel Mode
+DLG-443-00,練習試合(&P),Practice Match (&P)
+DLG-443-01,トーナメント(&T),Tournament (&T)
+DLG-443-02,勝ち抜き戦(&S),Survival (&S)
+DLG-443-03,前の選択に戻る(&B),Back (&B)
+DLG-444-T,練習試合,Practice Match
+DLG-444-00,個人戦(&I),Individual (&I)
+DLG-444-01,団体戦(&T),Team (&T)
+DLG-444-02,前の選択に戻る(&B),Back (&B)
+DLG-445-T,個人戦練習試合武将選択,Individual Practice: Select Officers
+DLG-445-01,武将１,Officer 1
+DLG-445-04,ﾕｰｻﾞｰ,Player
+DLG-445-05,ｺﾝﾋﾟｭｰﾀ,Computer
+DLG-445-06,武将２,Officer 2
+DLG-445-09,ﾕｰｻﾞｰ,Player
+DLG-445-10,ｺﾝﾋﾟｭｰﾀ,Computer
+DLG-445-11,決定,OK
+DLG-445-12,中止,Cancel
+DLG-445-13,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-447-T,一騎討ちモード団体戦,Duel Mode: Team Match
+DLG-447-00,３人戦(&T),Three-a-side (&T)
+DLG-447-01,５人戦(&F),Five-a-side (&F)
+DLG-447-02,前の選択に戻る(&B),Back (&B)
+DLG-448-T,団体戦練習試合武将選択,Team Practice: Select Officers
+DLG-448-01,試合方式,Format
+DLG-448-02,総当たり戦,Round Robin
+DLG-448-03,勝ち抜き戦,Survival
+DLG-448-04,チーム１,Team 1
+DLG-448-05,ﾕｰｻﾞｰ,Player
+DLG-448-06,ｺﾝﾋﾟｭｰﾀ,Computer
+DLG-448-12,チーム２,Team 2
+DLG-448-13,ﾕｰｻﾞｰ,Player
+DLG-448-14,ｺﾝﾋﾟｭｰﾀ,Computer
+DLG-448-20,決定,OK
+DLG-448-21,中止,Cancel
+DLG-448-22,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-448-23,先鋒,1st
+DLG-448-24,次鋒,2nd
+DLG-448-25,中堅,3rd
+DLG-448-26,副将,Deputy
+DLG-448-27,大将,Captain
+DLG-448-28,先鋒,1st
+DLG-448-29,次鋒,2nd
+DLG-448-30,中堅,3rd
+DLG-448-31,副将,Deputy
+DLG-448-32,大将,Captain
+DLG-449-T,団体戦結果,Team Match Results
+DLG-450-T,トーナメント,Tournament
+DLG-451-T,一騎討ちモード簡易ウオッチ,Duel Mode Quick Watch
+DLG-452-T,勝ち抜き戦武将選択,Survival: Select Officers
+DLG-452-01,武将１,Officer 1
+DLG-452-04,ﾕｰｻﾞｰ,Player
+DLG-452-05,ｺﾝﾋﾟｭｰﾀ,Computer
+DLG-452-06,決定,OK
+DLG-452-07,中止,Cancel
+DLG-452-08,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-453-T,勝ち抜き戦結果,Survival Results
+DLG-456-T,個人戦トーナメント武将選択,Individual Tournament: Select Officers
+DLG-456-09,略,Abbr.
+DLG-456-10,略,Abbr.
+DLG-456-11,略,Abbr.
+DLG-456-12,略,Abbr.
+DLG-456-13,略,Abbr.
+DLG-456-14,略,Abbr.
+DLG-456-15,略,Abbr.
+DLG-456-16,略,Abbr.
+DLG-456-17,決定,OK
+DLG-456-18,自動(&A),Auto (&A)
+DLG-456-19,中止,Cancel
+DLG-456-20,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-457-T,団体戦トーナメント武将選択,Team Tournament: Select Officers
+DLG-457-00,試合方式,Format
+DLG-457-01,総当たり戦,Round Robin
+DLG-457-02,勝ち抜き戦,Survival
+DLG-457-03,編成,Organize
+DLG-457-04,編成,Organize
+DLG-457-05,編成,Organize
+DLG-457-06,編成,Organize
+DLG-457-07,略,Abbr.
+DLG-457-08,略,Abbr.
+DLG-457-09,略,Abbr.
+DLG-457-10,略,Abbr.
+DLG-457-11,略,Abbr.
+DLG-457-12,略,Abbr.
+DLG-457-13,略,Abbr.
+DLG-457-14,略,Abbr.
+DLG-457-15,決定,OK
+DLG-457-16,自動(&A),Auto (&A)
+DLG-457-17,中止,Cancel
+DLG-457-18,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-457-59,先鋒,1st
+DLG-457-60,次鋒,2nd
+DLG-457-61,中堅,3rd
+DLG-457-62,副将,Deputy
+DLG-457-63,大将,Captain
+DLG-457-64,編成,Organize
+DLG-457-65,編成,Organize
+DLG-457-66,編成,Organize
+DLG-457-67,編成,Organize
+DLG-458-T,団体戦トーナメント武将選択,Team Tournament: Select Officers
+DLG-458-00,試合方式,Format
+DLG-458-01,総当たり戦,Round Robin
+DLG-458-02,勝ち抜き戦,Survival
+DLG-458-03,編成,Organize
+DLG-458-04,編成,Organize
+DLG-458-05,編成,Organize
+DLG-458-06,編成,Organize
+DLG-458-07,略,Abbr.
+DLG-458-08,略,Abbr.
+DLG-458-09,略,Abbr.
+DLG-458-10,略,Abbr.
+DLG-458-11,略,Abbr.
+DLG-458-12,略,Abbr.
+DLG-458-13,略,Abbr.
+DLG-458-14,略,Abbr.
+DLG-458-15,決定,OK
+DLG-458-16,自動(&A),Auto (&A)
+DLG-458-17,中止,Cancel
+DLG-458-18,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-458-43,先鋒,1st
+DLG-458-44,副将,Deputy
+DLG-458-45,大将,Captain
+DLG-458-46,編成,Organize
+DLG-458-47,編成,Organize
+DLG-458-48,編成,Organize
+DLG-458-49,編成,Organize
+DLG-460-T,団体編成,Organize Team
+DLG-460-01,チーム１,Team 1
+DLG-460-07,先鋒,1st
+DLG-460-08,次鋒,2nd
+DLG-460-09,中堅,3rd
+DLG-460-10,副将,Deputy
+DLG-460-11,大将,Captain
+DLG-460-17,決定,OK
+DLG-460-18,中止,Cancel
+DLG-460-19,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-461-T,武将エディタ,Officer Editor
+DLG-461-02,顔変更(&C)...,Change Portrait (&C)...
+DLG-461-03,顔復帰(&B),Restore Portrait (&B)
+DLG-461-04,現在値,Now
+DLG-461-05,最大値,Max
+DLG-461-06,統率,LDR
+DLG-461-09,武力,WAR
+DLG-461-12,知力,INT
+DLG-461-15,政治,POL
+DLG-461-18,魅力,CHR
+DLG-461-21,内経,DomXP
+DLG-461-23,軍経,MilXP
+DLG-461-25,忠誠,LOY
+DLG-461-27,気力,VIG
+DLG-461-29,健康,Health
+DLG-461-31,義理,Duty
+DLG-461-33,野望,Ambition
+DLG-461-35,寿命,Lifespan
+DLG-461-37,冷静,Composure
+DLG-461-39,勇猛,Bravery
+DLG-461-41,主戦,Hawkishness
+DLG-461-43,夢(&Y),Dream (&Y)
+DLG-461-45,成長(&S),Growth (&S)
+DLG-461-47,特殊能力(&T),Special Abilities (&T)
+DLG-461-48,兵法,Tactics
+DLG-461-49,武勇,Valor
+DLG-461-50,都督,Viceroy
+DLG-461-51,交渉,Negotiation
+DLG-461-52,諜報,Espionage
+DLG-461-53,一騎討ち作戦(&I),Duel Tactics (&I)
+DLG-461-54,誘引,Lure
+DLG-461-55,大喝,Roar
+DLG-461-56,必殺,Special
+DLG-461-57,交替,Switch
+DLG-461-58,説得,Persuade
+DLG-461-59,虚報,Bluff
+DLG-461-60,生捕,Capture
+DLG-461-61,一撃,Deathblow
+DLG-461-62,側面,Flank
+DLG-461-63,先制,First Arrow
+DLG-461-64,偽退,Feint
+DLG-461-65,決定,OK
+DLG-461-66,中止,Cancel
+DLG-461-67,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-462-T,都市エディタ,City Editor
+DLG-462-01,群雄,Ruler
+DLG-462-03,太守,Prefect
+DLG-462-05,人口,Population
+DLG-462-07,開発,Farming
+DLG-462-09,商業,Commerce
+DLG-462-11,治安,Order
+DLG-462-13,歩兵,Infantry
+DLG-462-15,騎兵,Cavalry
+DLG-462-17,山岳,Mountain
+DLG-462-19,水軍,Navy
+DLG-462-21,蛮兵,Tribal
+DLG-462-23,鉄騎,Arm.Cav
+DLG-462-25,山越,Shanyue
+DLG-462-27,商人(&B),Merchant (&B)
+DLG-462-29,徴兵可能兵科(&E),Draftable Troop Types (&E)
+DLG-462-30,騎兵,Cavalry
+DLG-462-31,山岳,Mountain
+DLG-462-32,水軍,Navy
+DLG-462-33,蛮兵,Tribal
+DLG-462-34,鉄騎,Arm.Cav
+DLG-462-35,山越,Shanyue
+DLG-462-36,決定,OK
+DLG-462-37,中止,Cancel
+DLG-462-38,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-462-39,歩兵,Infantry
+DLG-463-T,群雄エディタ,Ruler Editor
+DLG-463-00,決定,OK
+DLG-463-01,中止,Cancel
+DLG-463-04,官爵,Title
+DLG-463-05,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-463-06,金,Gold
+DLG-463-08,兵糧,Food
+DLG-463-10,人徳,Virtue
+DLG-463-12,勢力名,Force Name
+DLG-463-14,勢力名は全角４文字まで\n入力できます,Force name: up to\n8 letters
+DLG-464-T,新アイテム作成,Create Item
+DLG-464-01,名称,Name
+DLG-464-03,グラフィック変更(&G)...,Change Graphic (&G)...
+DLG-464-04,種類,Type
+DLG-464-05,地図,Map
+DLG-464-06,武具,Weapon
+DLG-464-07,兵書,Mil. Text
+DLG-464-08,史書,History
+DLG-464-09,玉璽,Seal
+DLG-464-10,名馬,Steed
+DLG-464-11,医書,Med. Text
+DLG-464-12,暗器,Hidden
+DLG-464-13,武力アップ\n０１２３４５６７８９０１２３４５６７８９０１２３４５６７,WAR Up\n012345678901234567890123456789
+DLG-464-14,能力上昇値,Stat Bonus
+DLG-464-16,忠誠上昇値,Loyalty Bonus
+DLG-464-18,所有武将,Owner
+DLG-464-21,所有武将,Owner
+DLG-464-23,統率,LDR
+DLG-464-25,武力,WAR
+DLG-464-27,知力,INT
+DLG-464-29,政治,POL
+DLG-464-31,魅力,CHR
+DLG-464-33,決定,OK
+DLG-464-34,中止,Cancel
+DLG-464-35,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-464-37,名称は全角６文字まで\n入力できます,Name: up to\n12 letters
+DLG-465-T,新アイテム登録,Register Items
+DLG-465-03,登録済ｱｲﾃﾑ数,Registered
+DLG-465-07,決定,OK
+DLG-465-08,中止,Cancel
+DLG-465-09,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-467-T,歴史イベントコレクション,Historical Event Collection
+DLG-467-12,中止,Cancel
+DLG-467-13,ﾍﾙﾌﾟ(&H),Help (&H)
+DLG-468-T,新アイテム登録グラフィック選択,Select Item Graphic
+DLG-468-01,中止,Cancel
+DLG-472-00,中止,Cancel
+DLG-473-T,官爵事典,Title Encyclopedia
+DLG-473-00,終了(&X),Close (&X)
+DLG-474-T,将軍位事典,General Rank Encyclopedia
+DLG-474-00,終了(&X),Close (&X)
+DLG-475-T,都市事典,City Encyclopedia
+DLG-475-00,終了(&X),Close (&X)
+DLG-476-T,古戦場事典,Battlefield Encyclopedia
+DLG-476-00,終了(&X),Close (&X)
+DLG-30721-T,新規,New
+DLG-30721-00,新規(&N) ,New (&N)
+DLG-30721-03,ｷｬﾝｾﾙ,Cancel
+DLG-30721-04,ﾍﾙﾌﾟ(&H),Help (&H)
+STR-1,決定,OK
+STR-2,中止,Cancel
+STR-6,終了\n終了,Exit\nExit
+STR-123,三國志Ⅵ パワーアップキット\n\n\n\n\n\n,Romance of the Three Kingdoms VI with Power Up Kit\n\n\n\n\n\n
+STR-1264,全武将,All Officers
+STR-1267,都市武将,City Officers
+STR-1367,太守　太守武将,Prefect
+STR-1492,部隊長名,Unit Leader
+STR-20110,群雄名,Ruler
+STR-20112,君主総兵士数,Ruler Troops
+STR-20113,軍師,Strategist
+STR-20114,金,Gold
+STR-20115,米,Food
+STR-20117,行動可能武将,Ready Officers
+STR-20121,所在武将数,Officers Present
+STR-20124,情報,Info
+STR-20125,人徳,Virtue
+STR-20126,在野,Free Officers
+STR-20130,開発,Farming
+STR-20131,商業,Commerce
+STR-20132,治安,Order
+STR-20133,最大開発力,Max Farming
+STR-20134,最大商業力,Max Commerce
+STR-20135,人口,Population
+STR-20136,歩兵,Infantry
+STR-20137,騎兵,Cavalry
+STR-20139,都市総兵士数,City Troops
+STR-20140,山岳,Mountain
+STR-20142,水軍兵,Navy
+STR-20143,鉄騎兵,Armored Cavalry
+STR-20144,山越兵,Shanyue Troops
+STR-20170,本拠名,Base
+STR-20171,蛮族兵,Tribal Troops
+STR-32001,人事,Personnel
+STR-32005,内政,Domestic
+STR-32007,軍事,Military
+STR-32009,外交,Diplomacy
+STR-32010,出陣,Sortie
+STR-32012,一騎討ちのﾃﾞﾊﾞｯｸﾞ\n一騎討ち,Duel debug\nDuel
+STR-32013,計略,Schemes
+STR-32015,特別,Special
+STR-32019,休養\nターンを終了します,Rest\nEnd the turn
+STR-32021,徴兵,Draft
+STR-32025,罠,Traps
+STR-32026,移動,Move
+STR-32027,将兵,Troops
+STR-32028,武将,Officers
+STR-32029,捜索,Search
+STR-32030,登用,Recruit
+STR-32031,任免,Appoint
+STR-32032,アイテム,Items
+STR-32040,軍師,Strategist
+STR-32041,太守,Prefect
+STR-32043,将軍,General
+STR-32045,諜報,Espionage
+STR-32047,解雇,Dismiss
+STR-32051,進行\nターンを終了します,Proceed\nEnd the turn
+STR-32052,退却\n退却します,Retreat\nRetreat
+STR-32053,作敵,Sow Discord
+STR-32054,駆虎,Rival Tigers
+STR-32055,扇動,Incite
+STR-32056,流言,Rumor
+STR-32057,偽報,False Report
+STR-32064,勧告,Demand Surrender
+STR-32068,埋伏,Infiltrate
+STR-32069,同盟,Alliance
+STR-32070,破棄,Break Alliance
+STR-32078,捕虜,Captives
+STR-32082,中国地図／都市切替\n中国地図／都市切替,Toggle China map / city view\nToggle China map / city view
+STR-32083,取引,Trade
+STR-32084,会見,Meeting
+STR-32085,官爵,Title
+STR-32086,謁見,Audience
+STR-32097,移転,Relocate Base
+STR-32098,ｾｰﾌﾞ\nデータをセーブします,Save\nSave the game
+STR-32099,ﾛｰﾄﾞ\nデータをロードします,Load\nLoad a saved game
+STR-32108,登録武将の作成を行います\n新規武将登録,Create a new registered officer\nNew Officer
+STR-32843,イベントアニメ再生\nイベントアニメ,Play event animation\nEvent Animation
+STR-32844,都市にいる武将をみる,View the officers in a city
+STR-32845,命令をパスします\n命令をパスします,Pass the command\nPass the command
+STR-32847,群雄年表\n群雄年表を表示します,Ruler Chronology\nShow the ruler chronology
+STR-32858,傑士回顧録\n傑士回顧録を表示します,Heroes' Memoirs\nShow the Heroes' Memoirs
+STR-32861,部隊\n部隊情報の表示/非表示,Units\nShow/hide unit info
+STR-32862,地形\n地形情報の表示/非表示,Terrain\nShow/hide terrain info
+STR-32869,一騎討ちのｱﾆﾒｰｼｮﾝのﾃｽﾄを行います\n一騎討ちｱﾆﾒｰｼｮﾝﾃｽﾄ,Test the duel animation\nDuel Animation Test
+STR-32884,本拠\n本拠の都市ウィンドウを表示します,Base\nShow the city window of your base
+STR-32940,増援,Reinforce
+STR-32941,属領\n属領の都市ウィンドウを表示します,Territories\nShow the city window of your territories
+STR-32983,ﾍﾙﾌﾟﾄﾋﾟｯｸの検索,Search Help topics
+STR-32985,ﾍﾙﾌﾟﾄﾋﾟｯｸの検索,Search Help topics
+STR-32986,状況に応じたｵﾝﾗｲﾝﾄﾞｷｭﾒﾝﾄを表示,Show context-sensitive help
+STR-32991,ﾍﾙﾌﾟの目次を表示,Show Help contents
+STR-32996,ﾍﾙﾌﾟ\nヘルプを表示します,Help\nShow Help
+STR-32997,部隊一覧\n部隊を一覧選択できます,Unit List\nSelect a unit from a list
+STR-33001,ﾍﾙﾌﾟ\nヘルプを表示します,Help\nShow Help
+STR-57345,ﾚﾃﾞｨ,Ready
+STR-57600,新規にﾌｧｲﾙを作成\n新規ﾌｧｲﾙ,Create a new file\nNew File
+STR-57601,既存のﾌｧｲﾙを開く\n開く,Open an existing file\nOpen
+STR-57602,作業中のﾌｧｲﾙを閉じる\n閉じる,Close the current file\nClose
+STR-57603,作業中のﾌｧｲﾙを保存\n保存,Save the current file\nSave
+STR-57604,作業中のﾌｧｲﾙに名前を付けて保存\n名前をつけて保存,Save the current file under a new name\nSave As
+STR-57616,指定のﾌｧｲﾙを開く,Open this file
+STR-57617,指定のﾌｧｲﾙを開く,Open this file
+STR-57618,指定のﾌｧｲﾙを開く,Open this file
+STR-57619,指定のﾌｧｲﾙを開く,Open this file
+STR-57620,指定のﾌｧｲﾙを開く,Open this file
+STR-57621,指定のﾌｧｲﾙを開く,Open this file
+STR-57622,指定のﾌｧｲﾙを開く,Open this file
+STR-57623,指定のﾌｧｲﾙを開く,Open this file
+STR-57624,指定のﾌｧｲﾙを開く,Open this file
+STR-57625,指定のﾌｧｲﾙを開く,Open this file
+STR-57626,指定のﾌｧｲﾙを開く,Open this file
+STR-57627,指定のﾌｧｲﾙを開く,Open this file
+STR-57628,指定のﾌｧｲﾙを開く,Open this file
+STR-57629,指定のﾌｧｲﾙを開く,Open this file
+STR-57630,指定のﾌｧｲﾙを開く,Open this file
+STR-57631,指定のﾌｧｲﾙを開く,Open this file
+STR-57632,選択範囲を消去\n消去,Erase the selection\nErase
+STR-57633,すべて消去\nすべて消去,Erase everything\nErase All
+STR-57634,選択範囲をｺﾋﾟｰしてｸﾘｯﾌﾟﾎﾞｰﾄﾞに保存\nｺﾋﾟ-,Copy the selection to the Clipboard\nCopy
+STR-57635,選択範囲を切り取ってｸﾘｯﾌﾟﾎﾞｰﾄﾞに保存\n切り取り,Cut the selection to the Clipboard\nCut
+STR-57636,指定した文字列の検索\n検索,Find the specified text\nFind
+STR-57637,ｸﾘｯﾌﾟﾎﾞｰﾄﾞの内容を貼り付け\n貼り付け,Paste from the Clipboard\nPaste
+STR-57640,直前に行った動作を繰り返す\nﾘﾋﾟｰﾄ,Repeat the last action\nRepeat
+STR-57641,指定した文字列を他の文字列で置換\n置換,Replace the specified text with different text\nReplace
+STR-57642,ﾌｧｲﾙ全体を選択\nすべて選択,Select the entire file\nSelect All
+STR-57643,直前に行った動作を元に戻す\n元に戻す,Undo the last action\nUndo
+STR-57644,直前に行った動作を繰り返す\nやり直し,Redo the previously undone action\nRedo
+STR-57653,作業中のｳｨﾝﾄﾞｳを分割\n分割,Split the active window\nSplit
+STR-57664,ﾌﾟﾛｸﾞﾗﾑの情報、ﾊﾞｰｼﾞｮﾝそして著作権を表示\nﾊﾞｰｼﾞｮﾝ情報,"Show program information, version and copyright\nAbout"
+STR-57665,ｱﾌﾟﾘｹｰｼｮﾝを終了し、ﾌｧｲﾙの保存を指示\n終了,Quit the application; prompts to save files\nExit
+STR-57680,次のｳｨﾝﾄﾞｳに切り替える\n次ﾍﾟｰｼﾞ,Switch to the next window\nNext Page
+STR-57681,前のｳｨﾝﾄﾞｳに切り替える\n前ﾍﾟｰｼﾞ,Switch to the previous window\nPrevious Page
+STR-59140,上書,OVR
+STR-59141,記録,REC
+STR-59142,ｶﾅ,KANA
+STR-59392,ﾂｰﾙ ﾊﾞｰの表示/非表示\nﾂｰﾙ ﾊﾞｰの表示/非表示,Show or hide the toolbar\nToggle Toolbar
+STR-59393,ｽﾃｰﾀｽ ﾊﾞｰの表示/非表示\nｽﾃｰﾀｽ ﾊﾞｰの表示/非表示,Show or hide the status bar\nToggle Status Bar
+STR-61184,ｳｨﾝﾄﾞｳのｻｲｽﾞを変更,Change the window size
+STR-61185,ｳｨﾝﾄﾞｳの位置を変更,Change the window position
+STR-61186,ｳｨﾝﾄﾞｳをｱｲｺﾝ化する,Minimize the window
+STR-61187,ｳｨﾝﾄﾞｳを最大表示にする,Maximize the window
+STR-61188,次のｳｨﾝﾄﾞｳに切り替える,Switch to the next window
+STR-61189,前のｳｨﾝﾄﾞｳに切り替える,Switch to the previous window
+STR-61190,作業中のｳｨﾝﾄﾞｳを閉じ、変更したﾌｧｲﾙの保存を指示,Close the active window; prompts to save files
+STR-61202,ｳｨﾝﾄﾞｳを通常のｻｲｽﾞに戻す,Restore the window to normal size
+STR-61203,ｱﾌﾟﾘｹｰｼｮﾝの切り替え,Switch applications
+STR-61207,・体力が尽きるまで戦う\n・敵が退却したら追いかけ\n　逃がすと矢を放つ\n・誘引・交替・偽退却は\n　使用不可\n・敵の誘引・生捕り・偽退却\n　に掛かりやすい,"- Fights until out of stamina\n- Chases a retreating enemy and\n  shoots arrows if it escapes\n- Cannot use Lure, Switch or\n  Feigned Retreat\n- Vulnerable to enemy Lure,\n  Capture and Feigned Retreat"
+STR-61208,・体力２０を切ると退却\n・敵が退却したら追いかける\n・最も標準的な方針,- Retreats below 20 stamina\n- Chases a retreating enemy\n- The most standard policy
+STR-61209,・体力３０を切ると退却\n・敵を怪我させない\n・敵が退却したら追いかける\n・大喝・生捕り・暗器・誘引\n　のみ使用可能\n・生捕りは他の方針より\n　成功しやすい,"- Retreats below 30 stamina\n- Does not wound the enemy\n- Chases a retreating enemy\n- Can only use Roar, Capture,\n  Hidden Weapon and Lure\n- Capture succeeds more often\n  than with other policies"
+STR-61210,・体力５０を切ると退却\n・退却成功率も最も高い\n・敵が退却しても追いかけず\n　誘引・偽退却に掛からない\n・暗器・一撃必殺・必殺技・\n　先制弓矢は使用不可\n・敵の大喝に掛かりやすい,"- Retreats below 50 stamina\n- Highest retreat success rate\n- Does not chase a retreating\n  enemy; immune to Lure and\n  Feigned Retreat\n- Cannot use Hidden Weapon,\n  Deathblow, Special Attack or\n  First Arrow\n- Vulnerable to enemy Roar"
+STR-61211,・敵を大声で一喝する\n・敵の体力が少ないほど\n　成功しやすい\n・勇猛な武将には通じにくい,- Roars at the enemy\n- More likely to work the lower\n  the enemy's stamina\n- Rarely works on brave officers
+STR-61212,・突き落として生け捕る\n・双方の体力差が成功率に\n　影響する\n・必殺技に打ち消される,- Knocks the enemy off his horse\n  and captures him\n- Success depends on the\n  stamina difference\n- Cancelled by Special Attack
+STR-61213,・暗器を投げて生け捕る\n・弐回目以降は側面攻撃に\n　打ち消される\n・一撃必殺を打ち消す\n・投げてもなくしたりはしない,- Throws a hidden weapon to\n  capture the enemy\n- From the 2nd round on it is\n  cancelled by Flank Attack\n- Cancels Deathblow\n- The weapon is never lost
+STR-61214,・伏兵によって生け捕る\n・自分の体力が少ないほど\n　敵は引っかかりやすい\n・伏兵が取り逃がすと\n　そのまま引き分け\n・壱回目は使用不可\n・必殺技に打ち消される,"- Captures the enemy with\n  hidden troops\n- The lower your stamina, the\n  likelier the enemy falls for it\n- If the ambush fails, the duel\n  ends in a draw\n- Not usable in the 1st round\n- Cancelled by Special Attack"
+STR-61215,・退却して同じ軍団の武将と\n　交替してもらう\n・近くに同じ軍団の武将が\n　いないと使用できない,- Retreats and lets an officer\n  of the same corps take over\n- Only usable if such an\n  officer is nearby
+STR-61216,・敵を説得し退却させる\n・敵の忠誠度、双方の夢\n　などで成功率が決まる,- Persuades the enemy to retreat\n- Success depends on the enemy's\n  loyalty and both officers' dreams
+STR-61217,・壱回目のみ使用可\n・一撃で倒せるが外すと\n　反撃される\n・暗器・先制弓矢・側面攻撃\n　に打ち消される,"- Only usable in the 1st round\n- Defeats the enemy in one blow,\n  but a miss invites a counter\n- Cancelled by Hidden Weapon,\n  First Arrow and Flank Attack"
+STR-61218,・敵の攻撃をかわしながら\n　攻撃する\n・敵の暗器(弐回目以降)・\n　一撃必殺・必殺技を打ち\n　消し、そのときに限って\n　絶大な威力を発揮する,"- Attacks while dodging the\n  enemy's attack\n- Cancels Hidden Weapon (from\n  the 2nd round), Deathblow and\n  Special Attack, dealing\n  tremendous damage when it does"
+STR-61219,・強力な破壊力を持つ大技\n・体力が３０未満のときに\n　使うと、更に威力倍増\n・生捕り・誘引を打ち消す\n・側面攻撃に打ち消される,- A devastating special attack\n- Power doubles when used below\n  30 stamina\n- Cancels Capture and Lure\n- Cancelled by Flank Attack
+STR-61220,・壱回目のみ使用可\n・敵が近づく前に矢を放つ\n・一撃必殺を打ち消し\n　その場合の矢は必ず命中,"- Only usable in the 1st round\n- Shoots an arrow before the\n  enemy closes in\n- Cancels Deathblow, and then\n  the arrow always hits"
+STR-61221,・退却を偽って敵を誘い\n　追ってきた敵に矢を放つ\n・壱回目は使用不可\n・必殺技に打ち消される,"- Feigns retreat to lure the\n  enemy, then shoots arrows at\n  the pursuer\n- Not usable in the 1st round\n- Cancelled by Special Attack"
+STR-61222,・敵に虚報を流し退却させる\n・双方の知力差が成功率に\n　影響する,- Feeds the enemy a false report\n  to make him retreat\n- Success depends on the\n  difference in Intelligence
+STR-61440,開く,Open
+STR-61441,名前を付けて保存,Save As
+STR-61442,すべてのﾌｧｲﾙ (*.*),All Files (*.*)
+STR-61443,無題,Untitled
+STR-61446,無題のﾌｧｲﾙ,Untitled File
+STR-61457,非表示(&H),&Hide
+STR-61472,ｴﾗｰ ﾒｯｾｰｼﾞはありません。,No error message is available.
+STR-61473,ｻﾎﾟｰﾄされていない操作を実行しました。,An unsupported operation was attempted.
+STR-61474,必要なﾘｿｰｽを利用できませんでした。,A required resource was unavailable.
+STR-61475,ﾒﾓﾘが不足しています。,Out of memory.
+STR-61476,不明なｴﾗｰが発生しました。,An unknown error has occurred.
+STR-61696,無効なﾌｧｲﾙ名です。,Invalid filename.
+STR-61697,ﾄﾞｷｭﾒﾝﾄを開くことに失敗しました。,Failed to open document.
+STR-61698,ﾄﾞｷｭﾒﾝﾄの保存に失敗しました。,Failed to save document.
+STR-61699,%1 への変更を保存しますか?,Save changes to %1?
+STR-61700,空のﾄﾞｷｭﾒﾝﾄの作成に失敗しました。,Failed to create empty document.
+STR-61701,ﾌｧｲﾙが大きすぎて開けません。,The file is too large to open.
+STR-61702,印刷ｼﾞｮﾌﾞを開始できませんでした。,Could not start print job.
+STR-61703,ﾍﾙﾌﾟの起動に失敗しました。,Failed to launch help.
+STR-61704,ｱﾌﾟﾘｹｰｼｮﾝの内部ｴﾗｰです。,Internal application error.
+STR-61705,ｺﾏﾝﾄﾞの実行に失敗しました。,Command failed.
+STR-61706,ﾒﾓﾘ不足のため実行できません。,Insufficient memory to perform operation.
+STR-61707,ｼｽﾃﾑ ﾚｼﾞｽﾄﾘ ｴﾝﾄﾘは削除されています。また、INI ﾌｧｲﾙがある場合は、INI ﾌｧｲﾙも削除されました。,System registry entries have been removed and the INI file (if any) was deleted.
+STR-61708,一部のｼｽﾃﾑ ﾚｼﾞｽﾄﾘ ｴﾝﾄﾘ (または INI ﾌｧｲﾙ) は削除されませんでした。,Not all of the system registry entries (or INI file) were removed.
+STR-61709,このﾌﾟﾛｸﾞﾗﾑにはﾌｧｲﾙ %s が必要ですがこのｼｽﾃﾑ上に見つかりませんでした。,"This program requires the file %s, which was not found on this system."
+STR-61710,このﾌﾟﾛｸﾞﾗﾑは欠落ｴｸｽﾎﾟｰﾄ %s にﾌｧｲﾙ %s 内でﾘﾝｸされています。このｺﾝﾋﾟｭｰﾀは互換性のないﾊﾞｰｼﾞｮﾝの %s を含んでいる可能性があります。,This program is linked to the missing export %s in the file %s. This machine may have an incompatible version of %s.
+STR-61712,整数を入力してください。,Please enter an integer.
+STR-61713,数字を入力してください。,Please enter a number.
+STR-61714,%1 から %2 までの整数を入力してください。,Please enter an integer between %1 and %2.
+STR-61715,%1 から %2 までの数字を入力してください。,Please enter a number between %1 and %2.
+STR-61716,%1 文字以内で入力してください。,Please enter no more than %1 characters.
+STR-61717,ﾎﾞﾀﾝを選択してください。,Please select a button.
+STR-61718,0 から 255 までの整数を入力してください。,Please enter an integer between 0 and 255.
+STR-61719,正の整数を入力してください。,Please enter a positive integer.
+STR-61720,日付/時刻を入力してください。,Please enter a date and/or time.
+STR-61721,通貨型を入力してください。,Please enter a currency.
+STR-61728,予期しないﾌｧｲﾙ形式です。,Unexpected file format.
+STR-61729,%1\nこのﾌｧｲﾙが見つかりません。\nﾊﾟｽとﾌｧｲﾙ名が正しいかどうか確認してださい。,%1\nCannot find this file.\nPlease verify that the correct path and file name are given.
+STR-61730,出力先のﾃﾞｨｽｸ ﾄﾞﾗｲﾌﾞの空き容量が不足しています。,Destination disk drive is full.
+STR-61731,%1 は使用中のため、読み取れません。,"Unable to read from %1, it is opened by someone else."
+STR-61732,%1 は使用中または読み取り専用のため、書き込めません。,"Unable to write to %1, it is read-only or opened by someone else."
+STR-61733,%1 の読み取り中に予期しないｴﾗｰが発生しました。,An unexpected error occurred while reading %1.
+STR-61734,%1 の書き込み中に予期しないｴﾗｰが発生しました。,An unexpected error occurred while writing %1.
+STR-61836,書き込み専用ﾌﾟﾛﾊﾟﾃｨからは読み取れません。,Unable to read write-only property.
+STR-61837,読み取り専用ﾌﾟﾛﾊﾟﾃｨには書き込めません。,Unable to write read-only property.
+STR-61840,ﾒｰﾙ ｼｽﾃﾑ ｻﾎﾟｰﾄを読み込めません。,Unable to load mail system support.
+STR-61841,ﾒｰﾙ ｼｽﾃﾑ DLL が無効です。,Mail system DLL is invalid.
+STR-61842,ﾒｰﾙの送信に失敗しました。,Send Mail failed to send message.
+STR-61856,ｴﾗｰはありませんでした。,No error occurred.
+STR-61857,%1 へのｱｸｾｽ中に不明なｴﾗｰが発生しました。,An unknown error occurred while accessing %1.
+STR-61858,%1 が見つかりませんでした。,%1 was not found.
+STR-61859,%1 には無効なﾊﾟｽが含まれています。,%1 contains an invalid path.
+STR-61860,開いているﾌｧｲﾙが多すぎるため、%1 を開けませんでした。,%1 could not be opened because there are too many open files.
+STR-61861,%1 へのｱｸｾｽは拒否されました。,Access to %1 was denied.
+STR-61862,%1 へ無効なﾌｧｲﾙ ﾊﾝﾄﾞﾙが関連付けられていました。,An invalid file handle was associated with %1.
+STR-61863,現在のﾃﾞｨﾚｸﾄﾘ %1 は削除できませんでした。,%1 could not be removed because it is the current directory.
+STR-61864,%1 を作成できませんでした。そのﾃﾞｨﾚｸﾄﾘはいっぱいです。,%1 could not be created because the directory is full.
+STR-61865,%1 のｼｰｸに失敗しました。,Seek failed on %1.
+STR-61866,%1 へのｱｸｾｽ中にﾊｰﾄﾞｳｪｱ I/O ｴﾗｰが報告されました。,A hardware I/O error was reported while accessing %1.
+STR-61867,%1 へのｱｸｾｽ中に共有違反が発生しました。,A sharing violation occurred while accessing %1.
+STR-61868,%1 へのｱｸｾｽ中にﾛｯｸ違反が発生しました。,A locking violation occurred while accessing %1.
+STR-61869,%1 へのｱｸｾｽ中にﾃﾞｨｽｸがいっぱいになりました。,Disk full while accessing %1.
+STR-61870,%1 の末尾以降にｱｸｾｽしようとしました。,An attempt was made to access %1 past its end.
+STR-61872,ｴﾗｰはありませんでした。,No error occurred.
+STR-61873,%1 へのｱｸｾｽ中に不明なｴﾗｰが発生しました。,An unknown error occurred while accessing %1.
+STR-61874,%1 の読み取り中に書き込もうとしました。,An attempt was made to write to %1 while it was being read.
+STR-61875,%1 の末尾以降にｱｸｾｽしようとしました。,An attempt was made to access %1 past its end.
+STR-61876,%1 へ書き込み中に読み取ろうとしました。,An attempt was made to read from %1 while it was being written.
+STR-61877,%1 の形式が正しくありません。,%1 has an incorrect format.
+STR-61878,%1 は予期しないｵﾌﾞｼﾞｪｸﾄを含んでいます。,%1 contained an unexpected object.
+STR-61879,%1 は不正なｽｷｰﾏを含んでいます。,%1 contains an incorrect schema.
+STR-61888,ﾋﾟｸｾﾙ,pixels

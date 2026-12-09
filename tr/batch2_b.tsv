@@ -1,0 +1,369 @@
+これはﾃﾞﾊﾞｯｸﾞ用のｺﾏﾝﾄﾞです\n戦闘を強制的に終了しますがよろしいですか？	This is a debug command.\nForce the battle to end?
+%sに敵軍団が侵攻してきました	An enemy corps has invaded %s
+%s様、いかがなさいますか	Lord %s, what are your orders?
+焦土	Scorched Earth
+帝都	Imperial Capital
+民	People
+・・・	...
+－－軍	-- Army
+守城軍	Garrison
+（防御度%d）	(Defense %d)
+座標（%d、%d）　%s　/　%s	Position (%d, %d)  %s / %s
+座標（%d、%d）　%s%s	Position (%d, %d)  %s%s
+（%s%s）	(%s%s)
+埋伏武将	Infiltrator
+作敵武将	Agent
+暑さ	Heat
+むし暑さ	Humidity
+寒さ	Cold
+相場が安いので\n買い時ではありますな	Prices are low,\nso now is a good time to buy.
+今は相場が高いですが\nいたしかたありませんな	Prices are high right now,\nbut it can't be helped.
+地図	Map
+武具	Weapon
+兵書	Mil. Text
+奇書	Mystic Text
+玉璽	Imperial Seal
+名馬	Steed
+医書	Med. Text
+史書	History
+治癒	Healing
+－	-
+－－－－－－－	-------
+効果 %s 健康が１カ月で回復	Effect: %s  Health recovers in 1 month
+効果 \n退却確率上昇	Effect:\nBetter retreat chance
+効果 %s 100\n群雄のみ有効	Effect: %s 100\nRulers only
+効果 一騎討ち\n作戦「暗器」	Effect: Duel\ntactic "Hidden Weapon"
+効果 %s +%d	Effect: %s +%d
+このアイテムに関する説明はありません	No description for this item
+－－－－－－	------
+%sの戦績 : %d戦 %d勝	%s's record: %d duels, %d wins
+捨て身で突進	All-out charge
+強気に攻撃	Attack boldly
+絶対生け捕る	Capture at all costs
+護身を重視	Play it safe
+通常攻撃	Normal attack
+団体戦練習試合	Team Practice Match
+団体戦トーナメント	Team Tournament
+団体戦練習試合対戦カード	Team Practice Pairings
+団体戦トーナメント対戦カード	Team Tournament Pairings
+副将	Deputy
+団体戦練習試合武将選択	Team Practice: Select Officers
+個人戦練習試合対戦カード	Individual Practice Pairing
+個人戦練習試合対戦結果	Individual Practice Result
+個人戦トーナメント対戦カード	Individual Tournament Pairings
+個人戦トーナメント対戦結果	Individual Tournament Results
+引き分け再試合対戦カード	Rematch Pairing
+引き分け再試合対戦結果	Rematch Result
+勝ち抜き戦対戦カード	Survival Pairings
+勝ち抜き戦対戦結果	Survival Results
+練習試合	Practice Match
+トーナメント	Tournament
+操	Ctrl
+見	Watch
+略	Auto
+団体編成	Organize Team
+個人戦トーナメント	Individual Tournament
+個人戦トーナメント結果	Individual Tournament Results
+団体戦トーナメント結果	Team Tournament Results
+developing : 武将詳細情報を開きます	developing : opens officer details
+入力された作戦数が多すぎます.\n「%s」方針の最大使用作戦数は %dです	Too many tactics selected.\nThe "%s" policy allows at most %d.
+%sと交替する事になりますがよろしいですか？	%s will take over. Is that all right?
+ｱﾆﾒ No.%03d	Anim No.%03d
+！！！	!!!
+CG番号	Graphic No.
+効果	Effect
+所有	Owner
+次のｱｲﾃﾑ	Next Item
+一騎討ち作戦	Duel Tactic
+情報	Info
+アイテム選択	Select Item
+%4s太守 %4s	%4s Prefect %4s
+%4s太守 ----	%4s Prefect ----
+内政	Domestic
+矢	Arrow
+全	All
+将軍	General
+－－－－－	-----
+ｼﾅﾘｵ%s  %3d年  %s	Scenario %s  %3d  %s
+入力文字列は無効です。	Invalid input.
+変更しますか	Apply the changes?
+文字入力（全角 %d 文字まで）	Enter text (up to %d characters)
+文字入力（半角 %d 文字まで）	Enter text (up to %d characters)
+統率上昇	LDR Up
+統率上昇値	LDR Bonus
+武力上昇	WAR Up
+武力上昇値	WAR Bonus
+知力上昇	INT Up
+知力上昇値	INT Bonus
+政治上昇	POL Up
+政治上昇値	POL Bonus
+魅力 100\n群雄のみ有効	CHR 100\nRulers only
+退却確率上昇	Better retreat chance
+治癒\n健康が１カ月で回復	Healing\nHealth recovers in 1 month
+一騎討ち作戦「暗器」	Duel tactic "Hidden Weapon"
+新規アイテムの作成 (Alt+N)	Create a new item (Alt+N)
+登録アイテムの変更 (Alt+E)	Edit a registered item (Alt+E)
+登録アイテムの削除 (Alt+D)	Delete a registered item (Alt+D)
+登録されているアイテムのリスト	Registered items
+データを更新してもよろしいですか？	Save the changes?
+登録アイテムデータのセーブに失敗しました	Failed to save the registered item data
+新アイテム登録を中止してもよろしいですか？	Stop registering items?
+シナリオデータのロードに失敗しました	Failed to load the scenario data
+覇	Might
+礼	Courtesy
+和	Harmony
+虎	Tiger
+象	Elephant
+犬	Dog
+鷲	Eagle
+鷹	Hawk
+隼	Falcon
+黒・白	Black & White
+赤・青	Red & Blue
+黄	Yellow
+早暁	Dawn
+真昼	Noon
+黄昏	Dusk
+冬	Winter
+夏	Summer
+春・秋	Spring & Autumn
+白虎	White Tiger
+青龍	Azure Dragon
+朱雀	Vermilion Bird
+酒	Wine
+詩	Poetry
+琴	Music
+博学な友	A learned friend
+正直な友	An honest friend
+誠実な友	A sincere friend
+忠義	Loyalty
+尊敬	Respect
+教養	Learning
+君臣	Lord and vassal
+親子	Parent and child
+夫婦	Husband and wife
+仁・義	Benevolence & Justice
+礼・智・信	Courtesy, Wisdom & Trust
+忠・孝・悌	Loyalty, Piety & Respect
+師に従順	Obey one's teacher
+親に孝行	Honor one's parents
+賢に尊敬	Respect the wise
+日輪	The sun
+明月	The bright moon
+群星	The stars
+即断即決	Decide at once
+徹底議論	Debate thoroughly
+妥協案	Seek a compromise
+自分自身	Myself
+父母	My parents
+我が子	My children
+学問の師	My teacher
+見捨てる	Abandon him
+諫言する	Remonstrate
+傍観する	Stand aside
+容姿・容貌	Looks
+誠実さ	Sincerity
+知識・弁論	Knowledge & eloquence
+明晰な主君	A wise lord
+有能な臣下	Able vassals
+勤勉な民草	Diligent people
+土地	Land
+民衆	The people
+飢饉	Famine
+無謀な戦争	Reckless war
+疫病	Plague
+覇道	The way of force
+王道	The way of virtue
+中道	The middle way
+権力	Power
+秩序	Order
+平和	Peace
+天の時	Heaven's timing
+人の和	Human harmony
+地の利	Advantage of terrain
+騎馬	Cavalry
+歩卒	Foot soldiers
+水軍	Navy
+将の武勇	The general's valor
+兵の士気	The troops' morale
+敵の情報	Knowing the enemy
+殷の紂王	King Zhou of Shang
+周の文王	King Wen of Zhou
+太公望子牙	Jiang Ziya
+楚の項羽	Xiang Yu of Chu
+漢の劉邦	Liu Bang of Han
+斉の韓信	Han Xin of Qi
+勇武の韓信	Han Xin the valiant
+策略の張良	Zhang Liang the strategist
+政事の蕭何	Xiao He the statesman
+対象武将選択	Select Officer
+将軍位を与えられる武将がおりません	No officer can be given a general rank
+実行可能な武将がおりません	No officer is available
+滅ぼして新王朝を立てるべき	Overthrow it and found a new dynasty
+漢室の復興が第一	Restoring the Han comes first
+何も干渉しないのが得策	Best not to interfere
+%sの意見に賛成です	I agree with %s
+意見を確認する	Hear the opinions
+意見を採択する	Adopt the proposal
+保留する	Defer
+武将意見：同上	Opinion: Same
+武将意見：賛成	Opinion: For
+武将意見：%sを後継者とする	Opinion: %s as heir
+武将意見：保留	Opinion: Undecided
+武将意見：反対	Opinion: Against
+派閥解消確率(%s)(%d)	Faction break-up chance (%s)(%d)
+評定出席武将選択（６人）	Select Council Attendees (6)
+評定をとりやめますか	Cancel the council?
+評定は中止されました	The council was cancelled
+顔番号表示：	Portrait No.:
+燕	Yan
+斉	Qi
+魏	Wei
+趙	Zhao
+晋	Jin
+楚	Chu
+魯	Lu
+衛	Wei
+鄭	Zheng
+宋	Song
+陳	Chen
+韓	Han
+周	Zhou
+秦	Qin
+涼	Liang
+漢	Han
+蜀	Shu
+巴	Ba
+唐	Tang
+呉	Wu
+越	Yue
+蔡	Cai
+代	Dai
+蛮	Man
+成	Cheng
+新しく本拠を選択してください	Select a new base
+群雄名	Ruler
+勢力名	Force
+総兵力	Troops
+軍師	Strategist
+共同群雄	Joint Ruler
+共同都市	Joint City
+攻込群雄	Invading Ruler
+本拠	Base
+討伐相手	Punish Target
+討伐期間	Punish Term
+敵対群雄	Hostile Ruler
+従属先	Overlord
+情報力	Intel
+ﾕｰｻﾞｰ	Player
+派閥武将	Faction Officer
+派閥ｶｳﾝﾀｰ	Faction Counter
+皇帝	Emperor
+敵対心	Hostility
+敵対度	Hostility
+同盟力	Alliance
+都市数	Cities
+武将数	Officers
+隣接	Adjacent
+軍事力	Military
+軍事	Military
+外交	Diplomacy
+群雄選択	Select Ruler
+偽情報をしかけられる都市がありません	No city can be targeted with false reports
+後継者終了	Heir decided
+ｺﾏﾝﾄﾞ	Command
+確認	OK
+約	About 
+万	0,000
+千	,000
+ごく少数	Very few
+%s様\n勢力名を変更しますか	Lord %s,\nchange the force name?
+勢力名を「%s」に変更しました	The force is now named "%s"
+%s様、%sの兵士を\nすべて民に戻しますか	Lord %s, return all troops of %s\nto the people?
+兵士を民に戻しました	The troops returned to the people
+新たにユーザー群雄を設定します\nよろしいですか	Set a new player ruler?
+三國志Ⅵ パワーアップキット	Romance of the Three Kingdoms VI Power Up Kit
+終了できません	Cannot end
+終了条件(&S)...	Conditions (&S)...
+武将が移動されています\n武将を移動してから都市を変更しますか？	Officers have been moved.\nChange the city after moving them?
+平地	Plain
+草地	Grassland
+森	Forest
+道	Road
+山	Mountain
+進入不可	Impassable
+水上	Water
+湿地	Marsh
+城壁	Wall
+城壁の上	On the Wall
+城内	Inside Castle
+政庁	Keep
+階段	Stairs
+帝都予定地	Capital Site
+田畑	Fields
+街	Town
+北門の上	Above North Gate
+東門の上	Above East Gate
+南門の上	Above South Gate
+西門の上	Above West Gate
+北門	North Gate
+東門	East Gate
+南門	South Gate
+西門	West Gate
+橋	Bridge
+橋（壊）	Bridge (broken)
+門	Gate
+壊	Broken
+連鎖	Chain
+自力	Alone
+無限ループ	Infinite loop
+申し訳ございません	We apologize
+メッセージファイルがオープンできません	Cannot open the message file
+メモリが確保できませんでした	Could not allocate memory
+〒２２３－８５０３\n横浜市港北区箕輪町.\n１－１８－１２\n株式会社光栄\nＥ＆Ｅ事業部ソフトウェア１部	KOEI Co., Ltd.\nE&E Division, Software Dept. 1\n1-18-12 Minowa-cho, Kohoku-ku\nYokohama 223-8503, Japan
+読み捨て MOUSEMOVE Message!!	Discarded MOUSEMOVE Message!!
+同盟国	Ally
+従属 %s	Vassal of %s
+盟主	Leader
+中止	Cancel
+はい	Yes
+いいえ	No
+再試行	Retry
+無視	Ignore
+武将が集まりませんでした。	No officers gathered.
+災害	Disasters
+万能型	All-Rounder
+将軍型	General
+豪傑型	Warrior
+知略型	Strategist
+文官型	Civil Official
+任侠型	Chivalrous
+親似型	Like Parent
+国士無双	Peerless
+※初期値	* Default
+※この武将には親が設定されているので、誕生年の変更はできません\n 親武将 : %s	* This officer has a parent, so the birth year cannot be changed.\n Parent: %s
+※この武将は誰かの親として設定されているので、誕生年の変更は出来ません	* This officer is someone's parent, so the birth year cannot be changed.
+登録武将のデータを更新します\nよろしいですか？	Save the registered officer data?
+データが更新されています\n中止してもよろしいですか？	The data has changed.\nQuit anyway?
+顔番号変更：%d->	Portrait No.: %d->
+ｼﾅﾘｵ%d (%3d年) :	Scenario %d (%3d) :
+ｼﾅﾘｵ %d (%3d年) :	Scenario %d (%3d) :
+%3d歳	Age %3d
+ルビに半角以外の文字が入力されています	The reading contains invalid characters
+半角文字を使った名前を付けることは出来ません	Names cannot use half-width characters
+不正な文字を使った名前を付けることは出来ません	Names cannot contain invalid characters
+名前には漢字・ひらがな・カタカナのみを使用してください	Please use only kanji, hiragana and katakana in names
+史実武将	Historical
+登録武将	Registered
+%sに同じ名前の武将が存在します.	An officer with the same name exists in %s.
+正常な名前です	The name is valid
+%4d年%2d月	%4d / %2d
+%4d年    	%4d     
+年表データ開始識別子が先頭に無い	Chronology data has no start marker
+年データが不正	Invalid year data
+月データが不正	Invalid month data
+君主データが不正	Invalid ruler data
+年表データの開始文字でない	Not a chronology start character
+年表データの終了文字が存在しない	Chronology end character missing
+不正な文字が混入	Invalid character found
+0000年	0000

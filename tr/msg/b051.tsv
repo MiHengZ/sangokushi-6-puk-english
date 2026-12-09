@@ -1,0 +1,59 @@
+# block 51: advisor comments on diplomacy
+MSG-051-001	{#1}A fine idea! Even in chaotic times, allies are necessary.{#2*} would surely make a good ally.{#3*} will surely accept an alliance.{05 05 05}
+MSG-051-002	{#1}If you go, my lord, the alliance will surely be agreed.{05 05 05}You'll negotiate yourself...? With such sincerity, how could it fail?{05 05 05}With you, my lord, {02 03 65}{T} will surely agree.{05 05 05}
+MSG-051-003	{#1}I'll conclude the alliance without fail.{#2*} - I'm confident I can win their agreement. Leave it to me.{05 05 05}If you command it, leave it to me. I'll conclude the alliance without fail.{05 05 05}
+MSG-051-004	{#1}If you negotiate yourself, my lord, it cannot fail.{05 05 05}If you go yourself, my lord, the talks will surely succeed.{05 05 05}With you, my lord, it's sure to go well.{05 05 05}You'll negotiate yourself...? Then how could it fail?{05 05 05}
+MSG-051-005	{#1}I'll go and conclude the talks.{05 05 05}I'm confident this time. Leave it to me.{05 05 05}I'm confident I can conclude the talks.{05 05 05}
+MSG-051-006	{#1}That officer will surely conclude the talks.{05 05 05}Leave it to that officer and all will be well.{05 05 05}That officer won't fail.{05 05 05}
+MSG-051-007	{#1}Even for that officer, an alliance looks difficult.{#2*} accepting an alliance? I doubt it.{#3*} - an alliance won't come easily.{05 05 05}I'm a little uneasy leaving such an important task to that officer.{05 05 05}
+MSG-051-008	{#1}Even if you negotiate, my lord, an alliance will be hard, I think.{05 05 05}Even if you negotiate yourself, will {02 03 65}{T} agree...?{05 05 05}Even if you negotiate directly, my lord, I doubt {02 03 65}{T} will agree.{05 05 05}
+MSG-051-009	{#1}Sadly, I'm not confident I can get {02 03 65}{T} to agree.{05 05 05}I'm glad to be given such an important role, but...{05 05 05}Can someone like me handle such a heavy task...?{05 05 05}
+MSG-051-010	{#1}Even for you, my lord, it will be hard.{05 05 05}Even if you go yourself, this one will be hard...{05 05 05}However much you negotiate, my lord, it's impossible.{05 05 05}
+MSG-051-011	{#1}I'm sorry, but this time I...{05 05 05}I think concluding these talks will be hard for me.{05 05 05}Sadly, I'm not confident I can conclude the talks.{05 05 05}
+MSG-051-012	{#1}Even for that officer, concluding these talks will be hard.{#2}Forgive me, but these talks may be hard for that officer...{05 05 05}This may be too heavy a burden for that officer...{05 05 05}
+MSG-051-013	{#1*} - you'll ask them for a joint attack? A fine idea. Let's do it.{#2*} - it's not a bad deal for {02 04 65}{T} either... They'll likely agree.{#3*} falling to us suits {02 04 65}{T} too. They'll surely agree.{05 05 05}
+MSG-051-014	{#1}If you go yourself, my lord, {02 04 65}{T} will surely agree.{05 05 05}Asked by you in person, {02 04 65}{T} can hardly refuse.{05 05 05}
+MSG-051-015	{#1}I'll persuade {02 04 65}{T} to send troops without fail.{05 05 05}I'll win {02 04 65}{T} over to join the joint operation.{05 05 05}I'll get {02 04 65}{T} to promise troops without fail.{05 05 05}
+MSG-051-016	{#1*} won't move troops that easily, I think.{#2*} - getting them to send troops will be very hard.{#3*} joining the attack on {02 0B 65}{T}? I doubt it.{05 05 05}
+MSG-051-017	{#1}Even if you ask directly, my lord, {02 04 65}{T} won't send troops.{05 05 05}No matter who asks, {02 04 65}{T} won't move troops.{05 05 05}Even if you ask, my lord, I doubt {02 04 65}{T} will join a joint front.{05 05 05}
+MSG-051-018	{#1}I'm not confident I can move {02 04 65}{T}.{05 05 05}Forgive me, but I'm not confident I can persuade {02 04 65}{T}.{05 05 05}Someone like me probably can't move {02 04 65}{T}.{05 05 05}
+MSG-051-019	{#1}{02 03 65}{T} will surely accept the gift.{#2*} will gladly accept the gift.{05 05 05}No one dislikes receiving gifts. It should go well.{05 05 05}
+MSG-051-020	{#1}You'll go yourself...? Then your sincerity will surely be accepted.{#2*} will surely accept our feelings.{05 05 05}
+MSG-051-021	{#1}Leave it to me. I'll convey your sincerity, my lord.{05 05 05}I'll go and show our sincerity.{05 05 05}I'll go and win {02 03 65}{T}'s favor.{05 05 05}
+MSG-051-022	{#1}Even if that officer goes, getting the gift accepted will be hard.{#2*} accepting the gift? I doubt it.{05 05 05}I doubt {02 03 65}{T} will accept such a modest gift...{05 05 05}
+MSG-051-023	{#1}If your gift were refused, my lord, it would shame us... Please don't.{05 05 05}You mustn't go as an envoy yourself, my lord. Send someone else.{05 05 05}
+MSG-051-024	{#1}Even if I go, will {02 03 65}{T} accept...?{05 05 05}Someone like me will find it hard to win {02 03 65}{T}'s favor.{05 05 05}Sadly, I'm not confident I can win {02 03 65}{T}'s favor.{05 05 05}
+MSG-051-025	{#1}At this point, {02 03 65}{T} has no choice but to surrender.{05 05 05}A peaceful solution. No needless bloodshed.{05 05 05}Right now we can make {02 03 65}{T} surrender.{05 05 05}
+MSG-051-026	{#1}If you persuade them yourself, my lord, even {02 03 65}{T} will decide to surrender.{05 05 05}With you, my lord, we can make {02 03 65}{T} surrender.{05 05 05}
+MSG-051-027	{#1}I'll go and make {02 03 65}{T} surrender.{05 05 05}I'll get {02 03 65}{T} to decide to surrender.{05 05 05}
+MSG-051-028	{#1*} surrendering? Unthinkable.{#2*} - urging surrender would be utterly useless.{05 05 05}I doubt {02 03 65}{T} will surrender so easily...{05 05 05}
+MSG-051-029	{#1}Please don't. We can't give you such a dangerous task, my lord...{05 05 05}My lord, please consider your own position.{05 05 05}We cannot have you take on such a dangerous task, my lord.{05 05 05}
+MSG-051-030	{#1}Sadly, I'm not confident I can make {02 03 65}{T} surrender.{05 05 05}Even if I go, will {02 03 65}{T} surrender...?{05 05 05}Me, as envoy demanding surrender...?{05 05 05}
+MSG-051-031	{#1}At this point, {02 03 65}{T} has no choice but to submit.{05 05 05}{02 03 65}{T} will probably agree to become our vassal.{05 05 05}Indeed. Let's make {02 03 65}{T} our vassal.{05 05 05}
+MSG-051-032	{#1}If you go yourself, my lord, {02 03 65}{T} must submit.{05 05 05}If you go in person, my lord, even {02 03 65}{T} will decide to submit.{05 05 05}
+MSG-051-033	{#1}Understood... I'll go meet {02 03 65}{T} and make them submit.{05 05 05}Expect results. I'll make {02 03 65}{T} submit without fail.{05 05 05}
+MSG-051-034	{#1*} submitting to us? Unthinkable.{#2*} readily accepting vassalage? I can't imagine it.{05 05 05}I don't think {02 03 65}{T} would submit over this.{05 05 05}
+MSG-051-035	{#1}There's no need for you to be the envoy, my lord.{05 05 05}We can't leave such a role to you, my lord.{05 05 05}This is not a task for you, my lord.{05 05 05}
+MSG-051-036	{#1}Can I handle such a great task? I'm not confident.{05 05 05}Forgive me, but I'm not confident I can make {02 03 65}{T} submit.{05 05 05}I don't think {02 03 65}{T} will submit to me.{05 05 05}
+MSG-051-037	{#1}{02 04 65}{T} will surely agree.{05 05 05}Our comrade will be so glad.{05 05 05}I think it will go well. Our comrade is vital to our strength.{05 05 05}
+MSG-051-038	{#1}You'll negotiate yourself, my lord...? I envy our comrade!{05 05 05}If you negotiate yourself, my lord, {02 04 65}{T} can't say no.{05 05 05}With you, my lord, {02 04 65}{T} will gladly return our comrade.{05 05 05}
+MSG-051-039	{#1}Leave it to me. I'll bring our comrade back without fail.{05 05 05}I'll persuade Lord {02 04 65}{T} and bring our comrade home.{05 05 05}I'll bring our comrade back. Wait and see.{05 05 05}
+MSG-051-040	{#1*} won't agree to such talks! Please don't.{05 05 05}I doubt {02 04 65}{T} will return our comrade so easily.{05 05 05}I doubt {02 04 65}{T} will return a captive so easily.{05 05 05}
+MSG-051-041	{#1}Even if you negotiate yourself, my lord, will {02 04 65}{T} agree...?{05 05 05}Even with you as envoy, my lord, {02 04 65}{T} is unlikely to return them...{05 05 05}However much you bow, my lord, {02 04 65}{T} won't return the captive.{05 05 05}
+MSG-051-042	{#1}However much I ask, I doubt {02 04 65}{T} will return the captive.{05 05 05}I'll beg with all my heart, but the talks will be hard.{05 05 05}Sadly, I'm not confident I can get our comrade back.{05 05 05}
+MSG-051-043	{#1*} - if we're to cut ties, it must be now.{#2*} - we'll have to fight them someday anyway.{05 05 05}
+MSG-051-044	{#1}Cutting ties with {02 02 65}{T} now is unwise. We must endure.{#2*} is still powerful. It's too soon, I think.{05 05 05}
+MSG-051-045	{#1}Not a bad offer. I agree.{#2*} - better to ally with them now.{#3*} - an alliance with them is not bad.{05 05 05}I agree. The rest is up to you, my lord.{05 05 05}Truly a godsend. Let's form the alliance.{05 05 05}Isn't it good? Let's accept.{05 05 05}
+MSG-051-046	{#1*} - an alliance with them? Is it so good...?{#2*} - what would we really gain by allying with them?{05 05 05}I'm not keen on it.{05 05 05}I wonder... I'm not inclined.{05 05 05}On these terms, I think you should refuse.{05 05 05}I don't think it's a good deal at all.{05 05 05}
+MSG-051-047	{#1}My lord, have you forgotten? We are allied with {02 04 65}{T}.{#2*} - a good chance to put them in our debt. Accept.{05 05 05}If we agree, {02 03 65}{T} will owe us!{05 05 05}A good offer. Why not cooperate?{05 05 05}
+MSG-051-048	{#1}My lord, have you forgotten? We are allied with {02 04 65}{T}.{#2}I don't see much gain for us...{#3*} would only be using us. Let's refuse.{05 05 05}I can't really recommend it.{05 05 05}
+MSG-051-049	{#1}My lord, why hesitate? Let's accept.{05 05 05}Such things are best accepted gracefully, I think.{#2*}'s goodwill - let's accept it gracefully.{05 05 05}How kind. Let's accept with thanks.{#3*} seems desperate to survive... Best to accept for now.{05 05 05}Don't think too hard; let's gladly accept.{05 05 05}
+MSG-051-050	{#1}It's too transparent. I don't like it.{#2}It doesn't sit right. Better to refuse...{05 05 05}Their ulterior motive is too obvious. I have a bad feeling.{05 05 05}
+MSG-051-051	{#1}It's galling, but better to endure and submit.{05 05 05}If we must submit, let it be to {02 03 65}{T}.{#2*} would be an acceptable overlord.{05 05 05}
+MSG-051-052	{#1*} - what would submitting to them gain us? We should refuse firmly...{05 05 05}Submit now and {02 03 65}{T} will only grow bolder.{05 05 05}Show weakness now and they'll take further advantage!{05 05 05}
+MSG-051-053	{#1}We should avoid further pointless fighting. For the people's sake, surrender...{05 05 05}Our defeat is already certain... We should accept it.{05 05 05}To spare the people further war, we should accept, I think.{05 05 05}
+MSG-051-054	{#1}What would surrender gain us? It's too soon to give up!{05 05 05}We mustn't yield now. Surrender means the end of everything!{05 05 05}My lord, why so faint-hearted! Refuse firmly.{05 05 05}
+MSG-051-055	{#1}Isn't it good? Let's put {02 03 65}{T} in our debt.{05 05 05}Why not put {02 03 65}{T} in our debt?{05 05 05}Let's agree. Show them your generosity, my lord.{05 05 05}
+MSG-051-056	{#1}You mustn't. What would you gain by returning a hard-won captive?{05 05 05}Reject this demand and destroy {02 03 65}{T} in one stroke.{05 05 05}Why hesitate? A returned captive will face us again as an enemy.{05 05 05}
+MSG-051-057	{#1}We can't ignore the Emperor's wishes. Why not accept?{05 05 05}If it's an imperial decree, we can't refuse.{05 05 05}It's a golden opportunity. My lord, why hesitate?{#2*} must be struck down someday anyway. Accept.{05 05 05}
+MSG-051-058	{#1*} - subjugating them will be hard. You should refuse...{05 05 05}I sense some plot... Better to refuse.{05 05 05}It seems safest to decline gracefully.{05 05 05}

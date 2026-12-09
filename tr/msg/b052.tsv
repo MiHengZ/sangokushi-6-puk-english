@@ -1,0 +1,190 @@
+# block 52: Emperor's laments, secret edicts, unification endings
+MSG-052-001	Lord {02 02 65}{T}, conflict seems to be arising among the vassals.{05 05 05}
+MSG-052-002	{#1}Ah, how long must We wander in exile here in {02 0B 65}{T}?{05 05 05}Is there no loyal servant anywhere who will rescue Us from {02 0B 65}{T}...?{05 05 05}
+MSG-052-003	{#1}Throne lost, days of wandering... Am I only to wait here in {02 0B 65}{T} until I wither away?{05 05 05}Throne lost, with no one to help me... What will become of me?{05 05 05}
+MSG-052-004	{#1}Ah, has the Han's destiny run out...?{05 05 05}Even {02 01 65}{T}, whom We thought loyal, only means to use Us?{05 05 05}Will no one rescue Us from {02 0B 65}{T}...?{05 05 05}
+MSG-052-005	{#1}The Han has fallen... What will become of the realm?{05 05 05}Here in {02 0B 65}{T}, I can only pray for an age of peace.{05 05 05}
+MSG-052-006	{#1*} is quite a pleasant place.{#2*} is a true servant of the Han. Surely they will restore it.{#3*}, We are counting on you.{05 05 05}
+MSG-052-007	{#1}Ah, am I to end my life here in {02 0B 65}{T}, a captive of the false emperor {02 01 65}{T}...?{05 05 05}Is there no loyal servant anywhere to rescue Us from the false emperor {02 01 65}{T}...?{05 05 05}Has the Han's destiny run out...? Is {02 01 65}{T} the true Emperor now...?{05 05 05}
+MSG-052-008	{#1}The peace of all the realm rests on your shoulders, Lord {02 01 65}{T}. I am counting on you...{05 05 05}
+MSG-052-009	Lord {02 01 BF}{T} is my only ray of hope. I wish you to unite the realm soon and bring an age of peace.{05 05 05}
+MSG-052-010	The peace of all the realm rests on the shoulders of Lord {02 01 BF}{T}, heir to Lord Xuande's aspirations.{05 05 05}
+MSG-052-011	In the age of Lord {02 01 65}{T}, who inherited Lord Xuande's aspirations, true peace will surely come.{05 05 05}
+MSG-052-012	Lord {02 01 65}{T}, a secret envoy has come from the Emperor.{05 05 05}
+MSG-052-013	{#1*}, here is a secret edict from His Majesty.{05 05 05}This is a secret edict from the Emperor. Please read it.{05 05 05}This secret edict is from His Majesty the Emperor, so please keep it confidential...{05 05 05}
+MSG-052-014	The Han house is now gravely impoverished and declines ever further.{05 05 05}
+MSG-052-015	And so, {02 01 65}{T}, will you present %u gold to the court?{05 05 05}
+MSG-052-016	Your long struggle with {02 02 65}{T} seems to be causing the people suffering.{05 05 05}
+MSG-052-017	What say you? Will both sides lay down arms and form an alliance?{05 05 05}
+MSG-052-018	We can no longer bear {02 02 65}{T}'s arrogant conduct. And so We ask a favor of you.{05 05 05}
+MSG-052-019	Not at once. But someday, when Heaven's moment comes, strike down {02 02 65}{T} and save Us.{05 05 05}
+MSG-052-020	        "Present %u gold"{NL}Lord {02 01 65}{T}, will you accept the decree?\n      (Gold on hand: %u){05 05 05}
+MSG-052-021	        "Ally with {02 02 65}{T}"{NL}Lord {02 01 65}{T}, will you accept the decree?{05 05 05}
+MSG-052-022	        "Subjugate {02 02 65}{T}"{NL}Lord {02 01 65}{T}, will you accept the decree?{05 05 05}
+MSG-052-023	{#1}As a servant of the Han I cannot ignore the court's hardship. Please accept this.{05 05 05}What is this... His Majesty's hardships must be great... I accept the matter of the gold.{05 05 05}...Understood. I will prepare it at once. Please wait a moment.{05 05 05}
+MSG-052-024	{#1}As you command. Following His Majesty's wishes, I will form the alliance.{05 05 05}Heedless of the people's suffering... I will make peace at once.{05 05 05}Yes, if that is His Majesty's will, I will form the alliance at once.{05 05 05}
+MSG-052-025	{#1}As you command. I will strike down the traitor and save His Majesty without fail.{05 05 05}Understood. I will remove His Majesty's source of grief without fail.{05 05 05}I, {02 01 65}{T}, promise this on my honor. Please await that day.{05 05 05}
+MSG-052-026	{#1}Oh, you care for Us? We are glad.{05 05 05}We will not forget your loyalty.{05 05 05}When the Han is restored, you will be first in merit.{05 05 05}
+MSG-052-027	Yes, you understand. We are glad.{05 05 05}
+MSG-052-028	{#1}You are the only one We can rely on. We count on you.{05 05 05}Continue to lend Us your strength. We rely on you.{#2*}, We have great hopes for you. We count on you.{05 05 05}
+MSG-052-029	Then, in reward for {02 01 65}{T}'s loyalty, We hereby appoint {02 01 65}{T} as {02 3D 65}{T}.{05 05 05}
+MSG-052-030	{02 01 65}{T} was appointed {02 3D 65}{T} by {02 1F 65}{T}.{05 05 05}
+MSG-052-031	{#1}I would dearly like to meet His Majesty's hopes... When I can spare it, without fail...{05 05 05}We too are gravely impoverished. Sadly... I'm sorry.{05 05 05}
+MSG-052-032	{#1}Leave a traitor alive and he'll bring disaster later. Better to strike than to ally.{05 05 05}I cannot let a villain run free! Please convey my regrets to His Majesty.{05 05 05}I'm sorry. I cannot let one who brings disaster to the world live...{05 05 05}
+MSG-052-033	{#1}I'm sorry. It truly grieves me that I cannot meet the Emperor's hopes.{05 05 05}I'm truly sorry. Refusing an imperial decree breaks my heart.{05 05 05}
+MSG-052-034	A pity, but it can't be helped. No, forgive Us for asking too much.{05 05 05}
+MSG-052-035	I see. A pity. We can almost hear the people's resentment.{05 05 05}
+MSG-052-036	Ah, is there no one to save Us?{05 05 05}
+MSG-052-037	Hostility toward {02 15 65}{T} has risen.{05 05 05}
+MSG-052-038	An alliance was formed with {02 15 65}{T}.{05 05 05}
+MSG-052-039	{02 15 65}{T} and {02 16 65}{T} seem to have formed an alliance.{05 05 05}
+MSG-052-040	%u gold was presented.{05 05 05}
+MSG-052-041	{#1*} unified all of China in the year {02 D1}{T}.{05 05 05}
+MSG-052-042	{02 01 65}{T}, Emperor of {02 15 66}{T}, unified all of China in the year {02 D1}{T}.{05 05 05}
+MSG-052-043	{02 01 65}{T} unified all of China in the year {02 D1}{T}.{05 05 05}
+MSG-052-044	{#1}The age of rival warlords is over. A new age is about to begin.{05 05 05}
+MSG-052-045	Many years have passed since the oath in the Peach Garden... Restoring the Han had been his dearest wish ever since.{05 05 05}
+MSG-052-046	The realm has returned to the Han... thanks to the loyalty of servants who revered their late lord.{05 05 05}
+MSG-052-047	Cao Cao, called in youth "a villain-hero of chaotic times"... at last took the throne and unified the realm.{05 05 05}
+MSG-052-048	How many months have passed since his accession? Now the realm belongs to {02 15 66}{T} in name and in fact.{05 05 05}
+MSG-052-049	Sun Jian, said to descend from the great general Sun Zi... at last took the throne and unified the realm.{05 05 05}
+MSG-052-050	His father Sun Jian enjoyed the fame of a great general... His son {02 01 65}{T} carried on his legacy and unified the realm.{05 05 05}
+MSG-052-051	Yuan Shu, who took the throne when he judged the time was right, used every scheme to seize the realm.{05 05 05}
+MSG-052-052	The age of turmoil has ended... A new age is about to begin.{05 05 05}
+MSG-052-053	Many years have passed since the oath in the Peach Garden... Restoring the Han had been his dearest wish ever since.{05 05 05}
+MSG-052-054	Called in youth "a villain-hero of chaotic times," young Cao Cao had roared with laughter.{05 05 05}
+MSG-052-055	His father Sun Jian enjoyed the fame of a great general... His son {02 01 65}{T} at last unified the realm.{05 05 05}
+MSG-052-056	As head of the illustrious Yuan clan, he commands the realm... His long-held wish is at last fulfilled.{05 05 05}
+MSG-052-057	The Yellow Turban Rebellion threw the realm into chaos... The Han house was in grave peril.{05 05 05}
+MSG-052-058	His valor was unmatched... Riding through countless battles, he built a legend of invincibility.{05 05 05}
+MSG-052-059	The land was in chaos because of the consort kin He Jin and the Ten Eunuchs. To save it rose the Great Teacher of Virtue, Zhang Jiao.{05 05 05}
+MSG-052-060	{#1}What it will become... rests entirely on the shoulders of {02 01 65}{T}.{05 05 05}
+MSG-052-061	And now, greeting the day of unification as Emperor himself, what thoughts swirl in his heart?{05 05 05}
+MSG-052-062	If he does not grow proud on the throne and listens to loyal counsel, the Liu reign should be peaceful for some time...{05 05 05}
+MSG-052-063	A villain-hero who loved talent, loved poetry, loved wine... a hero fit for a chaotic age.{05 05 05}
+MSG-052-064	To preserve his forefathers' achievements and make the Cao reign rock-solid, a new struggle now begins.{05 05 05}
+MSG-052-065	He accomplished a great feat worthy of his ancestors. He is the new master of the realm.{05 05 05}
+MSG-052-066	{02 01 65}{T} surpassed a great father - a feat worthy of the title Conqueror of the Land.{05 05 05}
+MSG-052-067	The hardships after his accession are now in the past... In the end, "Dangtugao" did succeed the Liu.{05 05 05}
+MSG-052-068	What it will become... rests entirely on the new Emperor's shoulders.{05 05 05}
+MSG-052-069	Now that peace has come to the land... what thoughts are in his heart?{05 05 05}
+MSG-052-070	Later, the Yellow Turban Rebellion threw the realm into chaos... The one who quelled it was the villain-hero Cao Cao.{05 05 05}
+MSG-052-071	{02 01 65}{T} can be said to have surpassed a great father...{05 05 05}
+MSG-052-072	He showed no interest in the throne. Was it loyalty to the Han, or the ease of noble birth...?{05 05 05}
+MSG-052-073	But the one who saved the Han in its peril was {02 01 65}{T}, of the Han imperial clan.{05 05 05}
+MSG-052-074	Even Xiang Yu, once called the Hegemon-King, could not match him. Truly a man born for chaotic times.{05 05 05}
+MSG-052-075	And at last the wars came to an end... Now begins the age of the Yellow Turbans.{05 05 05}
+MSG-052-076	The realm has returned to the Han... thanks to the loyalty of servants who revered their late lord.{05 05 05}
+MSG-052-077	If he does not grow proud on the throne and listens to loyal counsel, the Liu reign should be peaceful for some time...{05 05 05}
+MSG-052-078	Cao Cao, called in youth "a villain-hero of chaotic times"... at last took the throne and unified the realm.{05 05 05}
+MSG-052-079	A villain-hero who loved talent, loved poetry, loved wine... a hero fit for a chaotic age.{05 05 05}
+MSG-052-080	How many months have passed since his accession? Now the realm belongs to {02 15 66}{T} in name and in fact.{05 05 05}
+MSG-052-081	To preserve his forefathers' achievements and make the Cao reign rock-solid, a new struggle now begins.{05 05 05}
+MSG-052-082	Sun Jian, said to descend from the great general Sun Zi... at last took the throne and unified the realm.{05 05 05}
+MSG-052-083	He accomplished a great feat worthy of his ancestors. He is the new master of the realm.{05 05 05}
+MSG-052-084	His father Sun Jian enjoyed the fame of a great general... His son {02 01 65}{T} carried on his legacy and unified the realm.{05 05 05}
+MSG-052-085	{02 01 65}{T} surpassed a great father - a feat worthy of the title Conqueror of the Land.{05 05 05}
+MSG-052-086	Yuan Shu, who took the throne when he judged the time was right, used every scheme to seize the realm.{05 05 05}
+MSG-052-087	The hardships after his accession are now in the past... In the end, "Dangtugao" did succeed the Liu.{05 05 05}
+MSG-052-088	The age of turmoil has ended... A new age is about to begin.{05 05 05}
+MSG-052-089	What it will become... rests entirely on the new Emperor's shoulders.{05 05 05}
+MSG-052-090	Many years have passed since the oath in the Peach Garden... Restoring the Han had been his dearest wish ever since.{05 05 05}
+MSG-052-091	Now that peace has come to the land... what thoughts are in his heart?{05 05 05}
+MSG-052-092	Called in youth "a villain-hero of chaotic times," young Cao Cao had roared with laughter.{05 05 05}
+MSG-052-093	Later, the Yellow Turban Rebellion threw the realm into chaos... The one who quelled it was the villain-hero Cao Cao.{05 05 05}
+MSG-052-094	His father Sun Jian enjoyed the fame of a great general... His son {02 01 65}{T} at last unified the realm.{05 05 05}
+MSG-052-095	{02 01 65}{T} can be said to have surpassed a great father...{05 05 05}
+MSG-052-096	As head of the illustrious Yuan clan, he commands the realm... His long-held wish is at last fulfilled.{NL}
+MSG-052-097	He showed no interest in the throne. Was it loyalty to the Han, or the ease of noble birth...?{05 05 05}
+MSG-052-098	The Yellow Turban Rebellion threw the realm into chaos... The Han house was in grave peril.{NL}
+MSG-052-099	But the one who saved the Han in its peril was {02 01 65}{T}, of the Han imperial clan.{05 05 05}
+MSG-052-100	His valor was unmatched... Riding through countless battles, he built a legend of invincibility.{05 05 05}
+MSG-052-101	Even Xiang Yu, once called the Hegemon-King, could not match him. Truly a man born for chaotic times.{05 05 05}
+MSG-052-102	The land was in chaos because of the consort kin He Jin and the Ten Eunuchs. To save it rose the Great Teacher of Virtue, Zhang Jiao.{05 05 05}
+MSG-052-103	And at last the wars came to an end... Now begins the age of the Yellow Turbans.{05 05 05}
+MSG-052-104	The age of rival warlords is over. A new age is about to begin.{05 05 05}
+MSG-052-105	What it will become... rests entirely on the shoulders of {02 01 65}{T}.{05 05 05}
+MSG-052-106	Your Majesty, congratulations on unifying the land.{05 05 05}
+MSG-052-107	We have all longed for this day.{05 05 05}
+MSG-052-108	From officers and men to all the people, everyone celebrates this great achievement.{05 05 05}
+MSG-052-109	It is thanks to all of you. You have my thanks!{05 05 05}
+MSG-052-110	Lord {02 02 65}{T}, congratulations on unifying the land.{05 05 05}
+MSG-052-111	This too is the fruit of your glory, Lord {02 02 65}{T}.{05 05 05}
+MSG-052-112	That the world is at peace is all thanks to you, Lord {02 02 65}{T}.{05 05 05}
+MSG-052-113	Not at all. It's thanks to all your hard work.{05 05 05}
+MSG-052-114	At last we have unified the realm.{05 05 05}
+MSG-052-115	How many years since we raised our army... We were truly fortunate to serve you, Lord {02 02 65}{T}.{05 05 05}
+MSG-052-116	It's thanks to all your hard work.{05 05 05}
+MSG-052-117	Still, even for the sake of unification, I feel we hurried things a little.{05 05 05}
+MSG-052-118	The people expect benevolent rule from you, Lord {02 02 65}{T}.{05 05 05}
+MSG-052-119	Now that the world is at peace, I humbly beg you to care for the people with benevolence.{05 05 05}
+MSG-052-120	By the way, Lord {02 02 65}{T}, since you have already unified the realm...{05 05 05}
+MSG-052-121	why not seek the supreme throne?{05 05 05}
+MSG-052-122	I have no such ambition... I will follow the example of King Wen of Zhou.{05 05 05}
+MSG-052-123	That the Imperial Seal is in Your Majesty's hands must surely be Heaven's will.{05 05 05}
+MSG-052-124	Indeed. The Seal proves the right to the throne - the treasure of one who rules the realm.{05 05 05}
+MSG-052-125	I think so too. This is my treasure.{05 05 05}
+MSG-052-126	The Seal you hold, Lord {02 02 65}{T}, is said to prove one's right to the throne.{05 05 05}
+MSG-052-127	That the Imperial Seal is in your hands, Lord {02 02 65}{T}, must surely be Heaven's will.{05 05 05}
+MSG-052-128	But I have no interest in the throne... It's of no use in ruling the realm.{05 05 05}
+MSG-052-129	No one in this land now opposes you, Lord {02 02 65}{T}.{05 05 05}
+MSG-052-130	Your unification rivals that of the First Emperor of Qin and the founder of the Han.{05 05 05}
+MSG-052-131	But that wretch {02 02 65}{T} still holds power. What will you do?{05 05 05}
+MSG-052-132	No need to rush. {02 02 65}{T} has submitted to me wholeheartedly.{05 05 05}
+MSG-052-133	Indeed. As they say of old, "The Son of Heaven's army marches, but does not fight."{05 05 05}
+MSG-052-134	But {02 02 65}{T} still holds power. What shall we do?{05 05 05}
+MSG-052-135	{02 02 65}{T} has submitted to me, nominally. No need to rush.{05 05 05}
+MSG-052-136	Indeed. They're no match for our armies anyway.{05 05 05}
+MSG-052-137	We did it, brother!{NL}{05 05 05}
+MSG-052-138	At last the world is at peace... I'm so happy...{05 05 05}
+MSG-052-139	Hey, Zhang Fei, why are you crying? No tears at a happy occasion.{05 05 05}
+MSG-052-140	Hmph! What about you, big brother?!{05 05 05}
+MSG-052-141	..........{NL}{05 05 05}
+MSG-052-142	In the Peach Garden, we swore to save the people from hardship...{05 05 05}
+MSG-052-143	At last we've made it real. This too is thanks to you two.{05 05 05}
+MSG-052-144	I, Xuande, thank you from the bottom of my heart...{05 05 05}
+MSG-052-145	Mengde! It's finally over.{05 05 05}
+MSG-052-146	Yuanrang and Miaocai, eh? Yes, it's finally over.{05 05 05}
+MSG-052-147	Mengde was no ordinary man after all. "Villain-hero of chaotic times" - not far off, I'd say.{05 05 05}
+MSG-052-148	Ha ha ha! Perhaps so.{05 05 05}
+MSG-052-149	Villain-hero or not, I fought to become at least one of the realm's heroes.{05 05 05}
+MSG-052-150	...That I've come this far is all thanks to you.{05 05 05}
+MSG-052-151	Now that we rule the realm, we no longer need to be lord and vassal.{05 05 05}
+MSG-052-152	Yuanrang, Miaocai... From now on, help me as friends.{05 05 05}
+MSG-052-153	As expected of the young Sun, to settle the realm so easily.{05 05 05}
+MSG-052-154	Just as I expected.{05 05 05}
+MSG-052-155	...My, it's been a long road.{05 05 05}
+MSG-052-156	I feel a weight has finally been lifted from my shoulders too.{05 05 05}
+MSG-052-157	That I've come this far is thanks to you two.{05 05 05}
+MSG-052-158	I unified the realm, but keeping it... I'm not very confident.{05 05 05}
+MSG-052-159	I think I'll often need your strength from now on... I'm counting on you.{05 05 05}
+MSG-052-160	Congratulations. The realm now belongs to Lord Yuan Shao. A splendid unification.{05 05 05}
+MSG-052-161	It's thanks to your support.{05 05 05}
+MSG-052-162	With those words, I feel my loyal service has been rewarded.{05 05 05}
+MSG-052-163	But it's a problem. In such a peaceful world, there's no chance to show my skill.{05 05 05}
+MSG-052-164	Without your valor, I might have been in danger.{05 05 05}
+MSG-052-165	Keep working hard for me.{05 05 05}
+MSG-052-166	Ha ha ha! Leave it to me.{05 05 05}
+MSG-052-167	How's that, Diaochan! I've finally taken the realm!{05 05 05}
+MSG-052-168	..........{NL}{05 05 05}
+MSG-052-169	Lord Lu Bu... I...{05 05 05}
+MSG-052-170	You don't have to say anything... I understand everything.{05 05 05}
+MSG-052-171	...Eh?{NL}{05 05 05}
+MSG-052-172	Diaochan, it's enough that you're with me.{05 05 05}
+MSG-052-173	Lord Lu Bu...{NL}{05 05 05}
+MSG-052-174	I overcame the hardships of founding a dynasty, but...{05 05 05}
+MSG-052-175	which is harder, founding it or preserving it?{05 05 05}
+MSG-052-176	With the realm in chaos and warlords contending, defeating the rebels and winning is truly hard.{05 05 05}
+MSG-052-177	So I think founding is harder.{05 05 05}
+MSG-052-178	No, that's not so. Defeating rebels is Heaven's will, so it is not hard.{05 05 05}
+MSG-052-179	But once it comes to preserving, people forget the founding spirit and slide into ease.{05 05 05}
+MSG-052-180	Then disaster strikes and the realm falls into chaos again... So preserving is harder, I think...{05 05 05}
+MSG-052-181	I see, there is sense in both your views.{05 05 05}
+MSG-052-182	...Now that the realm is unified, the hardships of founding are in the past.{05 05 05}
+MSG-052-183	From now on, I will overcome the hardships of preserving it with you all.{05 05 05}
+MSG-052-184	The days of war are over. Now we must govern the land, care for the people, and lead them to peace.{05 05 05}
+MSG-052-185	For that, I need everyone's strength.{05 05 05}
+MSG-052-186	I want you to keep working with me.{05 05 05}
+MSG-052-187	Of course. Please show benevolence to all the people.{05 05 05}
+MSG-052-188	Have no worries about affairs of state... I will continue to serve with my life.{05 05 05}
+MSG-052-189	We all swear unchanging loyalty to you, Lord {02 02 65}{T}.{05 05 05}

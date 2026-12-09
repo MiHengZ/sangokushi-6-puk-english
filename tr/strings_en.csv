@@ -1,0 +1,2074 @@
+﻿va,japanese,english
+0x75b660,－－,--
+0x75b68c,ERROR!! [delete]は DestroyWindowを呼んでからにしましょう!!,ERROR!! Call DestroyWindow before [delete]!!
+0x75b820,太守,Prefect
+0x75b828,一般,Officer
+0x75b830,現役,Active
+0x75b838,在野,Free
+0x75b840,未発見,Undiscovered
+0x75b848,待機,Standby
+0x75b850,捕虜,Captive
+0x75b858,死亡,Dead
+0x75b860,捜索,Searching
+0x75b868,なし,None
+0x75b870,開発,Farming
+0x75b878,商業,Commerce
+0x75b880,治安,Order
+0x75b888,諜報,Espionage
+0x75b890,歩兵,Infantry
+0x75b898,騎兵,Cavalry
+0x75b8a0,山岳兵,Mountain
+0x75b8a8,水軍兵,Navy
+0x75b8b0,蛮族兵,Tribal
+0x75b8b8,鉄騎兵,Armored Cav.
+0x75b8c0,山越兵,Shanyue
+0x75b8c8,王佐,Royal Aide
+0x75b8d0,大義,Righteousness
+0x75b8d8,才幹,Talent
+0x75b8e0,覇権,Hegemony
+0x75b8e8,征服,Conquest
+0x75b8f0,出世,Advancement
+0x75b8f8,割拠,Independence
+0x75b900,維持,Preservation
+0x75b908,安全,Safety
+0x75b910,義侠,Chivalry
+0x75b918,隠遁,Seclusion
+0x75b920,神童,Prodigy
+0x75b928,麒麟児,Qilin Child
+0x75b930,通常,Normal
+0x75b938,早熟,Early Bloomer
+0x75b940,晩成,Late Bloomer
+0x75b948,兵法,Tactics
+0x75b950,内務,Administration
+0x75b958,交渉,Negotiation
+0x75b960,諜報,Espionage
+0x75b968,武勇,Valor
+0x75b970,都督,Viceroy
+0x75b978,良好,Good
+0x75b980,軽症,Ill
+0x75b988,重症,Critical
+0x75bbe8,－－,--
+0x75bbf8,－－－,---
+0x75bc98,%s将軍,%s
+0x75bcb8,－－,--
+0x75bcc0,－－,--
+0x75bd04,(傑士:%s),(Hero: %s)
+0x75c9a0,番号,No.
+0x75c9a8,名前,Name
+0x75c9b0,名前,Name
+0x75c9b8,字,Style
+0x75c9c8,身分,Status
+0x75c9d0,状態,Status
+0x75c9d8,登場年,Debut
+0x75c9e0,誕生年,Born
+0x75c9e8,年齢,Age
+0x75c9f0,統率,LDR
+0x75c9f8,統率,LDR
+0x75ca00,武力,WAR
+0x75ca08,武力,WAR
+0x75ca10,知力,INT
+0x75ca18,知力,INT
+0x75ca20,政治,POL
+0x75ca28,政治,POL
+0x75ca30,魅力,CHR
+0x75ca38,魅力,CHR
+0x75ca40,忠誠,LOY
+0x75ca48,仕官,Svc
+0x75ca50,仕官埋伏,Svc (Infiltr.)
+0x75ca5c,血縁,Relatives
+0x75ca64,親武将,Parent
+0x75ca6c,内務経験,Dom. Exp.
+0x75ca78,軍務経験,Mil. Exp.
+0x75ca84,従事,Task
+0x75ca8c,将軍位,Gen. Rank
+0x75ca94,気力,VIG
+0x75ca9c,相性,Compat.
+0x75caa4,不満度,Discontent
+0x75caac,夢,Dream
+0x75cab0,埋伏期間,Infiltr. Time
+0x75cabc,捕虜期間,Captive Time
+0x75cac8,索敵期間,Search Time
+0x75cad4,所在,Location
+0x75cadc,所属,Force
+0x75cae4,所属埋伏,Force (Infiltr.)
+0x75caf0,所属索敵,Force (Search)
+0x75cafc,軍団,Corps
+0x75cb04,嫌いな武将,Disliked
+0x75cb10,登場都市,Debut City
+0x75cb1c,次の武将,Next Officer
+0x75cb28,義理,Duty
+0x75cb30,野望,Ambition
+0x75cb38,冷静,Composure
+0x75cb40,勇猛,Bravery
+0x75cb48,主戦,Hawkishness
+0x75cb50,異民族,Tribe
+0x75cb58,性別,Gender
+0x75cb60,派閥,Faction
+0x75cb68,健康,Health
+0x75cb70,成長,Growth
+0x75cb78,寿命,Lifespan
+0x75cb80,兵法,Tactics
+0x75cb88,内務,Administration
+0x75cb90,交渉,Negotiation
+0x75cb98,諜報,Espionage
+0x75cba0,武勇,Valor
+0x75cba8,都督,Viceroy
+0x75cbb0,謀反,Rebellion
+0x75cbb8,褒美,Reward
+0x75cbc0,長期,Long
+0x75cbc8,未行動,Ready
+0x75cbd0,配下,Under
+0x75cbd8,埋伏,Infiltrating
+0x75cbe0,出陣,Sortie
+0x75cbe8,索敵,Scouting
+0x75cbf0,修行,Training
+0x75cbf8,大喝,Roar
+0x75cc00,生捕,Capture
+0x75cc08,誘引,Lure
+0x75cc10,交替,Switch
+0x75cc18,説得,Persuade
+0x75cc20,虚報,Bluff
+0x75cc28,一撃,Deathblow
+0x75cc30,側面,Flank
+0x75cc38,必殺,Special
+0x75cc40,先弓,1st Arrow
+0x75cc48,偽退,Feint
+0x75cc50,暗器,Hidden
+0x75cc58,列伝1,Bio 1
+0x75cc60,列伝2,Bio 2
+0x75cc68,兵士最大,Max Troops
+0x75cc74,統率,LDR
+0x75cc7c,武力,WAR
+0x75cc84,知力,INT
+0x75cc8c,政治,POL
+0x75cc94,魅力,CHR
+0x75cc9c,字,Style
+0x75cca0,ｱｲﾃﾑ,Items
+0x75cca8,親分武将,Leader
+0x75ccb4,身分,Status
+0x75ccec,驪,nn
+0x75ccf0,驪驪驪驪驪,nnnnnnnnnn
+0x75ccfc,驪驪驪,nnnnnn
+0x75cd04,驪驪,nnnn
+0x75cd1c,状態,Status
+0x75cd24,能力,Abilities
+0x75cd2c,作戦,Tactics
+0x75cd34,その他,Other
+0x75cd3c,武将選択,Select Officer
+0x75cd50,武将選択,Select Officer
+0x75cd64,武将選択,Select Officer
+0x75cdac,列伝はありません,No biography
+0x75cdc0,列伝はありません,No biography
+0x75d27c,官爵データに群雄が入っていません,Title data contains no ruler
+0x75d334,官爵が重複しています,Duplicate title
+0x75d628,%8sが兵法がないのに誘引を持ってる,%8s has Lure without Tactics
+0x75d670,%8sが交渉がないのに説得を持ってる,%8s has Persuade without Negotiation
+0x75d6b8,%8sが諜報がないのに虚報を持ってる,%8s has Bluff without Espionage
+0x75d700,%8sが勇猛がないのに大喝を持ってる,%8s has Roar without Bravery
+0x75d748,%8sが勇猛がないのに必殺を持ってる,%8s has Special without Bravery
+0x75d790,%8sが都督がないのに交替を持ってる,%8s has Switch without Viceroy
+0x75d7e0,%8sが武器（暗器）がないのに暗器を持ってる,%8s has Hidden Weapon tactic without the item
+0x75d844,%8sが暗器を持っているのに作戦「暗器」を持っていない,%8s has the item but not the Hidden Weapon tactic
+0x75d8d4,%s様　あなたの番です,"Lord %s, it is your turn"
+0x75d8f8,武将はいません,No officers
+0x75d908,武将情報,Officer Info
+0x75d924,武将はいません,No officers
+0x75d934,群雄武将情報,Ruler's Officers
+0x75d954,武将はいません,No officers
+0x75d964,都市武将情報,City Officers
+0x75d988,武将はいません,No officers
+0x75d998,群雄武将情報,Ruler's Officers
+0x75d9b8,武将はいません,No officers
+0x75d9c8,都市武将情報,City Officers
+0x75d9e4,軍団はありません,No corps
+0x75d9f8,軍団情報,Corps Info
+0x75da10,群雄がいません,No rulers
+0x75da20,群雄情報,Ruler Info
+0x75da38,都市がありません,No cities
+0x75da4c,都市情報,City Info
+0x75da64,ｱｲﾃﾑがありません,No items
+0x75da78,アイテム情報,Item Info
+0x75da94,将軍がありません,No generals
+0x75daa8,将軍情報,General Info
+0x75dac0,官爵がありません,No titles
+0x75dad4,官爵情報,Title Info
+0x75dae0,武将はいません,No officers
+0x75daf0,傑士回顧録,Heroes' Memoirs
+0x75dca8,異民族以外で都市がなかったため、本拠を[%s]に設定した,No non-tribal city found; base set to [%s]
+0x75e034,金 : %d,Gold : %d
+0x75e03c,兵糧 : %d,Food : %d
+0x75e050,なし,None
+0x75e058,なし,None
+0x75e0b4,金 : %d,Gold : %d
+0x75e0bc,兵糧 : %d,Food : %d
+0x75e0d0,なし,None
+0x75e0d8,なし,None
+0x75e174,なし,None
+0x75e17c,金,Gold
+0x75e184,兵糧,Food
+0x75e190,ｱｲﾃﾑ,Items
+0x75e19c,官爵,Title
+0x75e1a8,なし,None
+0x75e1b8,同盟,Alliance
+0x75e1c0,進物,Gift
+0x75e1c8,なし,None
+0x75e1d0,金,Gold
+0x75e1d8,兵糧,Food
+0x75e1e4,ｱｲﾃﾑ,Items
+0x75e1f0,官爵,Title
+0x75e1fc,なし,None
+0x75e210,勧告,Demand
+0x75e218,従属勧告,Demand Vassalage
+0x75e22c,勧告,Demand
+0x75e234,従属勧告,Demand Vassalage
+0x75e240,なし,None
+0x75e248,金,Gold
+0x75e250,兵糧,Food
+0x75e25c,ｱｲﾃﾑ,Items
+0x75e268,官爵,Title
+0x75e274,なし,None
+0x75e2bc,金 : %d,Gold : %d
+0x75e2c4,兵糧 : %d,Food : %d
+0x75e2d8,なし,None
+0x75e2e0,なし,None
+0x75e318,金 : %d,Gold : %d
+0x75e320,兵糧 : %d,Food : %d
+0x75e334,なし,None
+0x75e33c,なし,None
+0x75e34c,CEventAnimeDlg2::OnInitDialog() 初期化に失敗しています,CEventAnimeDlg2::OnInitDialog() initialization failed
+0x75e384,初期の名前,Initial name
+0x75e3a8,初期メッセージ,Initial message
+0x75e3e8,アニメーションファイルの読み込みに失敗,Failed to load the animation file
+0x75e410,読み込みサイズが不正,Invalid read size
+0x75e458,名前HIDE,Name HIDE
+0x75e580,番号,No.
+0x75e588,名前,Name
+0x75e590,人徳,Virtue
+0x75e598,所在,Location
+0x75e5a4,少帝,Emperor Shao
+0x75e5ac,献帝,Emperor Xian
+0x75e5b4,霊帝,Emperor Ling
+0x75e5e8,使者,Envoy
+0x75e5f0,武将,Officer
+0x75e5f8,兵士,Soldier
+0x75e600,貂蝉,Diaochan
+0x75e6fc,同盟,Alliance
+0x75e704,共同,Joint Attack
+0x75e70c,進物,Gift
+0x75e714,勧告,Demand
+0x75e71c,捕虜,Captive
+0x75e724,破棄,Break Alliance
+0x75e774,書状を取り上げますか,Will you accept the letter?
+0x75ea74,捕虜 敵対度で拒否(%u) < 80,Captive: refused by hostility (%u) < 80
+0x75ea90,捕虜 敵対君主で拒否,"Captive: refused, hostile ruler"
+0x75eaa4,捕虜　敵対君主と同盟で拒否,"Captive: refused, allied with a hostile ruler"
+0x75eac0,捕虜　夢と条件なしで拒否,"Captive: refused, dream and no terms"
+0x75eb08,・・・ ,... 
+0x75ecac,ヒープの作成に失敗しました,Failed to create the heap
+0x75ed94,メッセージデータの初期化に失敗しました,Failed to initialize the message data
+0x75eebc,「シナリオデータ」,"""Scenario data"""
+0x75eed0,違うシナリオデータをロードしました\n処理を中止します,Different scenario data was loaded.\nAborting.
+0x75ef04,「マップデータ」,"""Map data"""
+0x75ef18,「登録武将データ」,"""Registered officer data"""
+0x75ef2c,「登録アイテムデータ」,"""Registered item data"""
+0x75ef64,「シナリオデータ」,"""Scenario data"""
+0x75ef78,違うシナリオデータをロードしました\n処理を中止します,Different scenario data was loaded.\nAborting.
+0x75efac,「マップデータ」,"""Map data"""
+0x75efc0,「登録武将データ」,"""Registered officer data"""
+0x75efd4,「登録アイテムデータ」,"""Registered item data"""
+0x75f00c,「シナリオデータ」,"""Scenario data"""
+0x75f020,違うシナリオデータをロードしました\n処理を中止します,Different scenario data was loaded.\nAborting.
+0x75f054,「マップデータ」,"""Map data"""
+0x75f084,「セーブデータ」,"""Save data"""
+0x75f098,「ロードデータ」,"""Load data"""
+0x75f0ac,データのロードに失敗しました。初期設定に戻ります。,Failed to load the data. Returning to setup.
+0x75f0e0,保存しました,Saved
+0x75f13c,すでに登録されていた！！,Already registered!!
+0x75f16c,ユーザーになれる群雄がいません,There is no ruler the player can take
+0x75f18c,これ以上ユーザーは設定できません,No more players can be set
+0x75f1c4,成功しました,Succeeded
+0x75f1d4,キャンセルしました,Cancelled
+0x75f1e8,読み込みに失敗しました,Failed to read
+0x75f200,書き込みに失敗しました,Failed to write
+0x75f218,存在しません,Does not exist
+0x75f228, 作成に失敗しました。\n空き容量を確認してください。\n(WindowsNTをご使用の方はﾌｫﾙﾀﾞの\nｱｸｾｽ権等をご確認ください)," could not be created.\nPlease check the free disk space.\n(On Windows NT, also check the folder\naccess rights.)"
+0x75f298,メモリが足りません\n(ゲーム単体での動作を推奨しています),Not enough memory.\n(Running the game alone is recommended.)
+0x75f2d0,データにエラーが見つかりました,An error was found in the data
+0x75f2f0,未定義のバージョン情報です。読み込みできません,Unknown version information. Cannot load.
+0x75f320,原因不明のエラーが発生しました,An unknown error occurred
+0x75f340,調査不可能のエラーが発生しました,An error that cannot be diagnosed occurred
+0x75f444,%sは%d年%d月中国全土を統一した,"%s unified all of China in the year %d, month %d"
+0x75f500,ムービーの再生に失敗しました,Failed to play the movie
+0x75f778,番号,No.
+0x75f780,兵糧,Food
+0x75f788,軍団長,Commander
+0x75f790,参軍,Staff
+0x75f798,武将,Officer
+0x75f7a0,武将,Officer
+0x75f7a8,武将,Officer
+0x75f7b0,武将,Officer
+0x75f7b8,種類,Type
+0x75f7c0,種類,Type
+0x75f7c8,所属,Force
+0x75f7d0,出陣都市,From
+0x75f7dc,遠征先,Target
+0x75f7e4,総兵数,Troops
+0x75f800,軍団情報,Corps Info
+0x75f80c,状態,Status
+0x75f814,状態,Status
+0x75f81c,状態,Status
+0x75f824,軍団選択,Select Corps
+0x75f838,軍団選択,Select Corps
+0x75f84c,要請を受諾する(&Y),Accept the Request (&Y)
+0x75f860,要請を拒否する(&N),Refuse the Request (&N)
+0x75f874,共同軍を派遣する(&Y),Send a Joint Army (&Y)
+0x75f88c,派遣を取り止める(&N),Do Not Send (&N)
+0x75f8a4,%sの軍議,%s's War Council
+0x75f8b0,増援軍,Reinforcements
+0x75f8b8,正規軍,Regular Army
+0x75f8c0,救援できる都市がありません,There is no city that can send relief
+0x75f9cc,パレットファイルの読み込みに失敗しました,Failed to load the palette file
+0x75f9f8,GRPMGRがメモリの確保に失敗しました,GRPMGR failed to allocate memory
+0x75faf0,GRPMGRが[%ld]Byteのメモリの確保に失敗しました,GRPMGR failed to allocate [%ld] bytes
+0x75fbb8,正規軍,Regular Army
+0x75fbc0,増援軍,Reinforcements
+0x75fbc8,共同軍,Joint Army
+0x75fbd0,迎撃軍,Interceptors
+0x75fbd8,救援軍,Relief Army
+0x75fbe0,同盟軍,Allied Army
+0x75fbf0,%sの%s,%s's %s
+0x75fbf8,－－－－－－－－－,---------
+0x75fc0c,－－,--
+0x75fc14,－－,--
+0x75fd24,失敗しました,Failed
+0x75fd5c,金,Gold
+0x75fd60,兵糧,Food
+0x75fde8,携行兵糧/1ヶ月 %d,Food carried / month %d
+0x75fe00,救援－出陣　(消費気力40),Relief Sortie  (Vigor 40)
+0x75fe1c,救援－出陣　(消費気力40),Relief Sortie  (Vigor 40)
+0x75fe38,共同軍－出陣　(消費気力40),Joint Sortie  (Vigor 40)
+0x75fe54,増援軍－出陣　(消費気力40),Reinforcement Sortie  (Vigor 40)
+0x75fe70,迎撃軍－出陣　(消費気力0),Intercept  (Vigor 0)
+0x75fe8c,守城軍－出陣　(消費気力0),Garrison  (Vigor 0)
+0x75ff10,出陣武将選択,Select Sortie Officers
+0x75ff20,参軍武将選択,Select Staff Officer
+0x75ff44,取引(k:%s)(b:%s) (金:%u)(兵糧:%u)->,Trade(k:%s)(b:%s) (Gold:%u)(Food:%u)->
+0x75ff7c,使者,Envoy
+0x75ff84,・・・ ,... 
+0x75ff8c,%sの討伐令を承諾しますか？,Will you accept the edict to punish %s?
+0x760028,なし,None
+0x760030,%sに本拠を移転,Move base to %s
+0x760040,金(%u),Gold(%u)
+0x760048,%sと同盟,Alliance with %s
+0x760054,%sを%sに任命,Appoint %s as %s
+0x760064,%sの帝都建設,Build the capital at %s
+0x760074,%sの解雇,Dismiss %s
+0x760080,%sの支配都市を６ヶ月以内に攻略,Take a city of %s within 6 months
+0x7600a8,%sの要求\n「%s」\n%s様承諾しますか,"%s demands:\n""%s""\nLord %s, do you accept?"
+0x7600cc,－－－－,----
+0x7600e8,部隊,Unit
+0x7600f0,軍団,Corps
+0x7600f8,武将,Officer
+0x760100,作戦,Tactics
+0x760108,部隊選択,Select Unit
+0x760120,部隊選択,Select Unit
+0x7606e8,部隊長,Leader
+0x7606f0,軍団長,Commander
+0x7606f8,参軍,Staff
+0x760700,所在,Location
+0x760708,所属,Force
+0x760710,方針,Policy
+0x760718,伝令,Messenger
+0x760720,兵科,Type
+0x760728,兵士,Soldier
+0x760730,体力,Stamina
+0x760738,統率,LDR
+0x760740,武力,WAR
+0x760748,知力,INT
+0x760750,政治,POL
+0x760758,魅力,CHR
+0x760760,状態,Status
+0x760768,所属軍団,Corps
+0x760774,種類,Type
+0x76077c,健康,Health
+0x760784,大喝,Roar
+0x76078c,生捕,Capture
+0x760794,誘引,Lure
+0x76079c,交替,Switch
+0x7607a4,説得,Persuade
+0x7607ac,虚報,Bluff
+0x7607b4,一撃,Deathblow
+0x7607bc,側面,Flank
+0x7607c4,必殺,Special
+0x7607cc,先弓,1st Arrow
+0x7607d4,偽退,Feint
+0x7607dc,暗器,Hidden
+0x7607e4,年齢,Age
+0x7607ec,忠誠,LOY
+0x7607f4,軍務経験,Mil. Exp.
+0x760800,将軍位,Gen. Rank
+0x760808,移動,Move
+0x760810,弓矢,Arrows
+0x760818,攻撃,Attack
+0x760820,防御,Defense
+0x760828,気勢,Morale
+0x760d40,歩兵,Infantry
+0x760d48,騎兵,Cavalry
+0x760d50,山岳,Mountain
+0x760d58,水兵,Navy
+0x760d60,蛮兵,Tribal
+0x760d68,鉄騎,Arm. Cav.
+0x760d70,山越,Shanyue
+0x760d78,占拠,Occupy
+0x760d80,総討,All-Out
+0x760d88,殲滅,Annihilate
+0x760d90,待機,Standby
+0x760d98,守城,Defend
+0x760da0,移動,Move
+0x760da8,追撃,Pursue
+0x760db0,突撃,Charge
+0x760db8,一騎,Duel
+0x760dc0,足止,Hold
+0x760dc8,火計,Fire
+0x760dd0,挑発,Provoke
+0x760dd8,城門,Gate
+0x760de0,待機,Standby
+0x760de8,退却,Retreat
+0x760df0,退却,Retreat
+0x760df8,方針,Policy
+0x760e00,移動,Move
+0x760e08,移動,Move
+0x760e10,火計,Fire
+0x760e18,寝返り,Defect
+0x760e20,扇動,Incite
+0x760e28,偽伝令,False Orders
+0x760e30,罠捜索,Search Traps
+0x760e38,補佐,Assist
+0x760e40,混乱,Confused
+0x760e48,挑発,Provoke
+0x760e50,潰走,Routed
+0x760e58,放縦,Uncontrolled
+0x760e60,正常,Normal
+0x760e68,－－,--
+0x760e70,－－,--
+0x760e78,－－,--
+0x760e80,－－－,---
+0x760e8c,－－－－,----
+0x760e98,－－－－,----
+0x760ec0,%s軍団,%s Corps
+0x760ec8,通常,Normal
+0x760ed0,猛進,Rush
+0x760ed8,臨戦,Alert
+0x760ee0,－－,--
+0x760ee8,普通,Normal
+0x760ef0,火矢,Fire Arrows
+0x760ef8,狙撃,Snipe
+0x760f00,－－,--
+0x760f24,大将,Commander
+0x760f2c,子分,Follower
+0x763308,－－－－,----
+0x76331c,－－,--
+0x76333c,－－－－,----
+0x763348,－－－－,----
+0x763354,－－－－,----
+0x763360,－－－－,----
+0x76336c,－－－－,----
+0x763378,－－,--
+0x763384,－－,--
+0x763390,－－－－,----
+0x76339c,ﾎﾞﾀﾝ,Button
+0x7633a4,%sの部隊への命令,Orders to %s's unit
+0x7633b8,移動先が\n指定されていません！,No destination\nhas been set!
+0x7633d8,追撃目標が\n指定されていません！,No pursuit target\nhas been set!
+0x7633f8,追撃目標が\n指定されていません！,No pursuit target\nhas been set!
+0x763418,追撃目標が\n指定されていません！,No pursuit target\nhas been set!
+0x763438,追撃目標が\n指定されていません！,No pursuit target\nhas been set!
+0x763458,火計ﾎﾟｲﾝﾄが\n指定されていません！,No fire point\nhas been set!
+0x76347c,水上の敵部隊,Enemy unit on water
+0x76348c,計略目標が\n指定されていません！,No scheme target\nhas been set!
+0x7634ac,目標の門が\n指定されていません！,No target gate\nhas been set!
+0x7634cc,目標の門が\n指定されていません！,No target gate\nhas been set!
+0x7634ec,%sの城門,%s's gate
+0x7634f8,移動目標が\n指定されていません！,No move target\nhas been set!
+0x763518,－－,--
+0x76352c,江夏付近,Near Jiangxia
+0x763538,{G:E060}城,Luo Castle
+0x763540,定軍山,Mount Dingjun
+0x763548,建業付近,Near Jianye
+0x763554,これはﾃﾞﾊﾞｯｸﾞ用のｺﾏﾝﾄﾞです\n戦闘を強制的に終了しますがよろしいですか？,This is a debug command.\nForce the battle to end?
+0x763760,%sに敵軍団が侵攻してきました,An enemy corps has invaded %s
+0x763780,%s様、いかがなさいますか,"Lord %s, what are your orders?"
+0x7637a0,焦土,Scorched Earth
+0x7637a8,帝都,Imperial Capital
+0x7637b0,普通,Normal
+0x7637f0,民,People
+0x7637f4,兵士,Soldier
+0x7637fc,・・・,...
+0x763804,・・・,...
+0x76380c,・・・,...
+0x763968,正規軍,Regular Army
+0x763970,増援軍,Reinforcements
+0x763978,共同軍,Joint Army
+0x763980,迎撃軍,Interceptors
+0x763988,救援軍,Relief Army
+0x763990,同盟軍,Allied Army
+0x763998,－－軍,-- Army
+0x7639a0,守城軍,Garrison
+0x7639a8,（防御度%d）,(Defense %d)
+0x7639b8,（防御度%d）,(Defense %d)
+0x7639c8,座標（%d、%d）　%s　/　%s,"Position (%d, %d)  %s / %s"
+0x7639e4,座標（%d、%d）　%s%s,"Position (%d, %d)  %s%s"
+0x7639fc,－－－－,----
+0x763a08,（%s%s）,(%s%s)
+0x763b74,埋伏武将,Infiltrator
+0x763b80,作敵武将,Agent
+0x7641bc,暑さ,Heat
+0x7641c4,むし暑さ,Humidity
+0x7641d0,寒さ,Cold
+0x7642d8,相場が安いので\n買い時ではありますな,"Prices are low,\nso now is a good time to buy."
+0x7642fc,今は相場が高いですが\nいたしかたありませんな,"Prices are high right now,\nbut it can't be helped."
+0x764370,地図,Map
+0x764378,武具,Weapon
+0x764380,兵書,Mil. Text
+0x764388,奇書,Mystic Text
+0x764390,玉璽,Imperial Seal
+0x764398,名馬,Steed
+0x7643a0,医書,Med. Text
+0x7643a8,史書,History
+0x7643b0,統率,LDR
+0x7643b8,武力,WAR
+0x7643c0,知力,INT
+0x7643c8,政治,POL
+0x7643d0,魅力,CHR
+0x7643d8,移動,Move
+0x7643e0,治癒,Healing
+0x7643e8,政治,POL
+0x764404,－,-
+0x764408,－－－－－－－,-------
+0x764440,－,-
+0x764524,効果 %s 健康が１カ月で回復,Effect: %s  Health recovers in 1 month
+0x764540,効果 \n退却確率上昇,Effect:\nBetter retreat chance
+0x764554,効果 %s 100\n群雄のみ有効,Effect: %s 100\nRulers only
+0x764570,効果 一騎討ち\n作戦「暗器」,"Effect: Duel\ntactic ""Hidden Weapon"""
+0x76458c,効果 %s +%d,Effect: %s +%d
+0x764598,このアイテムに関する説明はありません,No description for this item
+0x7645c0,－－,--
+0x7645c8,－－,--
+0x7645d0,－－－－－－,------
+0x7646e4,%sの戦績 : %d戦 %d勝,"%s's record: %d duels, %d wins"
+0x769fa8,捨て身で突進,All-out charge
+0x769fb8,強気に攻撃,Attack boldly
+0x769fc4,絶対生け捕る,Capture at all costs
+0x769fd4,護身を重視,Play it safe
+0x769ff4,通常攻撃,Normal attack
+0x76a000,なし,None
+0x76a06c,団体戦練習試合,Team Practice Match
+0x76a07c,団体戦トーナメント,Team Tournament
+0x76a0f4,団体戦練習試合対戦カード,Team Practice Pairings
+0x76a110,団体戦練習試合対戦カード,Team Practice Pairings
+0x76a12c,団体戦トーナメント対戦カード,Team Tournament Pairings
+0x76a14c,団体戦トーナメント対戦カード,Team Tournament Pairings
+0x76a1cc,副将,Deputy
+0x76a1d4,副将,Deputy
+0x76a1dc,大将,Commander
+0x76a1e4,大将,Commander
+0x76a1ec,団体戦練習試合武将選択,Team Practice: Select Officers
+0x76a23c,個人戦練習試合対戦カード,Individual Practice Pairing
+0x76a258,個人戦練習試合対戦結果,Individual Practice Result
+0x76a270,個人戦トーナメント対戦カード,Individual Tournament Pairings
+0x76a290,個人戦トーナメント対戦結果,Individual Tournament Results
+0x76a2ac,引き分け再試合対戦カード,Rematch Pairing
+0x76a2c8,引き分け再試合対戦結果,Rematch Result
+0x76a2e0,勝ち抜き戦対戦カード,Survival Pairings
+0x76a2f8,勝ち抜き戦対戦結果,Survival Results
+0x76a318,「登録武将データ」,"""Registered officer data"""
+0x76a32c,「登録アイテムデータ」,"""Registered item data"""
+0x76a378,練習試合,Practice Match
+0x76a384,トーナメント,Tournament
+0x76a4bc,操,Ctrl
+0x76a4c0,見,Watch
+0x76a4c4,略,Auto
+0x76a588,操,Ctrl
+0x76a58c,見,Watch
+0x76a590,略,Auto
+0x76a5e0,副将,Deputy
+0x76a5e8,大将,Commander
+0x76a5f0,団体編成,Organize Team
+0x76a608,個人戦トーナメント,Individual Tournament
+0x76a61c,個人戦トーナメント結果,Individual Tournament Results
+0x76a634,団体戦トーナメント,Team Tournament
+0x76a648,団体戦トーナメント結果,Team Tournament Results
+0x76a750,操,Ctrl
+0x76a754,見,Watch
+0x76a758,略,Auto
+0x76a8e0,developing : 武将詳細情報を開きます,developing : opens officer details
+0x76a904,入力された作戦数が多すぎます.\n「%s」方針の最大使用作戦数は %dです,"Too many tactics selected.\nThe ""%s"" policy allows at most %d."
+0x76a948,良好,Good
+0x76a950,軽症,Ill
+0x76a958,重症,Critical
+0x76a974,%sと交替する事になりますがよろしいですか？,%s will take over. Is that all right?
+0x76a9a0,ｱﾆﾒ No.%03d,Anim No.%03d
+0x76ae7c,！！！,!!!
+0x76b1d8,番号,No.
+0x76b1e0,名前,Name
+0x76b1e8,種類,Type
+0x76b1f0,CG番号,Graphic No.
+0x76b1f8,忠誠,LOY
+0x76b200,効果,Effect
+0x76b208,一騎,Duel
+0x76b210,所有,Owner
+0x76b218,次のｱｲﾃﾑ,Next Item
+0x76b224,統率,LDR
+0x76b22c,武力,WAR
+0x76b234,知力,INT
+0x76b23c,政治,POL
+0x76b244,魅力,CHR
+0x76b24c,一騎討ち作戦,Duel Tactic
+0x76b270,情報,Info
+0x76b278,情報,Info
+0x76b280,情報,Info
+0x76b288,情報,Info
+0x76b290,アイテム選択,Select Item
+0x76b2a8,アイテム選択,Select Item
+0x76b458,%4s太守 %4s,%4s Prefect %4s
+0x76b464,%4s太守 ----,%4s Prefect ----
+0x76b474,内政,Domestic
+0x76b47c,矢,Arrow
+0x76b480,矢,Arrow
+0x76b484,全,All
+0x76b488,全,All
+0x76b5a4,%4s太守 %4s,%4s Prefect %4s
+0x76b5b0,%4s太守 ----,%4s Prefect ----
+0x76b5c0,全,All
+0x76b5c4,全,All
+0x76b5d4,－－,--
+0x76b5dc,－－,--
+0x76b5e4,－－,--
+0x76b5ec,将軍, 
+0x76b62c,－－,--
+0x76b634,－－,--
+0x76b63c,－－,--
+0x76b644,－－,--
+0x76b64c,－－,--
+0x76b654,－－－－－,-----
+0x76b660,－－,--
+0x76b668,ｼﾅﾘｵ%s  %3d年  %s,Scenario %s  %3d  %s
+0x76b67c,－,-
+0x76b680,－,-
+0x76b684,－,-
+0x76b688,－,-
+0x76b68c,－,-
+0x76b690,－,-
+0x76b694,－,-
+0x76b698,－,-
+0x76b69c,－,-
+0x76b6a0,－,-
+0x76b6a4,－,-
+0x76b6a8,－,-
+0x76b6ac,－,-
+0x76b6b0,－,-
+0x76b6b4,－,-
+0x76b6b8,入力文字列は無効です。,Invalid input.
+0x76b6d0,変更しますか,Apply the changes?
+0x76b6e0,文字入力（全角 %d 文字まで）,Enter text (up to %d characters)
+0x76b700,文字入力（半角 %d 文字まで）,Enter text (up to %d characters)
+0x76b968,未発見,Undiscovered
+0x76b974,未発見,Undiscovered
+0x76b97c,未発見,Undiscovered
+0x76b984,統率上昇,LDR Up
+0x76b990,統率上昇値,LDR Bonus
+0x76b99c,武力上昇,WAR Up
+0x76b9a8,武力上昇値,WAR Bonus
+0x76b9b4,知力上昇,INT Up
+0x76b9c0,知力上昇値,INT Bonus
+0x76b9cc,政治上昇,POL Up
+0x76b9d8,政治上昇値,POL Bonus
+0x76b9e4,魅力 100\n群雄のみ有効,CHR 100\nRulers only
+0x76b9fc,退却確率上昇,Better retreat chance
+0x76ba0c,治癒\n健康が１カ月で回復,Healing\nHealth recovers in 1 month
+0x76ba24,一騎討ち作戦「暗器」,"Duel tactic ""Hidden Weapon"""
+0x76bc74,新規アイテムの作成 (Alt+N),Create a new item (Alt+N)
+0x76bc90,登録アイテムの変更 (Alt+E),Edit a registered item (Alt+E)
+0x76bcac,登録アイテムの削除 (Alt+D),Delete a registered item (Alt+D)
+0x76bcc8,登録されているアイテムのリスト,Registered items
+0x76bce8,データを更新してもよろしいですか？,Save the changes?
+0x76bd0c,登録アイテムデータのセーブに失敗しました,Failed to save the registered item data
+0x76bd38,新アイテム登録を中止してもよろしいですか？,Stop registering items?
+0x76bd64,シナリオデータのロードに失敗しました,Failed to load the scenario data
+0x76bd8c,「登録武将データ」,"""Registered officer data"""
+0x76c084,覇,Might
+0x76c088,礼,Courtesy
+0x76c08c,和,Harmony
+0x76c090,虎,Tiger
+0x76c094,象,Elephant
+0x76c098,犬,Dog
+0x76c09c,鷲,Eagle
+0x76c0a0,鷹,Hawk
+0x76c0a4,隼,Falcon
+0x76c0a8,黒・白,Black & White
+0x76c0b0,赤・青,Red & Blue
+0x76c0b8,黄,Yellow
+0x76c0bc,早暁,Dawn
+0x76c0c4,真昼,Noon
+0x76c0cc,黄昏,Dusk
+0x76c0d4,冬,Winter
+0x76c0d8,夏,Summer
+0x76c0dc,春・秋,Spring & Autumn
+0x76c0e4,白虎,White Tiger
+0x76c0ec,青龍,Azure Dragon
+0x76c0f4,朱雀,Vermilion Bird
+0x76c0fc,酒,Wine
+0x76c100,詩,Poetry
+0x76c104,琴,Music
+0x76c108,博学な友,A learned friend
+0x76c114,正直な友,An honest friend
+0x76c120,誠実な友,A sincere friend
+0x76c12c,忠義,Loyalty
+0x76c134,尊敬,Respect
+0x76c13c,教養,Learning
+0x76c144,君臣,Lord and vassal
+0x76c14c,親子,Parent and child
+0x76c154,夫婦,Husband and wife
+0x76c15c,仁・義,Benevolence & Justice
+0x76c164,礼・智・信,"Courtesy, Wisdom & Trust"
+0x76c170,忠・孝・悌,"Loyalty, Piety & Respect"
+0x76c17c,師に従順,Obey one's teacher
+0x76c188,親に孝行,Honor one's parents
+0x76c194,賢に尊敬,Respect the wise
+0x76c1a0,日輪,The sun
+0x76c1a8,明月,The bright moon
+0x76c1b0,群星,The stars
+0x76c1b8,即断即決,Decide at once
+0x76c1c4,徹底議論,Debate thoroughly
+0x76c1d0,妥協案,Seek a compromise
+0x76c1d8,自分自身,Myself
+0x76c1e4,父母,My parents
+0x76c1ec,我が子,My children
+0x76c1f4,自分自身,Myself
+0x76c200,学問の師,My teacher
+0x76c20c,父母,My parents
+0x76c214,見捨てる,Abandon him
+0x76c220,諫言する,Remonstrate
+0x76c22c,傍観する,Stand aside
+0x76c238,容姿・容貌,Looks
+0x76c244,誠実さ,Sincerity
+0x76c24c,知識・弁論,Knowledge & eloquence
+0x76c258,明晰な主君,A wise lord
+0x76c264,有能な臣下,Able vassals
+0x76c270,勤勉な民草,Diligent people
+0x76c27c,土地,Land
+0x76c284,民衆,The people
+0x76c28c,政治,POL
+0x76c294,飢饉,Famine
+0x76c29c,無謀な戦争,Reckless war
+0x76c2a8,疫病,Plague
+0x76c2b0,覇道,The way of force
+0x76c2b8,王道,The way of virtue
+0x76c2c0,中道,The middle way
+0x76c2c8,権力,Power
+0x76c2d0,秩序,Order
+0x76c2d8,平和,Peace
+0x76c2e0,天の時,Heaven's timing
+0x76c2e8,人の和,Human harmony
+0x76c2f0,地の利,Advantage of terrain
+0x76c2f8,騎馬,Cavalry
+0x76c300,歩卒,Foot soldiers
+0x76c308,水軍,Navy
+0x76c310,将の武勇,The general's valor
+0x76c31c,兵の士気,The troops' morale
+0x76c328,敵の情報,Knowing the enemy
+0x76c334,殷の紂王,King Zhou of Shang
+0x76c340,周の文王,King Wen of Zhou
+0x76c34c,太公望子牙,Jiang Ziya
+0x76c358,楚の項羽,Xiang Yu of Chu
+0x76c364,漢の劉邦,Liu Bang of Han
+0x76c370,斉の韓信,Han Xin of Qi
+0x76c37c,勇武の韓信,Han Xin the valiant
+0x76c388,策略の張良,Zhang Liang the strategist
+0x76c394,政事の蕭何,Xiao He the statesman
+0x76c494,対象武将選択,Select Officer
+0x76c4f8,なし,None
+0x76c5d0,将軍位を与えられる武将がおりません,No officer can be given a general rank
+0x76c6ac,金 : %d,Gold : %d
+0x76c6b8,%s将軍,%s
+0x76c6c0,なし,None
+0x76c6c8,なし,None
+0x76c6d8,対象武将選択,Select Officer
+0x76c734,実行可能な武将がおりません,No officer is available
+0x76c75c,滅ぼして新王朝を立てるべき,Overthrow it and found a new dynasty
+0x76c778,漢室の復興が第一,Restoring the Han comes first
+0x76c78c,何も干渉しないのが得策,Best not to interfere
+0x76c7bc,金,Gold
+0x76c7c0,兵糧,Food
+0x76c7cc,金,Gold
+0x76c7d0,金,Gold
+0x76c7d4,兵糧,Food
+0x76c7dc,兵糧,Food
+0x76c7e4,金,Gold
+0x76c7e8,兵糧,Food
+0x76c9ac,%sの意見に賛成です,I agree with %s
+0x76c9c0,%sの意見に賛成です,I agree with %s
+0x76c9e0,意見を確認する,Hear the opinions
+0x76c9f0,意見を採択する,Adopt the proposal
+0x76ca00,保留する,Defer
+0x76ca0c,武将意見：同上,Opinion: Same
+0x76ca1c,武将意見：賛成,Opinion: For
+0x76ca2c,武将意見：%sを後継者とする,Opinion: %s as heir
+0x76ca48,武将意見：保留,Opinion: Undecided
+0x76ca58,武将意見：賛成,Opinion: For
+0x76ca68,武将意見：反対,Opinion: Against
+0x76ca78,武将意見：保留,Opinion: Undecided
+0x76ca98,派閥解消確率(%s)(%d),Faction break-up chance (%s)(%d)
+0x76cab0,評定出席武将選択（６人）,Select Council Attendees (6)
+0x76cacc,評定をとりやめますか,Cancel the council?
+0x76cae4,評定は中止されました,The council was cancelled
+0x76cbf0,顔番号表示：,Portrait No.:
+0x76d20c,燕,Yan
+0x76d210,燕,Yan
+0x76d214,燕,Yan
+0x76d218,斉,Qi
+0x76d21c,魏,Wei
+0x76d220,趙,Zhao
+0x76d224,斉,Qi
+0x76d228,晋,Jin
+0x76d22c,楚,Chu
+0x76d230,魯,Lu
+0x76d234,衛,Wei
+0x76d238,鄭,Zheng
+0x76d23c,魏,Wei
+0x76d240,宋,Song
+0x76d244,陳,Chen
+0x76d248,韓,Han
+0x76d24c,周,Zhou
+0x76d250,秦,Qin
+0x76d254,秦,Qin
+0x76d258,秦,Qin
+0x76d25c,涼,Liang
+0x76d260,秦,Qin
+0x76d264,漢,Han
+0x76d268,蜀,Shu
+0x76d26c,蜀,Shu
+0x76d270,巴,Ba
+0x76d274,巴,Ba
+0x76d278,蜀,Shu
+0x76d27c,唐,Tang
+0x76d280,唐,Tang
+0x76d284,楚,Chu
+0x76d288,楚,Chu
+0x76d28c,楚,Chu
+0x76d290,楚,Chu
+0x76d294,楚,Chu
+0x76d298,楚,Chu
+0x76d29c,楚,Chu
+0x76d2a0,呉,Wu
+0x76d2a4,呉,Wu
+0x76d2a8,越,Yue
+0x76d2ac,蔡,Cai
+0x76d2b0,蔡,Cai
+0x76d2b4,呉,Wu
+0x76d2b8,越,Yue
+0x76d2bc,越,Yue
+0x76d2c0,代,Dai
+0x76d2c4,夏,Summer
+0x76d2c8,秦,Qin
+0x76d2cc,越,Yue
+0x76d2d0,蛮,Man
+0x76d2d4,成,Cheng
+0x76d30c,－－,--
+0x76d314,－－,--
+0x76d360,－－,--
+0x76d368,新しく本拠を選択してください,Select a new base
+0x76e310,番号,No.
+0x76e318,群雄名,Ruler
+0x76e320,勢力名,Force
+0x76e328,金,Gold
+0x76e32c,兵糧,Food
+0x76e334,総兵力,Troops
+0x76e33c,官爵,Title
+0x76e344,人徳,Virtue
+0x76e34c,武将,Officer
+0x76e354,軍師,Strategist
+0x76e35c,共同群雄,Joint Ruler
+0x76e368,共同都市,Joint City
+0x76e374,攻込群雄,Invading Ruler
+0x76e380,本拠,Base
+0x76e388,討伐相手,Punish Target
+0x76e394,討伐期間,Punish Term
+0x76e3a0,敵対群雄,Hostile Ruler
+0x76e3ac,従属先,Overlord
+0x76e3b4,情報力,Intel
+0x76e3bc,ﾕｰｻﾞｰ,Player
+0x76e3c4,派閥武将,Faction Officer
+0x76e3d0,派閥武将,Faction Officer
+0x76e3dc,派閥ｶｳﾝﾀｰ,Faction Counter
+0x76e3e8,派閥ｶｳﾝﾀｰ,Faction Counter
+0x76e3f4,歩兵,Infantry
+0x76e3fc,騎兵,Cavalry
+0x76e404,山岳兵,Mountain
+0x76e40c,水軍兵,Navy
+0x76e414,蛮族兵,Tribal
+0x76e41c,鉄騎兵,Armored Cav.
+0x76e424,山越兵,Shanyue
+0x76e42c,皇帝,Emperor
+0x76e434,敵対心,Hostility
+0x76e43c,敵対度,Hostility
+0x76e444,敵対度,Hostility
+0x76e44c,敵対度,Hostility
+0x76e454,敵対度,Hostility
+0x76e45c,敵対度,Hostility
+0x76e464,敵対度,Hostility
+0x76e46c,敵対度,Hostility
+0x76e474,敵対度,Hostility
+0x76e47c,敵対度,Hostility
+0x76e484,敵対度,Hostility
+0x76e48c,敵対度,Hostility
+0x76e494,敵対度,Hostility
+0x76e49c,敵対度,Hostility
+0x76e4a4,敵対度,Hostility
+0x76e4ac,敵対度,Hostility
+0x76e4b4,敵対度,Hostility
+0x76e4bc,敵対度,Hostility
+0x76e4c4,敵対度,Hostility
+0x76e4cc,敵対度,Hostility
+0x76e4d4,敵対度,Hostility
+0x76e4dc,敵対度,Hostility
+0x76e4e4,敵対度,Hostility
+0x76e4ec,敵対度,Hostility
+0x76e4f4,敵対度,Hostility
+0x76e4fc,敵対度,Hostility
+0x76e504,敵対度,Hostility
+0x76e50c,敵対度,Hostility
+0x76e514,同盟,Alliance
+0x76e51c,同盟力,Alliance
+0x76e524,同盟力,Alliance
+0x76e52c,同盟力,Alliance
+0x76e534,同盟力,Alliance
+0x76e53c,同盟力,Alliance
+0x76e544,同盟力,Alliance
+0x76e54c,同盟力,Alliance
+0x76e554,同盟力,Alliance
+0x76e55c,同盟力,Alliance
+0x76e564,同盟力,Alliance
+0x76e56c,同盟力,Alliance
+0x76e574,同盟力,Alliance
+0x76e57c,同盟力,Alliance
+0x76e584,同盟力,Alliance
+0x76e58c,同盟力,Alliance
+0x76e594,同盟力,Alliance
+0x76e59c,同盟力,Alliance
+0x76e5a4,同盟力,Alliance
+0x76e5ac,同盟力,Alliance
+0x76e5b4,同盟力,Alliance
+0x76e5bc,同盟力,Alliance
+0x76e5c4,同盟力,Alliance
+0x76e5cc,同盟力,Alliance
+0x76e5d4,同盟力,Alliance
+0x76e5dc,同盟力,Alliance
+0x76e5e4,同盟力,Alliance
+0x76e5ec,同盟力,Alliance
+0x76e5f4,都市数,Cities
+0x76e5fc,武将数,Officers
+0x76e604,隣接,Adjacent
+0x76e60c,派閥,Faction
+0x76e614,軍事力,Military
+0x76e61c,勢力名,Force
+0x76e624,所在,Location
+0x76e640,状態,Status
+0x76e648,軍事,Military
+0x76e650,外交,Diplomacy
+0x76e658,その他,Other
+0x76e660,群雄選択,Select Ruler
+0x76e674,群雄選択,Select Ruler
+0x76e688,群雄選択,Select Ruler
+0x76e710,実行可能な武将がおりません,No officer is available
+0x76e72c,偽情報をしかけられる都市がありません,No city can be targeted with false reports
+0x76e754,－－,--
+0x76e760,－－,--
+0x76e774,後継者終了,Heir decided
+0x76e834,対象武将選択,Select Officer
+0x76e8a4,ｺﾏﾝﾄﾞ,Command
+0x76e8ac,全,All
+0x76e8b0,全,All
+0x76e8b4,確認,OK
+0x76e9a4,約,About 
+0x76e9ac,万,"0,000"
+0x76e9b0,約,About 
+0x76e9b8,千,",000"
+0x76e9c0,ごく少数,Very few
+0x76eaac,%s様\n勢力名を変更しますか,"Lord %s,\nchange the force name?"
+0x76eac8,勢力名を「%s」に変更しました,"The force is now named ""%s"""
+0x76eae8,%s様、%sの兵士を\nすべて民に戻しますか,"Lord %s, return all troops of %s\nto the people?"
+0x76eb10,兵士を民に戻しました,The troops returned to the people
+0x76eb28,新たにユーザー群雄を設定します\nよろしいですか,Set a new player ruler?
+0x76ebf0,三國志Ⅵ パワーアップキット,Romance of the Three Kingdoms VI Power Up Kit
+0x76ec18,終了できません,Cannot end
+0x76ec28,終了条件(&S)...,Conditions (&S)...
+0x76ec6c,武将が移動されています\n武将を移動してから都市を変更しますか？,Officers have been moved.\nChange the city after moving them?
+0x76f42c,平地,Plain
+0x76f434,草地,Grassland
+0x76f43c,森,Forest
+0x76f440,道,Road
+0x76f444,山,Mountain
+0x76f448,山,Mountain
+0x76f44c,山,Mountain
+0x76f450,進入不可,Impassable
+0x76f45c,水上,Water
+0x76f464,湿地,Marsh
+0x76f46c,城壁,Wall
+0x76f474,城壁の上,On the Wall
+0x76f480,城内,Inside Castle
+0x76f488,政庁,Keep
+0x76f490,階段,Stairs
+0x76f498,帝都予定地,Capital Site
+0x76f4a4,田畑,Fields
+0x76f4ac,街,Town
+0x76f4b0,北門の上,Above North Gate
+0x76f4bc,東門の上,Above East Gate
+0x76f4c8,南門の上,Above South Gate
+0x76f4d4,西門の上,Above West Gate
+0x76f4e0,北門,North Gate
+0x76f4e8,東門,East Gate
+0x76f4f0,南門,South Gate
+0x76f4f8,西門,West Gate
+0x76f500,橋,Bridge
+0x76f504,橋（壊）,Bridge (broken)
+0x76f510,帝都,Imperial Capital
+0x76f518,門,Gate
+0x76f51c,橋,Bridge
+0x76f520,壊,Broken
+0x76f534,連鎖,Chain
+0x76f53c,自力,Alone
+0x76f580,無限ループ,Infinite loop
+0x76f58c,無限ループ,Infinite loop
+0x76f598,無限ループ,Infinite loop
+0x76f5a4,無限ループ,Infinite loop
+0x76f5b0,無限ループ,Infinite loop
+0x76f5d0,申し訳ございません,We apologize
+0x76f5f8,申し訳ございません,We apologize
+0x76f60c,メッセージファイルがオープンできません,Cannot open the message file
+0x76f634,メモリが確保できませんでした,Could not allocate memory
+0x76f658,〒２２３－８５０３\n横浜市港北区箕輪町.\n１－１８－１２\n株式会社光栄\nＥ＆Ｅ事業部ソフトウェア１部,"KOEI Co., Ltd.\nE&E Division, Software Dept. 1\n1-18-12 Minowa-cho, Kohoku-ku\nYokohama 223-8503, Japan"
+0x76f6c8,状態,Status
+0x76f6d0,軍事,Military
+0x76f6d8,外交,Diplomacy
+0x76f6e0,その他,Other
+0x770088,ＭＳ 明朝,Tahoma
+0x770094,読み捨て MOUSEMOVE Message!!,Discarded MOUSEMOVE Message!!
+0x7700b4,同盟国,Ally
+0x7700bc,従属 %s,Vassal of %s
+0x7700c4,盟主,Leader
+0x7700fc,ｺﾏﾝﾄﾞ,Command
+0x770104,全,All
+0x770108,全,All
+0x77010c,確認,OK
+0x770418,確認,OK
+0x770420,中止,Cancel
+0x770428,はい,Yes
+0x770430,いいえ,No
+0x770438,中止,Cancel
+0x770440,再試行,Retry
+0x770448,無視,Ignore
+0x770460,状態,Status
+0x770468,能力,Abilities
+0x770470,作戦,Tactics
+0x770478,その他,Other
+0x770480,武将が集まりませんでした。,No officers gathered.
+0x7704ec,武将が集まりませんでした。,No officers gathered.
+0x770508,武将が集まりませんでした。,No officers gathered.
+0x770524,武将が集まりませんでした。,No officers gathered.
+0x770540,武将が集まりませんでした。,No officers gathered.
+0x77056c,状態,Status
+0x770574,軍事,Military
+0x77057c,内政,Domestic
+0x770584,災害,Disasters
+0x770668,万能型,All-Rounder
+0x770670,将軍型,General
+0x770678,豪傑型,Warrior
+0x770680,知略型,Strategist
+0x770688,文官型,Civil Official
+0x770690,任侠型,Chivalrous
+0x770698,親似型,Like Parent
+0x7706a0,国士無双,Peerless
+0x7706ac,※初期値,* Default
+0x7706b8,※この武将には親が設定されているので、誕生年の変更はできません\n 親武将 : %s,"* This officer has a parent, so the birth year cannot be changed.\n Parent: %s"
+0x770704,※この武将は誰かの親として設定されているので、誕生年の変更は出来ません,"* This officer is someone's parent, so the birth year cannot be changed."
+0x770768,登録武将のデータを更新します\nよろしいですか？,Save the registered officer data?
+0x77079c,データが更新されています\n中止してもよろしいですか？,The data has changed.\nQuit anyway?
+0x7707d0,顔番号変更：%d->,Portrait No.: %d->
+0x7707f4,顔番号変更：%d->,Portrait No.: %d->
+0x770810,顔番号変更：%d->,Portrait No.: %d->
+0x770858,ｼﾅﾘｵ%d (%3d年) :,Scenario %d (%3d) :
+0x77086c,ｼﾅﾘｵ %d (%3d年) :,Scenario %d (%3d) :
+0x770880,%3d歳,Age %3d
+0x7708d0,ルビに半角以外の文字が入力されています,The reading contains invalid characters
+0x77090c,半角文字を使った名前を付けることは出来ません,Names cannot use half-width characters
+0x77093c,不正な文字を使った名前を付けることは出来ません,Names cannot contain invalid characters
+0x77096c,名前には漢字・ひらがな・カタカナのみを使用してください,"Please use only kanji, hiragana and katakana in names"
+0x7709a4,史実武将,Historical
+0x7709b0,登録武将,Registered
+0x7709bc,%sに同じ名前の武将が存在します.,An officer with the same name exists in %s.
+0x7709dc,正常な名前です,The name is valid
+0x7709f4,%4d年%2d月,%4d / %2d
+0x770a00,%4d年    ,%4d     
+0x770a34,年表データ開始識別子が先頭に無い,Chronology data has no start marker
+0x770a58,年データが不正,Invalid year data
+0x770a68,月データが不正,Invalid month data
+0x770a78,君主データが不正,Invalid ruler data
+0x770a8c,年表データの開始文字でない,Not a chronology start character
+0x770aa8,年表データの終了文字が存在しない,Chronology end character missing
+0x770acc,不正な文字が混入,Invalid character found
+0x770ae0,0000年,0000
+0x770ae8,000月,00
+0x770af4,年,/
+0x770af8,月,
+0x770afc,出来事,Event
+0x770b04,%4d年,%4d
+0x770b0c,%2d月,/%2d
+0x770b14,%s (%d年誕生),%s (born %d)
+0x770b50,武将の親子関係を表す,Shows parent-child relations between officers
+0x770b68,親子関係を結んでいない新武将,New officers without parent-child relations
+0x770b88,親子関係を結ぶ,Link as parent and child
+0x770b98,親子関係を解消する,Remove the parent-child link
+0x770bac,血縁設定を変更しますか？,Save the relative settings?
+0x770bc8,血縁設定を中止してもよろしいですか？,Stop editing relatives?
+0x770c44,シナリオデータのロードに失敗しました,Failed to load the scenario data
+0x770cac,選択対象外の項目です,This item cannot be selected
+0x770cc4,既に５人の子供が設定されています,This officer already has 5 children
+0x770ce8,誕生年が１６年以上離れていなくてはいけません,Birth years must be at least 16 years apart
+0x770d28,"親子化判定：親=%s, 子=%s(%d生) => %s","Parent check: parent=%s, child=%s(born %d) => %s"
+0x770d50,史実武将,Historical
+0x770d5c,登録武将,Registered
+0x7716b4,老仙,Old Sage
+0x7716bc,南華,Nanhua
+0x7716c4,献帝,Emperor Xian
+0x7716cc,使者,Envoy
+0x7716d4,兵士,Soldier
+0x7716dc,文官,Official
+0x7716e4,禅, Shan
+0x7716e8,劉,Liu
+0x771744,三國志Ⅵ with パワーアップキット,Romance of the Three Kingdoms VI with Power Up Kit
+0x771768,画面のﾌﾟﾛﾊﾟﾃｨで色数を256色以上に設定してください。\nERRORCODE[%x],Please set the display to 256 colors or more.\nERRORCODE[%x]
+0x7717ac,Windows NT4.0以降でないと動作しません。\nERRORCODE[%x],Requires Windows NT 4.0 or later.\nERRORCODE[%x]
+0x7717e4,Windows NT4.0以降でないと動作しません。\nERRORCODE[%x.%x],Requires Windows NT 4.0 or later.\nERRORCODE[%x.%x]
+0x771ab8,皇帝,Emperor
+0x771ac0,王,King
+0x771ac4,公,Duke
+0x771ac8,丞相,Chancellor
+0x771ad0,大司馬,Grand Marshal
+0x771ad8,太尉,Grand Commandant
+0x771ae0,司徒,Minister over the Masses
+0x771ae8,司空,Minister of Works
+0x771af0,光禄勲,Supt. of the Household
+0x771af8,執金吾,Bearer of the Golden Mace
+0x771b00,衛尉,Commandant of the Guards
+0x771b08,五官中郎将,Gen. of the Five Offices
+0x771b14,左中郎将,Gen. of the Left
+0x771b20,右中郎将,Gen. of the Right
+0x771b2c,南中郎将,Gen. of the South
+0x771b38,北中郎将,Gen. of the North
+0x771b44,虎賁中郎将,Gen. Rapid as Tigers
+0x771b50,羽林中郎将,Gen. of the Feathered Forest
+0x771b5c,州牧,Governor
+0x771b64,州刺史,Inspector
+0x771b6c,なし,None
+0x771b78,・,", "
+0x771b7c,－,-
+0x771b80,－,-
+0x772fd8,魏,Wei
+0x772fdc,漢,Han
+0x772fe0,呉,Wu
+0x772fe4,成,Cheng
+0x772fe8,魏,Wei
+0x772fec,漢中,Hanzhong
+0x772ff4,呉,Wu
+0x772ff8,燕,Yan
+0x772ffc,魏,Wei
+0x773000,%sが憤死しました,%s died in a fit of rage
+0x7730d0,曹操と同盟を結ぶ,Ally with Cao Cao
+0x7730e4,江夏の様子を探る,Scout Jiangxia
+0x7730f8,孫権様、いかがなさいますか,"Lord Sun Quan, what are your orders?"
+0x77312c,同盟の使者を送らない,Send no envoy
+0x773144,諸葛亮を使者として送る,Send Zhuge Liang as envoy
+0x77315c,関羽を使者として送る,Send Guan Yu as envoy
+0x773174,張飛を使者として送る,Send Zhang Fei as envoy
+0x77318c,曹操と同盟する,Ally with Cao Cao
+0x77319c,劉備と同盟する,Ally with Liu Bei
+0x7731ac,劉備様、いかがなさいますか,"Lord Liu Bei, what are your orders?"
+0x7731c8,孫権様、いかがなさいますか,"Lord Sun Quan, what are your orders?"
+0x7731ec,曹操と同盟する,Ally with Cao Cao
+0x7731fc,劉備と同盟する,Ally with Liu Bei
+0x77320c,孫権様、いかがなさいますか,"Lord Sun Quan, what are your orders?"
+0x773230,曹操と同盟する,Ally with Cao Cao
+0x773240,劉備と同盟する,Ally with Liu Bei
+0x773250,孫権様、いかがなさいますか,"Lord Sun Quan, what are your orders?"
+0x77326c,張松を処刑する,Execute Zhang Song
+0x77327c,張松を叩き出す,Throw Zhang Song out
+0x77328c,曹操様、いかがなさいますか,"Lord Cao Cao, what are your orders?"
+0x7732f8,老仙,Old Sage
+0x773300,南華,Nanhua
+0x773308,左慈,Zuo Ci
+0x773310,徽, Hui
+0x773314,司馬,Sima
+0x77331c,文官,Official
+0x773324,兵士,Soldier
+0x77332c,兵士,Soldier
+0x773334,武将,Officer
+0x77333c,武将,Officer
+0x773344,王,King
+0x773348,陳留,Chenliu
+0x773350,霊帝,Emperor Ling
+0x773358,少帝,Emperor Shao
+0x773360,献帝,Emperor Xian
+0x773368,民,People
+0x77336c,民,People
+0x773370,民,People
+0x773374,老人,Old Man
+0x77337c,の母,'s Mother
+0x773384,徐庶,Xu Shu
+0x77338c,貂蝉,Diaochan
+0x773394,使者,Envoy
+0x77339c,侍女,Maid
+0x7733a4,子供,Child
+0x7733ac,童子,Boy
+0x7733b4,嵩, Song
+0x7733b8,曹,Cao
+0x7733bc,定, Ding
+0x7733c0,関,Guan
+0x7733c4,佗, Tuo
+0x7733c8,華,Hua
+0x7733cc,吉, Ji
+0x7733d0,于,Yu
+0x7733d4,夫人, (Lady)
+0x7733dc,蔡,Cai
+0x7733e8,徐庶に偽手紙を送る,Send Xu Shu a forged letter
+0x7733fc,徐庶に偽手紙を送らない,Do not send the letter
+0x773414,%s様、徐庶に偽手紙を送りますか,"Lord %s, send Xu Shu a forged letter?"
+0x7734c0,番号,No.
+0x7734c8,名前,Name
+0x7734d0,群雄名,Ruler
+0x7734d8,上昇人徳,Virtue Gain
+0x7734f8,官爵情報,Title Info
+0x773504,官爵情報,Title Info
+0x773510,官爵情報,Title Info
+0x77351c,官爵情報,Title Info
+0x773528,官爵選択,Select Title
+0x77353c,官爵選択,Select Title
+0x773614,－,-
+0x773618,－－,--
+0x773620,－－－,---
+0x773628,－－－－,----
+0x773634,－－－－－,-----
+0x773640,－－－－－－,------
+0x77366c,火計,Fire
+0x773674,水計,Flood
+0x77367c,落石,Rocks
+0x773684,落穴,Pitfall
+0x77368c,伏兵,Ambush
+0x773694,北,N
+0x773698,東,E
+0x77369c,南,S
+0x7736a0,西,W
+0x7736a4,大喝,Roar
+0x7736ac,生捕り,Capture
+0x7736b4,誘引,Lure
+0x7736bc,交替,Switch
+0x7736c4,説得,Persuade
+0x7736cc,虚報,Bluff
+0x7736d4,一撃必殺,Deathblow
+0x7736e0,側面攻撃,Flank
+0x7736ec,必殺技,Special
+0x7736f4,先制弓矢,First Arrow
+0x773700,偽退却,Feint
+0x773708,暗器,Hidden
+0x773710,０,0
+0x773714,１,1
+0x773718,２,2
+0x77371c,３,3
+0x773720,４,4
+0x773724,５,5
+0x773728,６,6
+0x77372c,７,7
+0x773730,８,8
+0x773734,９,9
+0x773740,未,Ready
+0x773744,済,Done
+0x773748,男,Male
+0x77374c,女,Female
+0x773754,武将バッファセットエラー,Officer buffer set error
+0x773770,皇帝バッファセットエラー,Emperor buffer set error
+0x77378c,軍団バッファセットエラー,Corps buffer set error
+0x7737a8,アイテムバッファセットエラー,Item buffer set error
+0x7737c8,君主バッファセットエラー,Ruler buffer set error
+0x7737e4,戦場バッファセットエラー,Battlefield buffer set error
+0x773800,将軍バッファセットエラー,General buffer set error
+0x77381c,ｼﾅﾘｵバッファセットエラー,Scenario buffer set error
+0x773838,都市バッファセットエラー,City buffer set error
+0x773854,州バッファセットエラー,Province buffer set error
+0x77386c,武将バッファセットエラー,Officer buffer set error
+0x773888,皇帝バッファセットエラー,Emperor buffer set error
+0x7738a4,軍団バッファセットエラー,Corps buffer set error
+0x7738c0,アイテムバッファセットエラー,Item buffer set error
+0x7738e0,君主バッファセットエラー,Ruler buffer set error
+0x7738fc,ランクバッファセットエラー,Rank buffer set error
+0x773918,戦場バッファセットエラー,Battlefield buffer set error
+0x773934,将軍バッファセットエラー,General buffer set error
+0x773950,都市バッファセットエラー,City buffer set error
+0x773984,軍団は出撃を中止できなかった,The corps could not cancel its sortie
+0x773d70,出陣都市選択,Select Sortie City
+0x77407c,COMP遠征中止 %s %s,CPU campaign cancelled %s %s
+0x774090,援軍,Reinforcements
+0x774098,共同軍,Joint Army
+0x7740a0,都市攻略のための軍団,Corps to take a city
+0x7740b8,都市救援のための軍団,Corps to relieve a city
+0x7740d0,都市への軍団,Corps to a city
+0x774234,救援可能な都市がありませんでした,There was no city that could send relief
+0x774258,救援元都市選択,Select Relief City
+0x7746cc,戦術シミュレーションモード用背景のセット失敗しました。,Failed to set the Tactical Simulation background.
+0x774704,戦術シミュレーションモード用背景のセット失敗しました。,Failed to set the Tactical Simulation background.
+0x77473c,セットアップ画面のセット失敗しました。\nSETUP.S6があるか確認してください,Failed to set up the setup screen.\nPlease check that SETUP.S6 exists.
+0x774784,セットアップ画面のセット失敗しました。\nSETUP.S6があるか確認してください,Failed to set up the setup screen.\nPlease check that SETUP.S6 exists.
+0x7747e4,ヘルプの初期化に失敗しました,Failed to initialize Help
+0x774804,グラフィックデータの初期化に失敗しました\nﾒﾓﾘが不足しているか、またはﾃﾞｰﾀﾌｧｲﾙが破損している\nおそれがあります。他のｱﾌﾟﾘｹｰｼｮﾝを終了もしくはﾊｰﾄﾞ\nﾃﾞｨｽｸの空き容量を確認していただくか、再ｲﾝｽﾄｰﾙをし\nてみてください,"Failed to initialize the graphics data.\nMemory may be low or a data file may be damaged.\nPlease close other applications, check the free\ndisk space, or reinstall the game."
+0x7748d4,メインマップのロードに失敗しました,Failed to load the main map
+0x774904,戦闘用グラフィックのロードに失敗しました,Failed to load the battle graphics
+0x774930,ドキュメントの作成に失敗しました,Failed to create the document
+0x774978,ゲームを終了しますか？,Exit the game?
+0x7749b4,不満度を設定してください,Set the discontent
+0x7749d0,未行動にする武将を選択してください,Select an officer to make ready
+0x7749f4,殺す武将を選択してください,Select an officer to kill
+0x774a10,忠誠度を設定してください,Set the loyalty
+0x774a2c,コンピュータに任せますが\nよろしいですか？,Let the computer play?
+0x774a58,全員コンピュータに任せますが\nよろしいですか？,Let the computer play for everyone?
+0x774a88,初期設定に戻ります\nよろしいですか？,Return to setup?
+0x774aac,新たにユーザー群雄を設定しますか？\nよろしいですか？,Set a new player ruler?
+0x774ae0,終了(&X),Close (&X)
+0x774aec,終了(&X),Close (&X)
+0x774af8,終了(&X),Close (&X)
+0x774b54,上書きしてもよろしいですか？,Overwrite?
+0x774bb0,ロード,Load
+0x774bb8,セーブ,Save
+0x774bc0,未 使 用,Empty
+0x774bf4,ううむ・・・,Hmm...
+0x774c04,%s様、いかがなさいますか,"Lord %s, what are your orders?"
+0x774c20,－,-
+0x774c44,在野登用,Recruit Free Officer
+0x774c50,承諾(&Y),Accept (&Y)
+0x774c5c,拒否(&N),Refuse (&N)
+0x774c68,捕虜登用,Recruit Captive
+0x774c74,登用(&T),Recruit (&T)
+0x774c80,斬首(&Z),Execute (&Z)
+0x774c8c,解放(&K),Release (&K)
+0x774c98,%s様、捕虜の%sをどうしますか,"Lord %s, what shall we do with the captive %s?"
+0x774cbc,%s付近,Near %s
+0x775110,番号,No.
+0x775118,名前,Name
+0x775124,兵数,Troops
+0x77512c,軍務経験,Mil. Exp.
+0x775138,武将,Officer
+0x775140,武将,Officer
+0x775148,武将,Officer
+0x775150,武将,Officer
+0x775158,武将,Officer
+0x775160,武将,Officer
+0x775168,武将,Officer
+0x775170,武将,Officer
+0x775178,武将,Officer
+0x775180,武将,Officer
+0x775188,武将,Officer
+0x775190,武将,Officer
+0x775198,武将,Officer
+0x7751a0,武将,Officer
+0x7751a8,武将,Officer
+0x7751b0,武将,Officer
+0x7751b8,武将,Officer
+0x7751c0,武将,Officer
+0x7751c8,武将,Officer
+0x7751d0,武将,Officer
+0x7751d8,武将,Officer
+0x7751e0,武将,Officer
+0x7751e8,武将,Officer
+0x7751f0,武将,Officer
+0x7751f8,武将,Officer
+0x775200,武将,Officer
+0x775208,武将,Officer
+0x775210,武将,Officer
+0x775218,名前,Name
+0x775234,将軍情報,General Info
+0x775240,情報,Info
+0x775248,情報,Info
+0x775250,情報,Info
+0x775258,将軍位選択,Select General Rank
+0x775270,将軍位選択,Select General Rank
+0x7752c4,将軍位の設定を変更しますか？,Save the general rank settings?
+0x7752e4,将軍位の設定が変更されています。\n変更を取り消して処理を中止しますが\nよろしいですか？,The general ranks have been changed.\nDiscard the changes and quit?
+0x7756b4,失敗しました,Failed
+0x7756c4,失敗しました,Failed
+0x7756d4,失敗しました,Failed
+0x7756e4,失敗しました,Failed
+0x7756f4,失敗しました,Failed
+0x775704,失敗しました,Failed
+0x775714,失敗しました,Failed
+0x775774,叡, Rui
+0x775778,曹,Cao
+0x77577c,禅, Shan
+0x775780,劉,Liu
+0x775784,亮, Liang
+0x775788,諸葛,Zhuge
+0x775790,髦, Mao
+0x775794,曹,Cao
+0x77579c,%sｼｮｳｸﾞﾝ,%s General
+0x7757b0,%s将軍,%s
+0x775820,番号,No.
+0x775828,名前,Name
+0x775830,CG番号,Graphic No.
+0x77584c,将軍情報,General Info
+0x775858,将軍情報,General Info
+0x775864,将軍情報,General Info
+0x775870,将軍情報,General Info
+0x77587c,戦場選択,Select Battlefield
+0x775894,戦場選択,Select Battlefield
+0x775a20,１,1
+0x775a24,黄巾の乱,Yellow Turban Rebellion
+0x775a30,２,2
+0x775a34,董卓の野望,Dong Zhuo's Ambition
+0x775a40,３,3
+0x775a44,群雄割拠,Rival Warlords
+0x775a50,４,4
+0x775a54,河北争乱,Strife in Hebei
+0x775a60,５,5
+0x775a64,臥龍と鳳雛,Sleeping Dragon and Young Phoenix
+0x775a70,６,6
+0x775a74,漢中王劉備,"Liu Bei, King of Hanzhong"
+0x775a80,７,7
+0x775a84,星落五丈原,A Star Falls at Wuzhang
+0x775a90,１,1
+0x775a94,義勇軍初陣,The Volunteers' First Battle
+0x775aa0,２,2
+0x775aa4,呂布討伐戦,The Campaign against Lu Bu
+0x775ab0,３,3
+0x775ab4,河北の統一,Unification of Hebei
+0x775ac0,４,4
+0x775ac4,皇帝袁術,Emperor Yuan Shu
+0x775ad0,５,5
+0x775ad4,赤壁の戦い,Battle of Chibi
+0x775ae0,６,6
+0x775ae4,復讐の馬超,Ma Chao's Revenge
+0x775af0,７,7
+0x775af4,出師の表,The Memorial on the Northern Campaign
+0x775b00,０,0
+0x775b04,一騎討ち,Duel
+0x775b10,８,8
+0x775b14,董太師誅殺,The Slaying of Grand Tutor Dong
+0x775b20,９,9
+0x775b24,入蜀,Into Shu
+0x775b2c,１０,10
+0x775b34,昭烈帝崩御,Death of Emperor Zhaolie
+0x775b40,８,8
+0x775b44,白馬長史,The White Horse Chief Clerk
+0x775b50,９,9
+0x775b54,小覇王強襲,The Little Conqueror Strikes
+0x775b60,１０,10
+0x775b68,袁家駆逐,Driving Out the Yuan
+0x775b74,１１,11
+0x775b7c,北伐強行,The Forced Northern Expedition
+0x775b88,１２,12
+0x775b90,諸葛誕決起,Zhuge Dan's Uprising
+0x776014,ＢＧＭサウンドオブジェクトの作成に失敗,Failed to create the BGM sound object
+0x77603c,ＢＧＭの初期化に失敗,Failed to initialize BGM
+0x776088,ＳＥサウンドオブジェクトの作成に失敗,Failed to create the SE sound object
+0x7760b0,効果音の初期化に失敗,Failed to initialize sound effects
+0x7760fc,黎明,Dawn
+0x776104,興亡の序,Prelude to Rise and Fall
+0x776110,旅立,Departure
+0x776118,流亡,Exile
+0x776120,諸国繁栄,Prosperous States
+0x77612c,群雄割拠,Rival Warlords
+0x776138,華北隆々,Glory of the North
+0x776144,大河悠々,The Great River
+0x776150,豊饒の地,Fertile Land
+0x77615c,使者来訪,The Envoy Arrives
+0x776168,廟議,Court Council
+0x776170,桃宴,Peach Garden Feast
+0x776178,寂寥,Solitude
+0x776180,衆議一決,Unanimous Decision
+0x77618c,竜攘虎搏,Dragon and Tiger Clash
+0x776198,覇城攻略,Storming the Castle
+0x7761a4,烈火雷風,Fire and Thunder
+0x7761b0,水軍来襲,The Navy Attacks
+0x7761bc,劣勢,Disadvantage
+0x7761c4,策謀の砦,Fortress of Schemes
+0x7761d0,聖なる戦,Holy War
+0x7761dc,勝勢,Advantage
+0x7761e4,散走,Scattered Flight
+0x7761ec,回春,Rejuvenation
+0x7761f4,城跡,Castle Ruins
+0x7761fc,流星,Falling Star
+0x776204,・・・,...
+0x776270,０,0
+0x776274,１,1
+0x776278,２,2
+0x77627c,３,3
+0x776280,４,4
+0x776284,５,5
+0x776288,６,6
+0x77628c,７,7
+0x776290,８,8
+0x7762a4,登場する,Appear
+0x7762b0,登場しない,Don't Appear
+0x7762d0,見る,Show
+0x7762d8,見ない,Don't Show
+0x77632c,見る,Show
+0x776334,見ない,Don't Show
+0x776350,上級,Advanced
+0x776358,初級,Beginner
+0x776378,仮想,Fictional
+0x776380,史実,Historical
+0x7763c0,ｼﾅﾘｵ%s  %3d年  %s,Scenario %s  %3d  %s
+0x7763dc,？人,?
+0x776598,０,0
+0x77659c,１,1
+0x7765a0,２,2
+0x7765a4,３,3
+0x7765a8,４,4
+0x7765ac,５,5
+0x7765b0,６,6
+0x7765b4,７,7
+0x7765b8,８,8
+0x7765bc,９,9
+0x7765c0,群雄は８人までです。,Up to 8 rulers can be chosen.
+0x7765d8,群雄は８人までです。,Up to 8 rulers can be chosen.
+0x7765f0,群雄は８人までです。,Up to 8 rulers can be chosen.
+0x776658,群雄は８人までです。,Up to 8 rulers can be chosen.
+0x776670,新群雄...,New Ruler...
+0x77667c,選択可能な新武将が登録されていません。,No new officers are available.
+0x7766a4,新武将が登録されていません。,No new officers are registered.
+0x7766c4,ｼﾅﾘｵ%s  %3d年  %s,Scenario %s  %3d  %s
+0x7766d8,選択群雄  %s人,Rulers: %s
+0x7766e8,－,-
+0x77670c,群雄は８人までです。,Up to 8 rulers can be chosen.
+0x7769f4,劉備,Liu Bei
+0x7769fc,曹操,Cao Cao
+0x776a04,袁紹,Yuan Shao
+0x776a0c,袁術,Yuan Shu
+0x776a14,孫権,Sun Quan
+0x776a1c,馬超,Ma Chao
+0x776a24,諸葛亮,Zhuge Liang
+0x776a2c,公孫{G:E000},Gongsun Zan
+0x776a34,孫策,Sun Ce
+0x776a3c,曹操,Cao Cao
+0x776a44,姜維,Jiang Wei
+0x776a4c,諸葛誕,Zhuge Dan
+0x776a54,184年2月～184年7月（6ヶ月間）,184/2 - 184/7 (6 months)
+0x776a74,196年10月～198年9月（2年間）,196/10 - 198/9 (2 years)
+0x776a94,197年1月～199年12月（3年間）,197/1 - 199/12 (3 years)
+0x776ab4,197年3月～201年2月（4年間）,197/3 - 201/2 (4 years)
+0x776ad0,208年9月～209年8月（1年間）,208/9 - 209/8 (1 year)
+0x776aec,211年4月～212年3月（1年間）,211/4 - 212/3 (1 year)
+0x776b08,227年3月～230年2月（3年間）,227/3 - 230/2 (3 years)
+0x776b24,191年7月～193年6月（2年間）,191/7 - 193/6 (2 years)
+0x776b40,200年2月～202年1月（2年間）,200/2 - 202/1 (2 years)
+0x776b5c,202年5月～204年4月（2年間）,202/5 - 204/4 (2 years)
+0x776b78,249年3月～252年2月（3年間）,249/3 - 252/2 (3 years)
+0x776b94,257年4月～260年3月（3年間）,257/4 - 260/3 (3 years)
+0x776c10,程遠志を戦場で捕らえて、斬る,Capture Cheng Yuanzhi in battle and execute him
+0x776c30,呂布を戦場で捕らえて、斬る,Capture Lu Bu in battle and execute him
+0x776c4c,公孫{G:E000}を戦場で捕らえて、斬る,Capture Gongsun Zan in battle and execute him
+0x776c6c,帝都を築き上げ、かつ、４都市を支配する,Build an imperial capital and control 4 cities
+0x776c94,江陵を支配する,Control Jiangling
+0x776ca4,曹操を戦場で捕らえて、斬る,Capture Cao Cao in battle and execute him
+0x776cc0,長安・漢中・成都を含む１２都市を支配する,"Control 12 cities incl. Chang'an, Hanzhong, Chengdu"
+0x776cec,烏丸を含む８都市を支配する,Control 8 cities including Wuhuan
+0x776d08,許昌を含む８都市を支配する,Control 8 cities including Xuchang
+0x776d24,袁譚、袁熙、袁尚が死亡する,"Yuan Tan, Yuan Xi and Yuan Shang die"
+0x776d40,長安、西涼、羌、成都を支配する,"Control Chang'an, Xiliang, Qiang and Chengdu"
+0x776d60,皇帝（曹髦）を擁立する,Install Emperor Cao Mao
+0x776d78,薊・南皮の地を得る,Take Ji and Nanpi
+0x776d8c,小沛・下{G:E020}・寿春を含む１２都市を支配する,"Control 12 cities incl. Xiaopei, Xiapi, Shouchun"
+0x776db8,襄平・北平・薊・南皮・{G:E02D}・平原・北海・晋陽を,"Xiangping, Beiping, Ji, Nanpi, Ye, Pingyuan, Beihai, Jinyang:"
+0x776de8,曹操を戦場で捕らえて、斬る,Capture Cao Cao in battle and execute him
+0x776e04,長安・洛陽・許昌を支配する,"Control Chang'an, Luoyang and Xuchang"
+0x776e20,曹叡を戦場で捕らえて、斬る,Capture Cao Rui in battle and execute him
+0x776e3c,騎兵と鉄騎兵の合計兵数を１０万人以上にする,"Have 100,000+ cavalry and armored cavalry"
+0x776e68,曹操を捕らえて、斬る,Capture Cao Cao and execute him
+0x776e80,２０都市を支配する,Control 20 cities
+0x776e94,１０都市を支配する,Control 10 cities
+0x776ea8,支配する,all under your control
+0x776eb4,司馬昭を捕らえて、斬る,Capture Sima Zhao and execute him
+0x776ecc,司空以上の官爵を得る,Obtain the title of Minister of Works or higher
+0x776f20,劉備が死亡する,Liu Bei dies
+0x776f30,曹操が死亡する,Cao Cao dies
+0x776f40,袁紹が死亡する,Yuan Shao dies
+0x776f50,袁術が死亡する,Yuan Shu dies
+0x776f60,孫権が死亡する,Sun Quan dies
+0x776f70,馬超が死亡する,Ma Chao dies
+0x776f80,諸葛亮が死亡する,Zhuge Liang dies
+0x776f94,公孫{G:E000}が死亡する,Gongsun Zan dies
+0x776fa8,孫策が死亡する,Sun Ce dies
+0x776fb8,曹操が死亡する,Cao Cao dies
+0x776fc8,姜維が死亡する,Jiang Wei dies
+0x776fd8,諸葛誕が死亡する,Zhuge Dan dies
+0x776fec,献帝を失う,Lose Emperor Xian
+0x776ff8,成都が帝都でなくなる,Chengdu is no longer the imperial capital
+0x777010,成都が帝都でなくなる,Chengdu is no longer the imperial capital
+0x777028,ｼﾅﾘｵ%s  %3d年  %s,Scenario %s  %3d  %s
+0x77703c,－,-
+0x77709c,選択可能な新武将が登録されていません。,No new officers are available.
+0x7770c4,先に新群雄を設定してください。,Please set up the new ruler first.
+0x77721c,夫人, (Lady)
+0x777224,糜,Mi
+0x777228,炎, Yan
+0x77722c,司馬,Sima
+0x777234,定陶の戦い,Battle of Dingtao
+0x777240,白馬の戦い,Battle of Baima
+0x77724c,官渡の戦い,Battle of Guandu
+0x777258,潼関の戦い,Battle of Tong Pass
+0x777264,荊州攻防戦,Battle for Jing Province
+0x777270,エンディング,Ending
+0x777280,牛渚攻防戦,Battle for Niuzhu
+0x77728c,江夏の戦い,Battle of Jiangxia
+0x777298,赤壁の戦い,Battle of Chibi
+0x7772a4,濡須の戦い,Battle of Ruxu
+0x7772b0,夷陵の戦い,Battle of Yiling
+0x7772bc,エンディング,Ending
+0x7772cc,博望坡の戦い,Battle of Bowang
+0x7772dc,{G:E060}城攻防戦,Battle for Luo Castle
+0x7772e8,定軍山の戦い,Battle of Mount Dingjun
+0x7772f8,南蛮征討戦,Southern Campaign
+0x777304,祁山の戦い,Battle of Qishan
+0x777310,エンディング,Ending
+0x777320,街亭の戦い,Battle of Jieting
+0x77732c,五丈原の戦い,Battle of Wuzhang Plains
+0x77733c,襄平包囲戦,Siege of Xiangping
+0x777348,寿春攻囲戦,Siege of Shouchun
+0x777354,呉討伐戦,Conquest of Wu
+0x777360,エンディング,Ending
+0x7773f0,定陶の戦い,Battle of Dingtao
+0x7773fc,白馬の戦い,Battle of Baima
+0x777408,官渡の戦い,Battle of Guandu
+0x777414,潼関の戦い,Battle of Tong Pass
+0x777420,荊州攻防戦,Battle for Jing Province
+0x77742c,エンディング,Ending
+0x77743c,牛渚攻防戦,Battle for Niuzhu
+0x777448,江夏の戦い,Battle of Jiangxia
+0x777454,赤壁の戦い,Battle of Chibi
+0x777460,濡須の戦い,Battle of Ruxu
+0x77746c,夷陵の戦い,Battle of Yiling
+0x777478,エンディング,Ending
+0x777488,博望坡の戦い,Battle of Bowang
+0x777498,{G:E060}城攻防戦,Battle for Luo Castle
+0x7774a4,定軍山の戦い,Battle of Mount Dingjun
+0x7774b4,南蛮征討戦,Southern Campaign
+0x7774c0,祁山の戦い,Battle of Qishan
+0x7774cc,エンディング,Ending
+0x7774dc,街亭の戦い,Battle of Jieting
+0x7774e8,五丈原の戦い,Battle of Wuzhang Plains
+0x7774f8,襄平包囲戦,Siege of Xiangping
+0x777504,寿春攻囲戦,Siege of Shouchun
+0x777510,呉討伐戦,Conquest of Wu
+0x77751c,エンディング,Ending
+0x77753c,定陶の戦い,Battle of Dingtao
+0x777548,白馬の戦い,Battle of Baima
+0x777554,官渡の戦い,Battle of Guandu
+0x777560,潼関の戦い,Battle of Tong Pass
+0x77756c,荊州攻防戦,Battle for Jing Province
+0x777578,エンディング,Ending
+0x777588,牛渚攻防戦,Battle for Niuzhu
+0x777594,江夏の戦い,Battle of Jiangxia
+0x7775a0,赤壁の戦い,Battle of Chibi
+0x7775ac,濡須の戦い,Battle of Ruxu
+0x7775b8,夷陵の戦い,Battle of Yiling
+0x7775c4,エンディング,Ending
+0x7775d4,博望坡の戦い,Battle of Bowang
+0x7775e4,{G:E060}城攻防戦,Battle for Luo Castle
+0x7775f0,定軍山の戦い,Battle of Mount Dingjun
+0x777600,南蛮征討戦,Southern Campaign
+0x77760c,祁山の戦い,Battle of Qishan
+0x777618,エンディング,Ending
+0x777628,街亭の戦い,Battle of Jieting
+0x777634,五丈原の戦い,Battle of Wuzhang Plains
+0x777644,襄平包囲戦,Siege of Xiangping
+0x777650,寿春攻囲戦,Siege of Shouchun
+0x77765c,呉討伐戦,Conquest of Wu
+0x777668,エンディング,Ending
+0x777678,次へ(&N),Next (&N)
+0x777684,もう一度(&A),Again (&A)
+0x7776ac,定陶の戦い,Battle of Dingtao
+0x7776b8,白馬の戦い,Battle of Baima
+0x7776c4,官渡の戦い,Battle of Guandu
+0x7776d0,潼関の戦い,Battle of Tong Pass
+0x7776dc,荊州攻防戦,Battle for Jing Province
+0x7776e8,エンディング,Ending
+0x7776f8,牛渚攻防戦,Battle for Niuzhu
+0x777704,江夏の戦い,Battle of Jiangxia
+0x777710,赤壁の戦い,Battle of Chibi
+0x77771c,濡須の戦い,Battle of Ruxu
+0x777728,夷陵の戦い,Battle of Yiling
+0x777734,エンディング,Ending
+0x777744,博望坡の戦い,Battle of Bowang
+0x777754,{G:E060}城攻防戦,Battle for Luo Castle
+0x777760,定軍山の戦い,Battle of Mount Dingjun
+0x777770,南蛮征討戦,Southern Campaign
+0x77777c,祁山の戦い,Battle of Qishan
+0x777788,エンディング,Ending
+0x777798,街亭の戦い,Battle of Jieting
+0x7777a4,五丈原の戦い,Battle of Wuzhang Plains
+0x7777b4,襄平包囲戦,Siege of Xiangping
+0x7777c0,寿春攻囲戦,Siege of Shouchun
+0x7777cc,呉討伐戦,Conquest of Wu
+0x7777d8,エンディング,Ending
+0x7777e8,曹操編シナリオ選択,Cao Cao Campaign: Select Scenario
+0x7777fc,孫策編シナリオ選択,Sun Ce Campaign: Select Scenario
+0x777810,劉備編シナリオ選択,Liu Bei Campaign: Select Scenario
+0x777824,司馬懿編シナリオ選択,Sima Yi Campaign: Select Scenario
+0x777acc,保存しました,Saved
+0x777b44,出陣武将選択,Select Sortie Officers
+0x777b54,参軍武将選択,Select Staff Officer
+0x777b84,携行兵糧/1ヶ月 %d,Food carried / month %d
+0x777c04,定陶の戦い,Battle of Dingtao
+0x777c10,白馬の戦い,Battle of Baima
+0x777c1c,官渡の戦い,Battle of Guandu
+0x777c28,潼関の戦い,Battle of Tong Pass
+0x777c34,荊州攻防戦,Battle for Jing Province
+0x777c40,エンディング,Ending
+0x777c50,牛渚攻防戦,Battle for Niuzhu
+0x777c5c,江夏の戦い,Battle of Jiangxia
+0x777c68,赤壁の戦い,Battle of Chibi
+0x777c74,濡須の戦い,Battle of Ruxu
+0x777c80,夷陵の戦い,Battle of Yiling
+0x777c8c,エンディング,Ending
+0x777c9c,博望坡の戦い,Battle of Bowang
+0x777cac,{G:E060}城攻防戦,Battle for Luo Castle
+0x777cb8,定軍山の戦い,Battle of Mount Dingjun
+0x777cc8,南蛮征討戦,Southern Campaign
+0x777cd4,祁山の戦い,Battle of Qishan
+0x777ce0,エンディング,Ending
+0x777cf0,街亭の戦い,Battle of Jieting
+0x777cfc,五丈原の戦い,Battle of Wuzhang Plains
+0x777d0c,襄平包囲戦,Siege of Xiangping
+0x777d18,寿春攻囲戦,Siege of Shouchun
+0x777d24,呉討伐戦,Conquest of Wu
+0x777d30,エンディング,Ending
+0x777f80,「シナリオデータ」,"""Scenario data"""
+0x777f94,セーブしますか？,Save?
+0x778098,定陶の戦い,Battle of Dingtao
+0x7780a4,白馬の戦い,Battle of Baima
+0x7780b0,官渡の戦い,Battle of Guandu
+0x7780bc,潼関の戦い,Battle of Tong Pass
+0x7780c8,荊州攻防戦,Battle for Jing Province
+0x7780d4,エンディング,Ending
+0x7780e4,牛渚攻防戦,Battle for Niuzhu
+0x7780f0,江夏の戦い,Battle of Jiangxia
+0x7780fc,赤壁の戦い,Battle of Chibi
+0x778108,濡須の戦い,Battle of Ruxu
+0x778114,夷陵の戦い,Battle of Yiling
+0x778120,エンディング,Ending
+0x778130,博望坡の戦い,Battle of Bowang
+0x778140,{G:E060}城攻防戦,Battle for Luo Castle
+0x77814c,定軍山の戦い,Battle of Mount Dingjun
+0x77815c,南蛮征討戦,Southern Campaign
+0x778168,祁山の戦い,Battle of Qishan
+0x778174,エンディング,Ending
+0x778184,街亭の戦い,Battle of Jieting
+0x778190,五丈原の戦い,Battle of Wuzhang Plains
+0x7781a0,襄平包囲戦,Siege of Xiangping
+0x7781ac,寿春攻囲戦,Siege of Shouchun
+0x7781b8,呉討伐戦,Conquest of Wu
+0x7781c4,エンディング,Ending
+0x7781f8,セーブ,Save
+0x778200,ロード,Load
+0x778208,「シナリオデータ」,"""Scenario data"""
+0x77821c,前の選択に戻る,Back
+0x77822c,      未使用,      Empty
+0x778264,ﾋﾞｯﾄﾏｯﾌﾟ ﾌｧｲﾙ (*.bmp)|*.bmp|全てのﾌｧｲﾙ (*.*)|*.*||,Bitmap files (*.bmp)|*.bmp|All files (*.*)|*.*||
+0x77895c,襄平,Xiangping
+0x778964,北平,Beiping
+0x77896c,薊,Ji
+0x778970,南皮,Nanpi
+0x77897c,平原,Pingyuan
+0x778984,北海,Beihai
+0x77898c,晋陽,Jinyang
+0x778994,下{G:E020},Xiapi
+0x77899c,小沛,Xiaopei
+0x7789a4,濮陽,Puyang
+0x7789ac,陳留,Chenliu
+0x7789b4,許昌,Xuchang
+0x7789c0,汝南,Runan
+0x7789c8,河内,Henei
+0x7789d0,洛陽,Luoyang
+0x7789d8,長安,Chang'an
+0x7789e0,天水,Tianshui
+0x7789e8,安定,Anding
+0x7789f0,西涼,Xiliang
+0x7789f8,武都,Wudu
+0x778a00,漢中,Hanzhong
+0x778a08,梓潼,Zitong
+0x778a10,成都,Chengdu
+0x778a18,江州,Jiangzhou
+0x778a20,永安,Yong'an
+0x778a28,建寧,Jianning
+0x778a30,宛,Wan
+0x778a34,新野,Xinye
+0x778a3c,襄陽,Xiangyang
+0x778a44,江陵,Jiangling
+0x778a4c,長沙,Changsha
+0x778a54,零陵,Lingling
+0x778a5c,武陵,Wuling
+0x778a64,桂陽,Guiyang
+0x778a6c,江夏,Jiangxia
+0x778a74,建業,Jianye
+0x778a7c,呉,Wu
+0x778a80,会稽,Kuaiji
+0x778a88,寿春,Shouchun
+0x778a90,廬江,Lujiang
+0x778a98,柴桑,Chaisang
+0x778aa0,南海,Nanhai
+0x778aa8,交趾,Jiaozhi
+0x778ab0,烏丸,Wuhuan
+0x778ab8,匈奴,Xiongnu
+0x778ac0,羌,Qiang
+0x778ac4,山越,Shanyue
+0x778acc,南蛮,Nanman
+0x778ad8,ｼﾞｮｳﾍｲ,Xiangping
+0x778ae0,ﾎｸﾍｲ,Beiping
+0x778aec,ﾅﾝﾋﾟ,Nanpi
+0x778af4,ｷﾞｮｳ,Ye
+0x778afc,ﾍｲｹﾞﾝ,Pingyuan
+0x778b04,ﾎｯｶｲ,Beihai
+0x778b0c,ｼﾝﾖｳ,Jinyang
+0x778b18,ｼｮｳﾊｲ,Xiaopei
+0x778b20,ﾎﾞｸﾖｳ,Puyang
+0x778b28,ﾁﾝﾘｭｳ,Chenliu
+0x778b30,ｷｮｼｮｳ,Xuchang
+0x778b3c,ｼﾞｮﾅﾝ,Runan
+0x778b44,ｶﾀﾞｲ,Henei
+0x778b4c,ﾗｸﾖｳ,Luoyang
+0x778b54,ﾁｮｳｱﾝ,Chang'an
+0x778b5c,ﾃﾝｽｲ,Tianshui
+0x778b64,ｱﾝﾃｲ,Anding
+0x778b6c,ｾｲﾘｮｳ,Xiliang
+0x778b78,ｶﾝﾁｭｳ,Hanzhong
+0x778b80,ｼﾄﾞｳ,Zitong
+0x778b8c,ｺｳｼｭｳ,Jiangzhou
+0x778b94,ｴｲｱﾝ,Yong'an
+0x778b9c,ｹﾝﾈｲ,Jianning
+0x778bac,ｼﾞｮｳﾖｳ,Xiangyang
+0x778bb4,ｺｳﾘｮｳ,Jiangling
+0x778bbc,ﾁｮｳｻ,Changsha
+0x778bc4,ﾚｲﾘｮｳ,Lingling
+0x778bcc,ﾌﾞﾘｮｳ,Wuling
+0x778bd4,ｹｲﾖｳ,Guiyang
+0x778be0,ｹﾝｷﾞｮｳ,Jianye
+0x778bec,ｶｲｹｲ,Kuaiji
+0x778bf4,ｼﾞｭｼｭﾝ,Shouchun
+0x778c00,ｻｲｿｳ,Chaisang
+0x778c08,ﾅﾝｶｲ,Nanhai
+0x778c14,ｳｶﾞﾝ,Wuhuan
+0x778c1c,ｷｮｳﾄﾞ,Xiongnu
+0x778c28,ｻﾝｴﾂ,Shanyue
+0x778c30,ﾅﾝﾊﾞﾝ,Nanman
+0x778c3c,太守に任せる,Leave it to the Prefect
+0x778c4c,軍事中心,Military focus
+0x778c58,内政,Domestic
+0x778c60,移動,Move
+0x778c68,通常,Normal
+0x778c70,帝都,Imperial Capital
+0x778c78,焦土,Scorched Earth
+0x778c80,異民族,Tribe
+0x778c88,朔北交易,Northern Trade
+0x778c94,南海交易,South Sea Trade
+0x778ca0,ｼﾙｸﾛｰﾄﾞ交易,Silk Road Trade
+0x778cac,南中交易,Nanzhong Trade
+0x778e18,TData::SelTaishu 太守選択(%s) start ,TData::SelTaishu select prefect(%s) start 
+0x778e64,%s様、%sの太守を決めてください,"Lord %s, please choose a Prefect for %s"
+0x778e90,都市 (%s) 所属変更,City (%s) changed hands
+0x778ea4,・,", "
+0x778f10,－－,--
+0x778f18,－－,--
+0x778f20,－－,--
+0x778f28,－－,--
+0x778f30,－－,--
+0x778f38,－－,--
+0x778f44,－－－,---
+0x778f5c,－－－－－－,------
+0x778f78,常駐,Resident
+0x778f88,徴兵可能兵科から外せません。,Cannot be removed from the draftable troop types.
+0x778fc8,常駐,Resident
+0x779988,番号,No.
+0x779990,名前,Name
+0x7799b8,人口,Population
+0x7799c0,最大人口,Max Population
+0x7799cc,開発,Farming
+0x7799d4,最大開発,Max Farming
+0x7799e0,商業,Commerce
+0x7799e8,治安,Order
+0x7799f0,歩兵,Infantry
+0x7799f8,騎兵,Cavalry
+0x779a00,山岳兵,Mountain
+0x779a08,水軍兵,Navy
+0x779a10,蛮族兵,Tribal
+0x779a18,鉄騎兵,Armored Cav.
+0x779a20,山越兵,Shanyue
+0x779a28,規模,Size
+0x779a30,気候,Climate
+0x779a38,所属,Force
+0x779a40,ﾕｰｻﾞｰ,Player
+0x779a48,空白,Empty
+0x779a50,太守,Prefect
+0x779a58,次の都市,Next City
+0x779a64,隣接都市,Adjacent City
+0x779a70,隣接都市,Adjacent City
+0x779a7c,隣接都市,Adjacent City
+0x779a88,隣接都市,Adjacent City
+0x779a94,隣接都市,Adjacent City
+0x779aa0,隣接都市,Adjacent City
+0x779aac,本拠,Base
+0x779ab4,武将数,Officers
+0x779abc,可能兵科,Troop Types
+0x779ac8,可能兵科,Troop Types
+0x779ad4,可能兵科,Troop Types
+0x779ae0,可能兵科,Troop Types
+0x779aec,可能兵科,Troop Types
+0x779af8,可能兵科,Troop Types
+0x779b04,可能兵科,Troop Types
+0x779b10,委任,Delegate
+0x779b18,洪水,Flood
+0x779b20,台風,Typhoon
+0x779b28,豊作,Good Harvest
+0x779b30,凶作,Poor Harvest
+0x779b38,ｲﾅｺﾞ,Locusts
+0x779b40,疫病,Plague
+0x779b48,商人FLAG,Merchant FLAG
+0x779b54,補給,Supply
+0x779b5c,集約,Concentrate
+0x779b64,商業都市,Trade City
+0x779b70,ﾅﾝｶｲ,Nanhai
+0x779b78,ｼﾙｸﾛｰﾄﾞ,Silk Road
+0x779b80,ﾅﾝﾁｭｳ,Nanzhong
+0x779b88,帝都,Imperial Capital
+0x779b90,焦土,Scorched Earth
+0x779b98,常駐商人,Resident Merchant
+0x779ba8,ｼﾊﾞｷ,Shibaki
+0x779bb0,ｷｮｼｮｳ,Xuchang
+0x779bcc,状態,Status
+0x779bd4,在野数,Free Officers
+0x779bdc,総兵力,Troops
+0x779be4,徴兵可能兵科,Draftable Types
+0x779bf4,最大商業,Max Commerce
+0x779c00,都市特典,City Bonus
+0x779c0c,軍事力,Military
+0x779c14,距離,Distance
+0x779c1c,商人,Merchant
+0x779c38,状態,Status
+0x779c40,軍事,Military
+0x779c48,内政,Domestic
+0x779c50,災害,Disasters
+0x779c58,都市選択,Select City
+0x779c6c,都市選択,Select City
+0x779c80,都市選択,Select City
+0x779c94,都市選択,Select City
+0x779cc8,遅れずについて来い！！,Keep up with me!!
+0x779ce0,絶対に勝つぞ！！,We will win!!
+0x779cf4,ううむ・・・,Hmm...
+0x779d04,がんばるぞぉ！,Let's do this!
+0x779d14,はぁはぁ、･･･待ってください,"Huff, huff... wait for me"
+0x779d30,ううむ・・・,Hmm...
+0x779d40,ううむ・・・,Hmm...
+0x779d64,%d年%2d月\n%s 中国全土を統一,%d / %2d\n%s unifies China
+0x779db0,新規武将の作成 (Alt+N),Create a new officer (Alt+N)
+0x779dc8,登録武将の変更 (Alt+E),Edit a registered officer (Alt+E)
+0x779de0,登録武将の削除 (Alt+D),Delete a registered officer (Alt+D)
+0x779df8,親子関係の設定 (Alt+K),Set parent-child relations (Alt+K)
+0x779e10,登録されている武将のリスト,Registered officers
+0x779e2c,データを更新してもよろしいですか？,Save the changes?
+0x779e50,登録武将データのセーブに失敗しました,Failed to save the registered officer data
+0x779e78,登録武将データのセーブに失敗しました,Failed to save the registered officer data
+0x779ea0,新武将登録を中止してもよろしいですか？,Stop registering officers?
+0x779f38,シナリオデータのロードに失敗しました,Failed to load the scenario data
+0x77a0e8,初期メッセージ,Initial message
+0x77a120,初めてゲームを始める\nまとめ,First game\nSummary
+0x77a13c,内政,Domestic
+0x77a144,軍事,Military
+0x77a14c,移動,Move
+0x77a154,外交,Diplomacy
+0x77a15c,人事,Personnel
+0x77a164,任免,Appoint
+0x77a16c,計略,Schemes
+0x77a174,特別,Special
+0x77a17c,戦闘,Battle
+0x77a414,あなたは，十分戦いました,You have fought well enough.
+0x77a580,武将所属エラー(%d:%s)(%d:%s)(君主),Officer affiliation error(%d:%s)(%d:%s)(ruler)
+0x77a83c,使者,Envoy
+0x77a8d8,人口流出:(%s)->(%s) %d,Population moved:(%s)->(%s) %d
+0x77a8f0,収入 金(%d:%s),Income gold(%d:%s)
+0x77a990,説得する,Persuade them
+0x77a99c,金を与える,Give them gold
+0x77a9a8,鎮圧する,Suppress them
+0x77a9b4,%s様、どうなさいますか?,"Lord %s, what will you do?"
+0x77a9cc,金%uを払いますか？\n(所持金:%u),Pay %u gold?\n(Gold on hand: %u)
+0x77aa74,朔北交易,Northern Trade
+0x77aa80,南海交易,South Sea Trade
+0x77aa8c,シルクロード交易,Silk Road Trade
+0x77aaa0,南中交易,Nanzhong Trade
+0x77aaac,\n%-6s金%-5d%s,\n%-6s Gold %-5d%s
+0x77ab94,埋伏戻り(%s),Infiltrator returns(%s)
+0x77ac10,捕虜登用:%s:%s,Captive recruited:%s:%s
+0x77ac20,捕虜返還:%s:%s,Captive returned:%s:%s
+0x77ac30,捕虜斬首:%s:%s,Captive executed:%s:%s
+0x77ac58,捕虜脱走:%s:%s,Captive escaped:%s:%s
+0x77ac68,華佗,Hua Tuo
+0x77ac70,徽, Hui
+0x77ac74,司馬,Sima
+0x77ac7c,許劭,Xu Shao
+0x77ac84,于吉,Yu Ji
+0x77ac8c,老仙,Old Sage
+0x77ac94,南華,Nanhua
+0x77ac9c,左慈,Zuo Ci
+0x77aca4,管輅,Guan Lu
+0x77acac,上人,Sage
+0x77acb4,紫虚,Zixu
+0x77ad80,海賊,Pirates
+0x77ad88,黄巾賊,Yellow Turbans
+0x77ad90,山賊,Bandits
+0x77ad98,虎,Tiger
+0x77adc8,賊,Bandits
+0x77adcc,黄巾,Yellow Turbans
+0x77af0c,開発 up(%2d) ,Farming up(%2d) 
+0x77af1c,商業 up(%2d) ,Commerce up(%2d) 
+0x77af2c,治安 up(%2d) ,Order up(%2d) 
+0x77b0e4,初めてゲームを始める,First game
+0x77b0fc,内政,Domestic
+0x77b104,軍事,Military
+0x77b10c,移動,Move
+0x77b114,外交,Diplomacy
+0x77b11c,人事,Personnel
+0x77b124,任免,Appoint
+0x77b12c,計略,Schemes
+0x77b134,特別,Special
+0x77b13c,戦闘,Battle
+0x77b1b4,略奪できません,Cannot plunder
+0x77b1e8,すでに同盟関係にあります,Already allied
+0x77b204,すでに従属関係にあります,Already a vassal
+0x77b268,後漢皇帝を擁していません,You do not hold the Han Emperor
+0x77b284,実行できません,Cannot be done
+0x77b294,与えられる将軍位がありません,There is no general rank to give
+0x77b360,ｼｮｰﾄｼﾅﾘｵ%d,Short Scenario %d
+0x77b36c,ｼｮｰﾄｼﾅﾘｵ%s,Short Scenario %s
+0x77b378,ｼｮｰﾄｼﾅﾘｵ%s,Short Scenario %s
+0x77b384,  ｼﾅﾘｵ%d  ,  Scenario %d  
+0x77b390,  ｼﾅﾘｵ%s  ,  Scenario %s  
+0x77b39c,  ｼﾅﾘｵ%s  ,  Scenario %s  
+0x77b3a8,%s　%3d年 %2d月　%-8s　%s人 %02d/%02d/%02d %02d:%02d:%02d,%s  %3d/%2d  %-8s  %s ruler(s) %02d/%02d/%02d %02d:%02d:%02d
+0x77b404,このセーブデータは使用できません,This save data cannot be used
+0x77b448,－－－－,----
+0x77b454,罠を仕掛けます,Set traps
+0x77b468,増援を送る正規軍を決めてください,Choose the regular army to reinforce
+0x77b900,描画ｵﾌﾞｼﾞｪｸﾄリストの二重作成要求!,Draw object list created twice!
+0x77ba2c,アプリケーションの初期化ができません,Cannot initialize the application
+0x75b818,群雄,Ruler
+0x7763d4,%s人,%s
+0x75c9bc,ﾙﾋﾞ,Reading
+0x775120,ﾙﾋﾞ,Reading
+0x779998,ﾙﾋﾞ,Reading
+0x778978,,Ye
+0x7789bc,,Qiao
+0x778ad4,,Di

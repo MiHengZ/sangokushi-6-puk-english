@@ -1,0 +1,200 @@
+# block 10: ruler chronology (offices, wars, diplomacy, historical events)
+MSG-010-001	{02 0B 65}{T}-based Chancellor{05 05 05}
+MSG-010-002	{02 0B 65}{T}-based Grand Marshal{05 05 05}
+MSG-010-003	{02 0B 65}{T}-based Grand Commandant{05 05 05}
+MSG-010-004	{02 0B 65}{T}-based Minister over the Masses{05 05 05}
+MSG-010-005	{02 0B 65}{T}-based Minister of Works{05 05 05}
+MSG-010-006	{02 0B 65}{T}-based Supt. of the Household{05 05 05}
+MSG-010-007	{02 0B 65}{T}-based Bearer of the Golden Mace{05 05 05}
+MSG-010-008	{02 0B 65}{T}-based Commandant of the Guards{05 05 05}
+MSG-010-009	{02 0B 65}{T}-based Gen. of the Five Offices{05 05 05}
+MSG-010-010	{02 0B 65}{T}-based Gen. of the Left{05 05 05}
+MSG-010-011	{02 0B 65}{T}-based Gen. of the Right{05 05 05}
+MSG-010-012	{02 0B 65}{T}-based Gen. of the South{05 05 05}
+MSG-010-013	{02 0B 65}{T}-based Gen. of the North{05 05 05}
+MSG-010-014	{02 0B 65}{T}-based Gen. Rapid as Tigers{05 05 05}
+MSG-010-015	{02 0B 65}{T}-based Gen. of the Feathered Forest{05 05 05}
+MSG-010-016	Appointed {02 3D 65}{T}{05 05 05}
+MSG-010-017	Appointed {02 3D 65}{T} by {02 02 65}{T}{05 05 05}
+MSG-010-018	{02 02 65}{T} is appointed {02 3D 65}{T}{05 05 05}
+MSG-010-019	{02 01 65}{T} appointed {02 3D 65}{T} by {02 02 65}{T}{05 05 05}
+MSG-010-020	{02 02 65}{T} becomes King{05 05 05}
+MSG-010-021	{02 02 65}{T} is made King{05 05 05}
+MSG-010-022	{02 02 65}{T} is made King by {02 03 65}{T}{05 05 05}
+MSG-010-023	{02 02 65}{T} is made Duke{05 05 05}
+MSG-010-024	{02 02 65}{T} is made Duke by {02 03 65}{T}{05 05 05}
+MSG-010-025	{02 02 65}{T} is appointed Chancellor{05 05 05}
+MSG-010-026	{02 02 65}{T} is appointed Chancellor by {02 03 65}{T}{05 05 05}
+MSG-010-027	{02 02 65}{T} is appointed Grand Marshal{05 05 05}
+MSG-010-028	{02 02 65}{T} is appointed Grand Marshal by {02 03 65}{T}{05 05 05}
+MSG-010-029	{02 02 65}{T} is appointed Grand Commandant{05 05 05}
+MSG-010-030	{02 02 65}{T} is appointed Grand Commandant by {02 03 65}{T}{05 05 05}
+MSG-010-031	{02 02 65}{T} is appointed Minister over the Masses{05 05 05}
+MSG-010-032	{02 02 65}{T} is appointed Minister over the Masses by {02 03 65}{T}{05 05 05}
+MSG-010-033	{02 02 65}{T} is appointed Minister over the Masses{05 05 05}
+MSG-010-034	{02 02 65}{T} is appointed Minister over the Masses by {02 03 65}{T}{05 05 05}
+MSG-010-035	Takes the Han Emperor under the protection of {02 02 65}{T}{05 05 05}
+MSG-010-036	The Han Emperor escapes from {02 02 65}{T}{05 05 05}
+MSG-010-037	Ignores {02 02 65}{T}'s request for a joint attack{05 05 05}
+MSG-010-038	Ignores {02 02 65}{T}'s request for aid{05 05 05}
+MSG-010-039	Captures {02 0B 65}{T}, held by {02 02 65}{T}{05 05 05}
+MSG-010-040	Defends {02 0B 65}{T} against {02 02 65}{T}'s attack{05 05 05}
+MSG-010-041	Defeats {02 02 65}{T}'s corps at {02 51 65}{T}{05 05 05}
+MSG-010-042	Fights alongside {02 02 65}{T} at {02 0B 65}{T} and wins{05 05 05}
+MSG-010-043	Fights alongside {02 02 65}{T} at {02 51 65}{T} and wins{05 05 05}
+MSG-010-044	Fails to take {02 0B 65}{T} from {02 02 65}{T}{05 05 05}
+MSG-010-045	Loses {02 0B 65}{T} to {02 02 65}{T}{05 05 05}
+MSG-010-046	Is defeated by {02 02 65}{T}'s corps at {02 51 65}{T}{05 05 05}
+MSG-010-047	Fights alongside {02 02 65}{T} at {02 0B 65}{T} but is defeated{05 05 05}
+MSG-010-048	Fights alongside {02 02 65}{T} at {02 51 65}{T} but is defeated{05 05 05}
+MSG-010-049	   Takes {02 02 65}{T} into service{05 05 05}
+MSG-010-050	   Takes {02 02 65}{T} and others into service{05 05 05}
+MSG-010-051	   {02 02 65}{T} enters {02 03 65}{T}'s service{05 05 05}
+MSG-010-052	   {02 02 65}{T} and others enter {02 03 65}{T}'s service{05 05 05}
+MSG-010-053	A great rebellion breaks out in {02 02 65}{T}'s domain{05 05 05}
+MSG-010-054	Rebel leader {02 02 65}{T} declares independence in {02 0B 65}{T}{05 05 05}
+MSG-010-055	The officers who plotted the rebellion all leave service{05 05 05}
+MSG-010-056	{02 02 65}{T} rebels and declares independence from {02 03 65}{T}{05 05 05}
+MSG-010-057	{02 02 65}{T} seizes {02 0B 65}{T} and makes it their base{05 05 05}
+MSG-010-058	{02 02 65}{T}'s clan vanishes from the land{05 05 05}
+MSG-010-059	He Jin is assassinated in the palace{05 05 05}
+MSG-010-060	Yuan Shao, Cao Cao and others kill the Ten Attendants{05 05 05}
+MSG-010-061	Dong Zhuo receives He Jin's secret letter and enters the capital{05 05 05}
+MSG-010-062	Dong Zhuo deposes Emperor Shao and enthrones Prince Xie{05 05 05}
+MSG-010-063	Yuan Shao flees to Ji in fear of Dong Zhuo{05 05 05}
+MSG-010-064	Cao Cao fails to assassinate Dong Zhuo and flees{05 05 05}
+MSG-010-065	Cao Cao raises volunteers and takes up arms against Dong Zhuo{05 05 05}
+MSG-010-066	The alliance against Dong Zhuo is formed{05 05 05}
+MSG-010-067	Dong Zhuo burns Luoyang and moves the capital to Chang'an{05 05 05}
+MSG-010-068	Wang Yun and Lu Bu assassinate Dong Zhuo in the palace{05 05 05}
+MSG-010-069	Dong Zhuo's remnants rise up in {02 0B 65}{T}{05 05 05}
+MSG-010-070	Cao Cao's father, Cao Song, is killed by Zhang Kai{05 05 05}
+MSG-010-071	Liu Bei comes to the rescue of Xu, attacked by Cao Cao{05 05 05}
+MSG-010-072	Tao Qian cedes Xu to Liu Bei{05 05 05}
+MSG-010-073	Lu Bu seeks refuge with Liu Bei in Xu{05 05 05}
+MSG-010-074	Liu Bei gives Lu Bu the castle of Xiaopei{05 05 05}
+MSG-010-075	Lu Bu seizes Xiapi while Liu Bei is away{05 05 05}
+MSG-010-076	Lu Bu attacks Xiapi while Liu Bei is away{05 05 05}
+MSG-010-077	Cao Cao holds a royal hunt at Xutian{05 05 05}
+MSG-010-078	Dong Cheng receives a secret edict to destroy Cao Cao{05 05 05}
+MSG-010-079	The secret edict is discovered and Dong Cheng is executed{05 05 05}
+MSG-010-080	Guan Yu surrenders to Cao Cao to protect Liu Bei's wives{05 05 05}
+MSG-010-081	Guan Yu takes his leave of Cao Cao{05 05 05}
+MSG-010-082	Liu Bei is reunited with Guan Yu{05 05 05}
+MSG-010-083	Guan Ping becomes Guan Yu's adopted son{05 05 05}
+MSG-010-084	Liu Bei seeks refuge with Liu Biao in Jing{05 05 05}
+MSG-010-085	Liu Biao gives Liu Bei the castle of Xinye{05 05 05}
+MSG-010-086	Sun Ce is attacked by Xu Gong's retainers{05 05 05}
+MSG-010-087	Sun Ce entrusts his affairs to his brother Sun Quan{05 05 05}
+MSG-010-088	Liu Bei makes Xu Shu his strategist{05 05 05}
+MSG-010-089	Xu Shu leaves Liu Bei, tricked by Cao Cao{05 05 05}
+MSG-010-090	Liu Bei makes Zhuge Liang his strategist{05 05 05}
+MSG-010-091	Zhang Jiao dies of illness{05 05 05}
+MSG-010-092	Zhuge Liang presents his Memorial on Dispatching the Troops{05 05 05}
+MSG-010-093	Gan Ning defects to Wu with Su Fei's help{05 05 05}
+MSG-010-094	Liu Bei names five of his officers the Five Tiger Generals{05 05 05}
+MSG-010-095	Jiang Wei is recalled from the front by Huang Hao's slander{05 05 05}
+MSG-010-096	Sun Ce pawns the Imperial Seal to Yuan Shu for troops{05 05 05}
+MSG-010-097	{02 02 65}{T} receives the Han abdication and becomes Emperor of Wei{05 05 05}
+MSG-010-098	{02 02 65}{T} becomes Emperor of Shu Han in opposition to Wei{05 05 05}
+MSG-010-099	{02 02 65}{T} becomes the first Emperor of Wu{05 05 05}
+MSG-010-100	Yuan Shu proclaims himself Emperor{05 05 05}
+MSG-010-101	Cao Cao becomes King of Wei{05 05 05}
+MSG-010-102	Liu Bei becomes King of Hanzhong{05 05 05}
+MSG-010-103	{02 02 65}{T} becomes King of Wu{05 05 05}
+MSG-010-104	Gongsun Yuan proclaims himself King of Yan{05 05 05}
+MSG-010-105	Liu Qi and Liu Cong quarrel over the succession{05 05 05}
+MSG-010-106	Fearing Cao Cao's advance south, Liu Cong surrenders{05 05 05}
+MSG-010-107	Liu Bei's army is crushed at the Battle of Changban{05 05 05}
+MSG-010-108	Liu Qi of Jiangxia joins forces with Liu Bei{05 05 05}
+MSG-010-109	{02 02 65}{T} meets Sun Quan{05 05 05}
+MSG-010-110	Cao Cao executes Liu Zhang's envoy, Zhang Song{05 05 05}
+MSG-010-111	{02 02 65}{T} adopts Han Hao's advice and sets up military farms{05 05 05}
+MSG-010-112	{02 02 65}{T} establishes the Nine-Rank system{05 05 05}
+MSG-010-113	{02 02 65}{T} moves tens of thousands from Yi to Yang{05 05 05}
+MSG-010-114	{02 02 65}{T} gives Lu Bu the Red Hare and takes him into service{05 05 05}
+MSG-010-115	Zhuge Liang leaves his hut after {02 02 65}{T}'s three visits{05 05 05}
+MSG-010-116	{02 02 65}{T} finds a bronze sparrow statue at Ye{05 05 05}
+MSG-010-117	{02 02 65}{T} begins building the Bronze Sparrow Tower{05 05 05}
+MSG-010-118	Construction of the Bronze Sparrow Tower is halted{05 05 05}
+MSG-010-119	The Bronze Sparrow Tower is completed at Ye{05 05 05}
+MSG-010-120	Xun Yu opposes {02 02 65}{T} becoming Duke of Wei and kills himself{05 05 05}
+MSG-010-121	{02 02 65}{T} declines the title Duke of Wei{05 05 05}
+MSG-010-122	Emperor Ling dies; Emperor Shao (Liu Bian) takes the throne{05 05 05}
+MSG-010-123	Emperor Shao dies; Emperor Xian (Liu Xie) takes the throne{05 05 05}
+MSG-010-124	{02 02 65}{T} takes the imperial throne{05 05 05}
+MSG-010-125	{02 02 65}{T} becomes King{05 05 05}
+MSG-010-126	Battle of Hulao Gate (Dong Zhuo vs. the Coalition){05 05 05}
+MSG-010-127	Battle of Jieqiao (Yuan Shao vs. Gongsun Zan){05 05 05}
+MSG-010-128	Battle of Xu (Cao Cao vs. Tao Qian and Liu Bei){05 05 05}
+MSG-010-129	Battle of Guandu (Cao Cao vs. Yuan Shao){05 05 05}
+MSG-010-130	Battle of Chibi (Sun Quan and Liu Bei vs. Cao Cao){05 05 05}
+MSG-010-131	Battle of Yiling (Lu Xun vs. Liu Bei){05 05 05}
+MSG-010-132	Battle of Jieting (Sima Yi vs. Ma Su){05 05 05}
+MSG-010-133	Battle of Wuzhang Plains (Sima Yi vs. Zhuge Liang){05 05 05}
+MSG-010-134	{02 02 65}{T} moves the capital to Jianye on Zhang Hong's dying advice{05 05 05}
+MSG-010-135	{02 01 65}{T}'s child, {02 02 65}{T}, comes of age{05 05 05}
+MSG-010-136	{02 02 65}{T} dies in battle at {02 51 65}{T}{05 05 05}
+MSG-010-137	{02 02 65}{T} dies in battle at {02 0B 65}{T}{05 05 05}
+MSG-010-138	{02 02 65}{T} dies of illness{05 05 05}
+MSG-010-139	   {02 02 65}{T} becomes the successor{05 05 05}
+MSG-010-140	Banishes {02 02 65}{T}{05 05 05}
+MSG-010-141	Takes {02 02 65}{T} into service{05 05 05}
+MSG-010-142	{02 02 65}{T} defects to {02 03 65}{T}{05 05 05}
+MSG-010-143	{02 02 65}{T} resigns and leaves service{05 05 05}
+MSG-010-144	{02 02 65}{T} dies of rage, in despair at {02 01 65}{T}{05 05 05}
+MSG-010-145	Receives an edict to destroy {02 02 65}{T}{05 05 05}
+MSG-010-146	An edict for their destruction is issued{05 05 05}
+MSG-010-147	Forms an alliance with {02 02 65}{T}{05 05 05}
+MSG-010-148	Accepts {02 02 65}{T}'s offer of alliance{05 05 05}
+MSG-010-149	Makes {02 02 65}{T} a vassal{05 05 05}
+MSG-010-150	Accepts {02 02 65}{T}'s demand to become a vassal{05 05 05}
+MSG-010-151	Breaks the alliance with {02 02 65}{T}{05 05 05}
+MSG-010-152	{02 02 65}{T} breaks off their alliance{05 05 05}
+MSG-010-153	Ends vassalage to {02 02 65}{T}{05 05 05}
+MSG-010-154	{02 02 65}{T} breaks off the vassalage{05 05 05}
+MSG-010-155	Takes {02 02 65}{T} into service by intimidation{05 05 05}
+MSG-010-156	Yields to {02 02 65}{T}'s intimidation{05 05 05}
+MSG-010-157	The alliance with {02 02 65}{T} ends{05 05 05}
+MSG-010-158	{02 02 65}{T} absorbs {02 03 65}{T}'s force{05 05 05}
+MSG-010-159	An edict is issued to destroy {02 02 65}{T}{05 05 05}
+MSG-010-160	Appointed Supt. of the Household{05 05 05}
+MSG-010-161	Appointed Bearer of the Golden Mace{05 05 05}
+MSG-010-162	Appointed Commandant of the Guards{05 05 05}
+MSG-010-163	Appointed Gen. of the Five Offices{05 05 05}
+MSG-010-164	Appointed Gen. of the Left{05 05 05}
+MSG-010-165	Appointed Gen. of the Right{05 05 05}
+MSG-010-166	Appointed Gen. of the South{05 05 05}
+MSG-010-167	Appointed Gen. of the North{05 05 05}
+MSG-010-168	Appointed Gen. Rapid as Tigers{05 05 05}
+MSG-010-169	Appointed Gen. of the Feathered Forest{05 05 05}
+MSG-010-170	Receives the title of Supt. of the Household from {02 02 65}{T}{05 05 05}
+MSG-010-171	Receives the title of Bearer of the Golden Mace from {02 02 65}{T}{05 05 05}
+MSG-010-172	Receives the title of Commandant of the Guards from {02 02 65}{T}{05 05 05}
+MSG-010-173	Receives the title of Gen. of the Five Offices from {02 02 65}{T}{05 05 05}
+MSG-010-174	Receives the title of Gen. of the Left from {02 02 65}{T}{05 05 05}
+MSG-010-175	Receives the title of Gen. of the Right from {02 02 65}{T}{05 05 05}
+MSG-010-176	Receives the title of Gen. of the South from {02 02 65}{T}{05 05 05}
+MSG-010-177	Receives the title of Gen. of the North from {02 02 65}{T}{05 05 05}
+MSG-010-178	Receives the title of Gen. Rapid as Tigers from {02 02 65}{T}{05 05 05}
+MSG-010-179	Receives the title of Gen. of the Feathered Forest from {02 02 65}{T}{05 05 05}
+MSG-010-180	Appointed Governor of {02 47 65}{T}{05 05 05}
+MSG-010-181	Appointed Inspector of {02 47 65}{T}{05 05 05}
+MSG-010-182	Receives the title of Governor of {02 47 65}{T} from {02 02 65}{T}{05 05 05}
+MSG-010-183	Receives the title of Inspector of {02 47 65}{T} from {02 02 65}{T}{05 05 05}
+MSG-010-184	Becomes Governor of {02 47 65}{T}{05 05 05}
+MSG-010-185	Becomes Inspector of {02 47 65}{T}{05 05 05}
+MSG-010-186	Plague breaks out around {02 0B 65}{T}{05 05 05}
+MSG-010-187	Great swarms of locusts appear around {02 0B 65}{T}{05 05 05}
+MSG-010-188	A typhoon passes over {02 0B 65}{T}{05 05 05}
+MSG-010-189	Rivers flood around {02 0B 65}{T}{05 05 05}
+MSG-010-190	A bountiful harvest brings prosperity to {02 0B 65}{T}{05 05 05}
+MSG-010-191	A poor harvest strikes {02 0B 65}{T}{05 05 05}
+MSG-010-192	Yellow Turban remnants rise up in {02 0B 65}{T}{05 05 05}
+MSG-010-193	Yellow Turban remnants rise in great numbers in {02 0B 65}{T} and beyond{05 05 05}
+MSG-010-194	The people of {02 0B 65}{T} revolt{05 05 05}
+MSG-010-195	Revolts spread among the people of {02 0B 65}{T} and elsewhere{05 05 05}
+MSG-010-196	{02 02 65}{T} attempts a rebellion, fails and flees{05 05 05}
+MSG-010-197	Forms an alliance with {02 02 65}{T} by imperial order{05 05 05}
+MSG-010-198	{02 02 65}{T} makes {02 0B 65}{T} the imperial capital{05 05 05}
+MSG-010-199	{02 02 65}{T} rebuilds the ravaged city of {02 0B 65}{T}{05 05 05}
