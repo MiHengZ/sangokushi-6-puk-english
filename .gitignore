@@ -15,9 +15,9 @@ MESSAGE.EN
 # Release packages go under GitHub Releases, not in the repo.
 # Only the source code of the current release is kept.
 release/*
-!release/San6WPK_EN_Patch_1.6/
-release/San6WPK_EN_Patch_1.6/*
-!release/San6WPK_EN_Patch_1.6/source/
+!release/San6WPK_EN_Patch_1.6.1/
+release/San6WPK_EN_Patch_1.6.1/*
+!release/San6WPK_EN_Patch_1.6.1/source/
 
 # System / Python clutter
 __pycache__/
