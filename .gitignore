@@ -15,9 +15,9 @@ MESSAGE.EN
 # Release packages go under GitHub Releases, not in the repo.
 # Only the source code of the current release is kept.
 release/*
-!release/San6WPK_EN_Patch_1.6.1/
-release/San6WPK_EN_Patch_1.6.1/*
-!release/San6WPK_EN_Patch_1.6.1/source/
+!release/San6WPK_EN_Patch_1.6.2/
+release/San6WPK_EN_Patch_1.6.2/*
+!release/San6WPK_EN_Patch_1.6.2/source/
 
 # System / Python clutter
 __pycache__/
@@ -28,3 +28,6 @@ desktop.ini
 
 # Koei text dumps (regenerate locally with the tools; never published)
 dumps/
+
+# Full scenario exports contain Koei data; mods themselves are change lists and can be shared
+mods/*.xlsx
