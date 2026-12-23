@@ -386,7 +386,7 @@ DLG-130-T,一騎討ち作戦指定,Duel Tactics
 DLG-130-00,方針/使用可能作戦数,Policy / Usable Tactics
 DLG-130-01,捨て身で突進,All-out charge
 DLG-130-02,強気に攻撃,Attack boldly
-DLG-130-03,絶対生け捕る　　３,Capture at all costs   3
+DLG-130-03,絶対生け捕る　　３,Capture at all costs
 DLG-130-04,護身を重視,Play it safe
 DLG-130-05,作戦,Tactics
 DLG-130-17,決定,OK
@@ -1004,22 +1004,22 @@ DLG-276-05,グラフィック番号,Graphic No.
 DLG-276-06,表示するメッセージ,Message to show
 DLG-277-05,全,A
 DLG-277-11,将,O
-DLG-277-13,人口,Pop.
+DLG-277-13,人口,Population
 DLG-277-15,在野,Free
 DLG-277-17,開発,Farm
-DLG-277-20,歩兵,Inf.
+DLG-277-20,歩兵,Infantry
 DLG-277-22,蛮兵,Tribal
-DLG-277-24,商業,Com.
-DLG-277-28,騎兵,Cav.
-DLG-277-30,鉄騎,Arm.
+DLG-277-24,商業,Commerce
+DLG-277-28,騎兵,Cavalry
+DLG-277-30,鉄騎,Armored
 DLG-277-32,治安,Order
-DLG-277-36,山岳,Mtn.
-DLG-277-38,山越,Shan.
-DLG-277-40,武将,Offs.
+DLG-277-36,山岳,Mountain
+DLG-277-38,山越,Shanyue
+DLG-277-40,武将,Officers
 DLG-277-43,水軍,Navy
 DLG-277-45,総兵,Total
 DLG-277-47,本拠,Base
-DLG-277-49,軍師,Strat.
+DLG-277-49,軍師,Strategist
 DLG-277-51,金,Gold
 DLG-277-53,兵糧,Food
 DLG-277-55,総兵,Total
@@ -1116,24 +1116,24 @@ DLG-298-06,(敵対心,(Hostility
 DLG-298-11,討伐勢力,Target Force
 DLG-299-10,将,O
 DLG-299-11,本拠,Base
-DLG-299-12,軍師,Strat.
+DLG-299-12,軍師,Strategist
 DLG-299-13,金,Gold
 DLG-299-14,兵糧,Food
 DLG-299-15,人徳,Virtue
 DLG-299-16,開発,Farm
-DLG-299-17,人口,Pop.
-DLG-299-18,商業,Com.
+DLG-299-17,人口,Population
+DLG-299-18,商業,Commerce
 DLG-299-19,治安,Order
-DLG-299-20,武将,Offs.
+DLG-299-20,武将,Officers
 DLG-299-21,情報,Info
 DLG-299-22,在野,Free
-DLG-299-23,歩兵,Inf.
-DLG-299-24,騎兵,Cav.
+DLG-299-23,歩兵,Infantry
+DLG-299-24,騎兵,Cavalry
 DLG-299-25,水軍,Navy
 DLG-299-26,蛮兵,Tribal
-DLG-299-27,山岳,Mtn.
-DLG-299-28,鉄騎,Arm.
-DLG-299-29,山越,Shan.
+DLG-299-27,山岳,Mountain
+DLG-299-28,鉄騎,Armored
+DLG-299-29,山越,Shanyue
 DLG-299-59,総兵,Total
 DLG-299-60,全,All
 DLG-299-62,総兵,Total
@@ -1913,22 +1913,22 @@ STR-61189,前のｳｨﾝﾄﾞｳに切り替える,Switch to the previous wind
 STR-61190,作業中のｳｨﾝﾄﾞｳを閉じ、変更したﾌｧｲﾙの保存を指示,Close the active window; prompts to save files
 STR-61202,ｳｨﾝﾄﾞｳを通常のｻｲｽﾞに戻す,Restore the window to normal size
 STR-61203,ｱﾌﾟﾘｹｰｼｮﾝの切り替え,Switch applications
-STR-61207,・体力が尽きるまで戦う\n・敵が退却したら追いかけ\n　逃がすと矢を放つ\n・誘引・交替・偽退却は\n　使用不可\n・敵の誘引・生捕り・偽退却\n　に掛かりやすい,"- Fights until out of stamina\n- Chases a retreating enemy and\n  shoots arrows if it escapes\n- Cannot use Lure, Switch or\n  Feigned Retreat\n- Vulnerable to enemy Lure,\n  Capture and Feigned Retreat"
+STR-61207,・体力が尽きるまで戦う\n・敵が退却したら追いかけ\n　逃がすと矢を放つ\n・誘引・交替・偽退却は\n　使用不可\n・敵の誘引・生捕り・偽退却\n　に掛かりやすい,"- Fights until out of stamina\n- Chases a retreating enemy and\n  shoots arrows if it escapes\n- Cannot use Lure, Switch or Feigned\n  Retreat\n- Vulnerable to enemy Lure, Capture\n  and Feigned Retreat"
 STR-61208,・体力２０を切ると退却\n・敵が退却したら追いかける\n・最も標準的な方針,- Retreats below 20 stamina\n- Chases a retreating enemy\n- The most standard policy
-STR-61209,・体力３０を切ると退却\n・敵を怪我させない\n・敵が退却したら追いかける\n・大喝・生捕り・暗器・誘引\n　のみ使用可能\n・生捕りは他の方針より\n　成功しやすい,"- Retreats below 30 stamina\n- Does not wound the enemy\n- Chases a retreating enemy\n- Can only use Roar, Capture,\n  Hidden Weapon and Lure\n- Capture succeeds more often\n  than with other policies"
-STR-61210,・体力５０を切ると退却\n・退却成功率も最も高い\n・敵が退却しても追いかけず\n　誘引・偽退却に掛からない\n・暗器・一撃必殺・必殺技・\n　先制弓矢は使用不可\n・敵の大喝に掛かりやすい,"- Retreats below 50 stamina\n- Highest retreat success rate\n- Does not chase a retreating\n  enemy; immune to Lure and\n  Feigned Retreat\n- Cannot use Hidden Weapon,\n  Deathblow, Special Attack or\n  First Arrow\n- Vulnerable to enemy Roar"
-STR-61211,・敵を大声で一喝する\n・敵の体力が少ないほど\n　成功しやすい\n・勇猛な武将には通じにくい,- Roars at the enemy\n- More likely to work the lower\n  the enemy's stamina\n- Rarely works on brave officers
-STR-61212,・突き落として生け捕る\n・双方の体力差が成功率に\n　影響する\n・必殺技に打ち消される,- Knocks the enemy off his horse\n  and captures him\n- Success depends on the\n  stamina difference\n- Cancelled by Special Attack
+STR-61209,・体力３０を切ると退却\n・敵を怪我させない\n・敵が退却したら追いかける\n・大喝・生捕り・暗器・誘引\n　のみ使用可能\n・生捕りは他の方針より\n　成功しやすい,"- Retreats below 30 stamina\n- Does not wound the enemy\n- Chases a retreating enemy\n- Can only use Roar, Capture,\n  Hidden Weapon and Lure\n- Capture succeeds more often than\n  with other policies"
+STR-61210,・体力５０を切ると退却\n・退却成功率も最も高い\n・敵が退却しても追いかけず\n　誘引・偽退却に掛からない\n・暗器・一撃必殺・必殺技・\n　先制弓矢は使用不可\n・敵の大喝に掛かりやすい,"- Retreats below 50 stamina\n- Highest retreat success rate\n- Does not chase a retreating\n  enemy; immune to Lure and\n  Feigned Retreat\n- Cannot use Hidden Weapon,\n  Deathblow, Special Attack or First\n  Arrow\n- Vulnerable to enemy Roar"
+STR-61211,・敵を大声で一喝する\n・敵の体力が少ないほど\n　成功しやすい\n・勇猛な武将には通じにくい,- Roars at the enemy\n- More likely to work the lower the\n  enemy's stamina\n- Rarely works on brave officers
+STR-61212,・突き落として生け捕る\n・双方の体力差が成功率に\n　影響する\n・必殺技に打ち消される,- Knocks the enemy off his horse and\n  captures him\n- Success depends on the stamina\n  difference\n- Cancelled by Special Attack
 STR-61213,・暗器を投げて生け捕る\n・弐回目以降は側面攻撃に\n　打ち消される\n・一撃必殺を打ち消す\n・投げてもなくしたりはしない,- Throws a hidden weapon to\n  capture the enemy\n- From the 2nd round on it is\n  cancelled by Flank Attack\n- Cancels Deathblow\n- The weapon is never lost
-STR-61214,・伏兵によって生け捕る\n・自分の体力が少ないほど\n　敵は引っかかりやすい\n・伏兵が取り逃がすと\n　そのまま引き分け\n・壱回目は使用不可\n・必殺技に打ち消される,"- Captures the enemy with\n  hidden troops\n- The lower your stamina, the\n  likelier the enemy falls for it\n- If the ambush fails, the duel\n  ends in a draw\n- Not usable in the 1st round\n- Cancelled by Special Attack"
-STR-61215,・退却して同じ軍団の武将と\n　交替してもらう\n・近くに同じ軍団の武将が\n　いないと使用できない,- Retreats and lets an officer\n  of the same corps take over\n- Only usable if such an\n  officer is nearby
+STR-61214,・伏兵によって生け捕る\n・自分の体力が少ないほど\n　敵は引っかかりやすい\n・伏兵が取り逃がすと\n　そのまま引き分け\n・壱回目は使用不可\n・必殺技に打ち消される,"- Captures the enemy with hidden\n  troops\n- The lower your stamina, the likelier\n  the enemy falls for it\n- If the ambush fails, the duel ends\n  in a draw\n- Not usable in the 1st round\n- Cancelled by Special Attack"
+STR-61215,・退却して同じ軍団の武将と\n　交替してもらう\n・近くに同じ軍団の武将が\n　いないと使用できない,- Retreats and lets an officer of the\n  same corps take over\n- Only usable if such an officer is\n  nearby
 STR-61216,・敵を説得し退却させる\n・敵の忠誠度、双方の夢\n　などで成功率が決まる,- Persuades the enemy to retreat\n- Success depends on the enemy's\n  loyalty and both officers' dreams
-STR-61217,・壱回目のみ使用可\n・一撃で倒せるが外すと\n　反撃される\n・暗器・先制弓矢・側面攻撃\n　に打ち消される,"- Only usable in the 1st round\n- Defeats the enemy in one blow,\n  but a miss invites a counter\n- Cancelled by Hidden Weapon,\n  First Arrow and Flank Attack"
-STR-61218,・敵の攻撃をかわしながら\n　攻撃する\n・敵の暗器(弐回目以降)・\n　一撃必殺・必殺技を打ち\n　消し、そのときに限って\n　絶大な威力を発揮する,"- Attacks while dodging the\n  enemy's attack\n- Cancels Hidden Weapon (from\n  the 2nd round), Deathblow and\n  Special Attack, dealing\n  tremendous damage when it does"
-STR-61219,・強力な破壊力を持つ大技\n・体力が３０未満のときに\n　使うと、更に威力倍増\n・生捕り・誘引を打ち消す\n・側面攻撃に打ち消される,- A devastating special attack\n- Power doubles when used below\n  30 stamina\n- Cancels Capture and Lure\n- Cancelled by Flank Attack
-STR-61220,・壱回目のみ使用可\n・敵が近づく前に矢を放つ\n・一撃必殺を打ち消し\n　その場合の矢は必ず命中,"- Only usable in the 1st round\n- Shoots an arrow before the\n  enemy closes in\n- Cancels Deathblow, and then\n  the arrow always hits"
-STR-61221,・退却を偽って敵を誘い\n　追ってきた敵に矢を放つ\n・壱回目は使用不可\n・必殺技に打ち消される,"- Feigns retreat to lure the\n  enemy, then shoots arrows at\n  the pursuer\n- Not usable in the 1st round\n- Cancelled by Special Attack"
-STR-61222,・敵に虚報を流し退却させる\n・双方の知力差が成功率に\n　影響する,- Feeds the enemy a false report\n  to make him retreat\n- Success depends on the\n  difference in Intelligence
+STR-61217,・壱回目のみ使用可\n・一撃で倒せるが外すと\n　反撃される\n・暗器・先制弓矢・側面攻撃\n　に打ち消される,"- Only usable in the 1st round\n- Defeats the enemy in one blow,\n  but a miss invites a counter\n- Cancelled by Hidden Weapon, First\n  Arrow and Flank Attack"
+STR-61218,・敵の攻撃をかわしながら\n　攻撃する\n・敵の暗器(弐回目以降)・\n　一撃必殺・必殺技を打ち\n　消し、そのときに限って\n　絶大な威力を発揮する,"- Attacks while dodging the enemy's\n  attack\n- Cancels Hidden Weapon (from the\n  2nd round), Deathblow and Special\n  Attack, dealing tremendous\n  damage when it does"
+STR-61219,・強力な破壊力を持つ大技\n・体力が３０未満のときに\n　使うと、更に威力倍増\n・生捕り・誘引を打ち消す\n・側面攻撃に打ち消される,- A devastating special attack\n- Power doubles when used below 30\n  stamina\n- Cancels Capture and Lure\n- Cancelled by Flank Attack
+STR-61220,・壱回目のみ使用可\n・敵が近づく前に矢を放つ\n・一撃必殺を打ち消し\n　その場合の矢は必ず命中,"- Only usable in the 1st round\n- Shoots an arrow before the enemy\n  closes in\n- Cancels Deathblow, and then the\n  arrow always hits"
+STR-61221,・退却を偽って敵を誘い\n　追ってきた敵に矢を放つ\n・壱回目は使用不可\n・必殺技に打ち消される,"- Feigns retreat to lure the enemy,\n  then shoots arrows at the pursuer\n- Not usable in the 1st round\n- Cancelled by Special Attack"
+STR-61222,・敵に虚報を流し退却させる\n・双方の知力差が成功率に\n　影響する,- Feeds the enemy a false report to\n  make him retreat\n- Success depends on the difference\n  in Intelligence
 STR-61440,開く,Open
 STR-61441,名前を付けて保存,Save As
 STR-61442,すべてのﾌｧｲﾙ (*.*),All Files (*.*)

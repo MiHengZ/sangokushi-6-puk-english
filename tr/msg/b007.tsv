@@ -1,7 +1,7 @@
-# block 7: officer life history (birth, ambitions, deaths)
-MSG-007-001	{05 05 05}
-MSG-007-002	{02 01 65}{T} is born{05 05 05}
-MSG-007-003	{#1}{T}Holds no particular ambition{05 05 05}
+# block 7
+MSG-007-001	{NT}{05 05 05}
+MSG-007-002	{NT}{02 01 65}{T} is born{05 05 05}
+MSG-007-003	{NT}{05 05 04 02 01 85 04 3D 30 01 4A 5B 1B 05 05 05 05 05 04 02 01 85 04 3D 31 01 4A 5C 1B 05 05 05 05 05 04 02 01 85 04 3D 32 01 4A 5D 1B 05 05 05 05 05 04 02 01 85 04 3D 33 01 4A 5E 1B 05 05 05 05 05 04 02 01 85 04 3D 34 01 4A 5F 1B 05 05 05 05 05 04 02 01 85 04 3D 35 01 4A 60 1B 05 05 05 05 05 04 02 01 85 04 3D 36 01 4A 61 1B 05 05 05 05 05 04 02 01 85 04 3D 37 01 4A 62 1B 05 05 05 05 05 04 02 01 85 04 3D 38 01 4A 63 1B 05 05 05 05 05 04 02 01 85 04 3D 39 01 4A 64 1B 05 05 05 05 05 04 02 01 85 04 3D 31 30 01 4A 65 1B 05 05 05}{T}Holds no particular ambition{05 05 05}
 MSG-007-004	Resolves to become a pillar of the state{05 05 05}
 MSG-007-005	Resolves to live for the cause of righteousness{05 05 05}
 MSG-007-006	Resolves to put their talents to use for the world{05 05 05}
@@ -45,4 +45,4 @@ MSG-007-043	Newly resolves simply to survive this age of chaos{05 05 05}
 MSG-007-044	Newly resolves to lay down their life for their lord if need be{05 05 05}
 MSG-007-045	Grieves for the troubled age and newly resolves to become a recluse{05 05 05}
 MSG-007-046	Refuses to surrender and is executed by {02 02 65}{T}{05 05 05}
-MSG-007-047	{05 05 05}
+MSG-007-047	{NT}{05 05 05}

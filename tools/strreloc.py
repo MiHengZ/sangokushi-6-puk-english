@@ -8,8 +8,8 @@ IMAGE_BASE = 0x400000
 
 def apply(d, tr, src_csv=None, refs_json=None, always=False):
     """tr: dict va(int) -> new text (str, encoded cp932). always=True relocates even untranslated strings (test)."""
-    src_csv = src_csv or os.path.join(ROOT, 'out', 'batch2_src.csv')
-    refs = json.load(open(refs_json or os.path.join(ROOT, 'out', 'string_refs.json')))
+    src_csv = src_csv or os.path.join(ROOT, 'tr', 'strings_en.csv')
+    refs = json.load(open(refs_json or os.path.join(ROOT, 'tr', 'string_refs.json')))
     rows = list(csv.DictReader(open(src_csv, encoding='utf-8-sig')))
     blob = bytearray(); place = {}
     for r in rows:

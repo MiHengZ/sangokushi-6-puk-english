@@ -75,12 +75,19 @@ def apply(d):
     blob = bytearray(TABLE + len(table))
     blob[LF:LF + 60] = logfont(); blob[CODE:CODE + len(code)] = code; blob[TABLE:] = table
     assert CODE + len(code) <= TABLE
+    import asmtool
+    start = (len(blob) + 0x1F) & ~0x1F
+    hooks, sym = asmtool.assemble('windows.s', base + start)
+    blob += b'\0' * (start - len(blob)) + hooks
     RB.add_section(d, '.rtkP', bytes(blob), 0xE0000060)
+    for va, old, op, name in HOOK_SITES:
+        put(d, va, {'call': b'\xE8', 'jmp': b'\xE9'}[op] + struct.pack('<i', sym[name] - (va + 5)), expect=bytes.fromhex(old))
+    put(d, DRAG_SLOT[0], struct.pack('<I', sym[DRAG_SLOT[2]]), expect=struct.pack('<I', DRAG_SLOT[1]))
     message_font(d, base + LF)
     put(d, MOVEWINDOW, b'\xE9' + struct.pack('<i', base + CODE - (MOVEWINDOW + 5)), expect=bytes.fromhex('558bec5189'))
     for va, old, new in CODE_CONSTANTS: put(d, va, new, expect=old)
     return ['officer list: reading column removed, %d widths' % len(FIELD_WIDTHS), 'general + city lists: reading column removed', 'message font -> Tahoma 8',
-            f'MoveWindow hook: {len(RECT_OVERRIDES)} rect overrides, {len(CODE_CONSTANTS)} code constants']
+            f'MoveWindow hook: {len(RECT_OVERRIDES)} rect overrides, {len(CODE_CONSTANTS)} code constants', f'window hooks: {len(HOOK_SITES) + 1}']
 
 # ---------------------------------------------------------------- hardcoded pixel layouts
 # CWnd::MoveWindow(LPCRECT, BOOL) wrapper used by 183 call sites; the hook swaps in a new rect
@@ -90,27 +97,60 @@ RECT_OVERRIDES = {
     # Select Ruler (dialog 302), OnInitDialog 0x654376 -- return address: (left, top, right, bottom) px
     0x654428: (360, 12, 625, 34),    # 1394 scenario line
     0x654464: (633, 12, 733, 34),    # 1409 rulers selected
-    0x654606: (360, 308, 733, 476),  # 1722 Ruler Info group
-    0x6546A2: (508, 328, 720, 350),  # 1393 ruler name
-    0x6546F0: (500, 358, 552, 374),  # Title
-    0x65473E: (500, 380, 552, 396),  # Strategist
-    0x65478C: (500, 402, 552, 418),  # Gold
-    0x6547DA: (500, 424, 552, 440),  # Food
-    0x654828: (500, 446, 552, 462),  # Troops
-    0x654876: (556, 358, 656, 374),  # title value
-    0x6548C4: (556, 380, 656, 396),  # strategist value
-    0x654912: (556, 402, 610, 418),  # gold value
-    0x654960: (556, 424, 610, 440),  # food value
-    0x6549AE: (556, 446, 610, 462),  # troops value
-    0x6549FC: (622, 402, 664, 418),  # Virtue
-    0x654A4A: (622, 424, 664, 440),  # Officer
-    0x654A98: (622, 446, 664, 462),  # Base
-    0x654AE6: (668, 402, 700, 418),  # virtue value
-    0x654B34: (668, 424, 700, 440),  # officers value
-    0x654B82: (666, 446, 725, 462),  # base value
-    0x654BCD: (453, 484, 541, 514),  # OK
-    0x654C18: (549, 484, 637, 514),  # Cancel
-    0x654C63: (645, 484, 733, 514),  # Help
+    0x654606: (360, 308, 733, 476),    # 1722 Ruler Info group
+    0x6546A2: (508, 328, 720, 350),    # 1393 ruler name
+    0x6546F0: (500, 358, 552, 374),    # Title
+    0x65473E: (500, 380, 552, 396),    # Strategist
+    0x65478C: (500, 402, 552, 418),    # Gold
+    0x6547DA: (500, 424, 552, 440),    # Food
+    0x654828: (500, 446, 552, 462),    # Troops
+    0x654876: (556, 358, 728, 374),    # title value
+    0x6548C4: (556, 380, 728, 396),    # strategist value
+    0x654912: (556, 402, 610, 418),    # gold value
+    0x654960: (556, 424, 610, 440),    # food value
+    0x6549AE: (556, 446, 610, 462),    # troops value
+    0x6549FC: (618, 402, 664, 418),    # Virtue
+    0x654A4A: (618, 424, 664, 440),    # Officer
+    0x654A98: (618, 446, 664, 462),    # Base
+    0x654AE6: (668, 402, 700, 418),    # virtue value
+    0x654B34: (668, 424, 700, 440),    # officers value
+    0x654B82: (666, 446, 728, 462),    # base value
+    0x654BCD: (453, 484, 541, 514),    # OK
+    0x654C18: (549, 484, 637, 514),    # Cancel
+    0x654C63: (645, 484, 733, 514),    # Help
+    # Select Ruler for short scenarios, OnInitDialog 0x657F.. (same info panel, two more text blocks above it)
+    0x65802E: (360, 12, 733, 34),
+    0x65806A: (360, 52, 428, 68),
+    0x6580AC: (360, 78, 428, 94),
+    0x6580F4: (432, 52, 733, 68),
+    0x65813C: (432, 78, 733, 94),
+    0x65830A: (400, 128, 733, 144),
+    0x658358: (400, 152, 733, 168),
+    0x6583A6: (400, 176, 733, 192),
+    0x6583F4: (400, 200, 733, 216),
+    0x65852C: (400, 250, 733, 266),
+    0x65857A: (400, 274, 733, 290),
+    0x6585C8: (360, 308, 733, 476),
+    0x658664: (508, 328, 720, 350),
+    0x6586B2: (500, 358, 552, 374),
+    0x658700: (500, 380, 552, 396),
+    0x65874E: (500, 402, 552, 418),
+    0x65879C: (500, 424, 552, 440),
+    0x6587EA: (500, 446, 552, 462),
+    0x658838: (556, 358, 728, 374),
+    0x658886: (556, 380, 728, 396),
+    0x6588D4: (556, 402, 610, 418),
+    0x658922: (556, 424, 610, 440),
+    0x658970: (556, 446, 610, 462),
+    0x6589BE: (618, 402, 664, 418),
+    0x658A0C: (618, 424, 664, 440),
+    0x658A5A: (618, 446, 664, 462),
+    0x658AA8: (668, 402, 700, 418),
+    0x658AF6: (668, 424, 700, 440),
+    0x658B44: (666, 446, 728, 462),
+    0x658B8F: (453, 484, 541, 514),
+    0x658BDA: (549, 484, 637, 514),
+    0x658C28: (645, 484, 733, 514),
 }
 # loop-placed ruler buttons / flags in 302: column spacing 114 -> 127 px, button right edge 466 -> 479
 CODE_CONSTANTS = [
@@ -118,6 +158,18 @@ CODE_CONSTANTS = [
     (0x654578, bytes([0x72]), bytes([0x7F])), (0x65458F, bytes([0x72]), bytes([0x7F])),
     (0x6544D0, struct.pack('<I', 0x1D2), struct.pack('<I', 0x1DF)),
     (0x6543B0, struct.pack('<I', 0x2C2), struct.pack('<I', 0x2C2 + 39)),   # window width 706 -> 745
+    (0x657FB6, struct.pack('<I', 0x2C2), struct.pack('<I', 0x2C2 + 39)),   # same, short scenarios
+    # War Council bubble: 16 px bold -> 13 px regular, 4 lines per page
+    (0x4769D7, struct.pack('<i', -16), struct.pack('<i', -13)),
+    (0x4769E5, struct.pack('<I', 700), struct.pack('<I', 400)),
+    (0x476CD6, bytes([3]), bytes([4])),
+    # general list column widths (field table 0x774CC8)
+    (0x774CF4, bytes([4]), bytes([7])), (0x774DD4, bytes([7]), bytes([15])),
+    # Japanese suffixes that have no English counterpart (a blank translation in strings_en.csv is ignored)
+    (0x76B5EC, '将軍'.encode('cp932'), b'\0' * 4),       # Officer Info: rank suffix
+    (0x770AF8, '月'.encode('cp932'), b'\0' * 2),          # Ruler Chronology: month
+    # Tactical Simulation save header: 0x28 bytes in the file, longer battle names froze the Load menu
+    (0x777394, b'%s       %02d/%02d/%02d %02d:%02d:%02d\0', b'%.17s  %02d/%02d/%02d %02d:%02d:%02d\0\0\0'),
     # message buffer (0x465C6A, passed to 0x57DDA0): block 0 lives at +0, the current block at +0x359D,
     # decompressed with no bounds check -> original 0x8C00 leaves only 22115 bytes per block; raise to 256 KB
     (0x465C6B, struct.pack('<I', 0x8C00), struct.pack('<I', 0x40000)),
@@ -132,6 +184,16 @@ CODE_CONSTANTS = [
     (0X52756C, struct.pack('<I', 700), struct.pack('<I', 400)),
 ]
 MSG_BUFFER = 0x40000
+
+# calls redirected to asm/windows.s: (address, original bytes, 'call' / 'jmp', routine)
+HOOK_SITES = [
+    (0x40DF75, 'e86d77ffff', 'call', 'full_name_spaced'),
+    (0x476CE3, 'e8bafbffff', 'call', 'war_council_call'),
+    (0x5B21CF, 'e85c01e7ff', 'call', 'bubble_layout'),
+    (0x6CAF55, '558bec83ec', 'jmp', 'movie_window_fit'),
+    (0x57257D, 'e83edaecff', 'call', 'ruler_label'),
+]
+DRAG_SLOT = (0x72D92C, 0x6EC2CA, 'panel_drag')    # vtable entry
 
 HOOK_ASM = r'''
 .intel_syntax noprefix

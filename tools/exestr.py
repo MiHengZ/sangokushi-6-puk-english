@@ -1,5 +1,5 @@
 import struct,re,sys
-sys.path.insert(0,'/home/claude/rtk6/tools')
+import os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 def pe_info(d):
     pe=struct.unpack_from('<I',d,0x3c)[0]; ns=struct.unpack_from('<H',d,pe+6)[0]
     opt=pe+24; base=struct.unpack_from('<I',d,opt+28)[0]; sz=struct.unpack_from('<H',d,pe+20)[0]

@@ -1,13 +1,13 @@
-# block 53: discontent reports, new officer questionnaire
-MSG-053-001	{#1}My lord, {02 03 65}{T} in {02 0B 65}{T} has been causing trouble lately. Some discontent, perhaps?{05 05 05}My lord, word is that {02 03 65}{T} in {02 0B 65}{T} has grown short-tempered lately.{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} seems irritable lately. Why not have a talk with them?{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} has taken to criticizing everything.{05 05 05}
-MSG-053-002	{#1}My lord, I haven't felt myself lately. Am I working too hard?{05 05 05}My lord, ah... No, it's nothing...{05 05 05}My lord, an ailing heart is more troublesome than an ailing body. Sigh...{05 05 05}My lord, they say discontent makes one sigh more often. Is it true? Sigh...{05 05 05}
-MSG-053-003	{#1}My lord, {02 03 65}{T} and others in {02 0B 65}{T} are complaining, I hear. Why not hold an audience?{05 05 05}
-MSG-053-004	{#1}My lord, more and more people say they feel unwell. Actually, so do I...{05 05 05}My lord, there seem to be more grumblers lately... Come to think of it, I too...{05 05 05}
+# block 53
+MSG-053-001	{NT}{05 05 04 02 01 64 04 3D 02 03 64 01 4A 09 CF 05 05 05 01 53 02 C0 25 34}{T}My lord, {02 03 65}{T} in {02 0B 65}{T}\nhas been causing trouble lately. Some discontent, perhaps?{05 05 05}{T}My lord, word is that {02 03 65}{T} in\n{02 0B 65}{T} has grown short-tempered lately.{05 05 05}{T}My lord, {02 03 65}{T} in {02 0B 65}{T}\nseems irritable lately. Why not have a talk with them?{05 05 05}{T}My lord, {02 03 65}{T} in {02 0B 65}{T}\nhas taken to criticizing everything.{05 05 05}
+MSG-053-002	{NT}{01 53 02 C0 25 34}{T}My lord, I haven't felt myself lately. Am I working too hard?{05 05 05}{T}My lord, ah... No, it's nothing...{05 05 05}{T}My lord, an ailing heart is more troublesome than an ailing body. Sigh...{05 05 05}{T}My lord, they say discontent makes one sigh more often. Is it true? Sigh...{05 05 05}
+MSG-053-003	{NT}{05 05 04 02 01 64 04 3D 02 03 64 01 4A 0B CF 05 05 05}{T}My lord, {02 03 65}{T} and others in\n{02 0B 65}{T} are complaining, I hear. Why not hold a meeting with them?{05 05 05}
+MSG-053-004	{NT}{01 53 02 C0 25 32}{T}My lord, more and more people say they feel unwell. Actually, so do I...{05 05 05}{T}My lord, there seem to be more grumblers lately... Come to think of it, I too...{05 05 05}
 MSG-053-005	The following officers seem increasingly discontent.{05 05 05}
-MSG-053-006	{#1}My lord, {02 03 65}{T} in {02 0B 65}{T} is unwell and asks to rest this month.{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} is in low spirits and asks to rest this month.{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} keeps finding reasons to skip work.{05 05 05}My lord, {02 03 65}{T} in {02 0B 65}{T} asks for leave this month, giving no reason.{05 05 05}
+MSG-053-006	{NT}{01 53 02 C0 25 34}{T}My lord, {02 03 65}{T} in {02 0B 65}{T}\nis unwell and asks to rest this month.{05 05 05}{T}My lord, {02 03 65}{T} in {02 0B 65}{T}\nis in low spirits and asks to rest this month.{05 05 05}{T}My lord, {02 03 65}{T} in {02 0B 65}{T}\nkeeps finding reasons to skip work.{05 05 05}{T}My lord, {02 03 65}{T} in {02 0B 65}{T}\nasks for leave this month, giving no reason.{05 05 05}
 MSG-053-007	My lord, {02 03 65}{T} and several others in {02 0B 65}{T} have requested leave without giving a reason.{05 05 05}
 MSG-053-008	The following officers have requested leave.{05 05 05}
-MSG-053-009	{#1}My lord, {02 03 65}{T} is now our vassal, so the expedition to {02 0B 65}{T} is called off.{05 05 05}
+MSG-053-009	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A 11 CF 05 05 05}{T}My lord, {02 03 65}{T} is now our vassal, so the expedition to\n{02 0B 65}{T} is called off.{05 05 05}
 MSG-053-010	Now that {02 03 65}{T} serves us, I'll call off the expedition to {02 0B 65}{T}.{05 05 05}
 MSG-053-011	Which of these do you value most?{05 05 05}
 MSG-053-012	Which of these animals do you like most?{05 05 05}

@@ -3,7 +3,7 @@ follows reads like a new sentence (no punctuation/verb joining the name)."""
 import sys, os, re, glob
 sys.path.insert(0, os.path.dirname(__file__)); sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'tr'))
 import ls11, msgexport, tsvload
-dic, blocks = ls11.unpack('/mnt/user-data/uploads/San6WPK/message.s6')
+dic, blocks = ls11.unpack(os.path.join(os.environ.get('RTK6_GAME', '/mnt/user-data/uploads/San6WPK'), 'message.s6'))
 jp = {}
 for bi in range(len(blocks)):
     for mid, r in msgexport.entries(blocks, bi): jp[mid] = r

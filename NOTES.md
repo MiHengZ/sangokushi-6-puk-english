@@ -1,31 +1,43 @@
 # RTK VI with Power Up Kit — English translation patch: technical notes
 
-## Current state (test46, 2026-12-03)
+## Current state (1.6.3, 2026-12-23)
 Player-facing instructions: README_EN.txt (also opened by the launcher's "Read Me First" in English mode).
+
+The build sources were recovered from the released 1.6.3 files on 2026-12-23 (the working copy of 1.0-1.6.2 was lost).
+They reproduce all 11 released files and San6WPK_EN.patch byte for byte. **Commit tools/, tr/ and art/ with every release.**
 
 ### Build
 ```
-python3 tools/msgbuild.py <orig>/message.s6 out/MESSAGE.EN tr/msg_b12.tsv tr/msg_b61.tsv tr/msg/*.tsv
-python3 tools/build.py out/San6WPK_EN_testNN.exe --names tr/officer_names.csv --namedict tr/scenario_names.csv \
-    --ui out/ui_en.csv --strings tr/strings_en.csv --msgfile MESSAGE.EN --toolbars --citymaps out/data
+python3 tools/build_all.py GAME_DIR OUT_DIR            # San6WPK_EN.exe + the 10 .EN files
+python3 tools/build_all.py GAME_DIR OUT_DIR 1.6.4      # also San6WPK_EN.patch (set PATCH_VERSION in tools/layouts.py)
 ```
-- Source EXE: work/San6WPK_unpacked.exe (DRM-free). Test builds get new names (San6WPK_EN_testNN.exe);
-  the accepted build is copied to San6WPK_EN.exe, which the launcher starts.
-- --citymaps writes MAINSPR/MAINSMR/MAINAUT/MAINWIN/TOSHI/HEXUNIT/IKBKGND/IKMODE .EN files; the EXE loads
-  those names instead of the .S6 originals (original files never modified).
-- Wrap report: out/msg_wrap_report.tsv.
+- GAME_DIR = original Steam files (never modified). fonts/ needs tahoma.ttf, tahomabd.ttf, msmincho.ttc from Windows.
+- work/San6WPK_unpacked.exe (DRM-free) is created from GAME_DIR if missing. Test builds get new names (San6WPK_EN_testNN.exe).
+- Python packages: Pillow, numpy, opencv-python, cryptography. Also binutils.
 
-### Adding EXE strings
-- New entries in tr/strings_en.csv also need a row in out/batch2_src.csv (va,jp,1,0,5) and a code reference
-  in out/string_refs.json ([[push_addr+1,'push']]); otherwise strreloc skips them.
+### Where things are
+- tr/strings_en.csv: EXE strings by address; empty english = stays Japanese. tr/string_refs.json: where each one is used.
+  More strings: `python3 tools/addstrings.py VA "English"`.
+- **Leave the short event names Japanese** (使者, 兵士, 文官, 献帝, 老仙, 南華 at 0x7716B4-0x7716DC and similar): the game refuses
+  names over 4 bytes ("Name HIDE", no portrait). They are translated on screen through tr/scenario_names.csv.
+- tr/scenario_names.csv: names translated on screen (ranks, items, places, kingdoms, event characters).
+- tr/ui_en.csv: dialogs, menus, string tables. (out/ui_en.csv is only a copy.)
+- tr/dialog_layouts.tsv: exact final position/size of moved controls, applied last (layouts.apply_final).
+- tr/icon_pixels.json: changed pixels of six small icons.
+- art/battle_titles/*.png + tools/sslgtitles.py: Tactical Simulation battle titles, one picture per word.
+- tools/asm/names.s: name getters, long names, kingdom names (section .rtk6). tools/asm/windows.s: War Council wrapping,
+  movie scaling, panel dragging, ruler label (section .rtkP). Call sites: SITES in build_names_patch.py, HOOK_SITES in patches.py.
+- Outdated, don't run: tr/merge.py, tr/make_strings.py, tr/batch*.tsv (would overwrite newer translations).
 
 ### Dialog layouts (tools/layouts.py)
-- PRE_FIT: after font rescaling, before autofit, in scaled DLU -> prefer relative edits.
-- POST_FIT(D, before): after autofit, in final coordinates (same as dumps of the built EXE).
+- PRE_FIT: after font rescaling, before autofit, in scaled DLU -> prefer relative edits. POST_FIT: after autofit.
+- tr/dialog_layouts.tsv wins over both; edit it for small moves.
 - Controls placed by code: patches.RECT_OVERRIDES (MoveWindow hook, keyed by return address) and CODE_CONSTANTS.
 
 ### Messages (tools/msgbuild.py)
-- Soft wrapping with Tahoma 8 widths; per-block widths in WIDTH / WIDTH_RANGES; biographies (blocks 1-6) 314 px.
+- tr/msg_b12.tsv, tr/msg_b61.tsv, tr/msg/bNNN.tsv: MSG-block-number <tab> text <tab> optional width in px. Entries that are
+  missing stay Japanese. Block format: count, that many pointers, entries.
+- Soft wrapping with Tahoma 8 widths; per-block widths in WIDTH (default 200 px).
 - MONO_RANGES: Captive / Recruit speech bubbles (dialog 307, VOCtrl 5580) use a fixed-pitch font, 7 px per byte.
 - Speaker literals stay Japanese; the NPC dictionary (tr/scenario_names.csv) translates them at display time.
 - Block 46 (War Council) is not wrapped at build time: the bubble text object (0x4769D4, Tahoma 10, 4 lines per page)
@@ -34,8 +46,8 @@ python3 tools/build.py out/San6WPK_EN_testNN.exe --names tr/officer_names.csv --
 - Troop estimates: 約/ごく少数 -> "about " / "very few" (mid-sentence in messages).
 
 ### Long names for created officers
-- Extra letters packed into the Reading field (+0x29, 11 bytes = 13 five-bit codes): tools/longnames.c, compiled
-  with gcc -m32 to assembly by build_names_patch.py (.globl stripped; build asserts no R_386 relocations).
+- Extra letters packed into the Reading field (+0x29, 11 bytes = 13 five-bit codes): routines in tools/asm/names.s
+  (originally C, longnames.c, lost).
 - Create Officer name boxes accept 12 letters (LimitText 0x59372B/3B/4B); reading kana check skipped (0x595E3C).
 
 ### Save files

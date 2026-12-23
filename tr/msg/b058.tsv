@@ -1,74 +1,74 @@
-# block 58: event list titles (1-100) and anti-Dong Zhuo / Sun Ce / Yuan Shao / northern campaign / Zhuge Dan event text
-MSG-058-001	    1  Zhang Jiao is rebuked by Nanhua Laoxian{05 05 05}
-MSG-058-002	    2  Zhang Jiao dies before his work is done{05 05 05}
-MSG-058-003	    3  The Ten Attendants assassinate He Jin{05 05 05}
-MSG-058-004	    4  Yuan Shao and Cao Cao slaughter the Ten Attendants{05 05 05}
-MSG-058-005	    5  Dong Zhuo receives He Jin's letter and enters the capital{05 05 05}
-MSG-058-006	    6  The Ten Attendants' Revolt <He Jin's death>{05 05 05}
-MSG-058-007	    7  The Ten Attendants' Revolt <the massacre>{05 05 05}
-MSG-058-008	    8  The Ten Attendants' Revolt <Dong Zhuo enters the capital>{05 05 05}
-MSG-058-009	    9  The Ten Attendants' Revolt <massacre, Dong Zhuo enters>{05 05 05}
+# block 58
+MSG-058-001	    1  Zhang Jiao is rebuked by Nanhua Laoxian{05 05 05}	240
+MSG-058-002	    2  Zhang Jiao dies before his work is done{05 05 05}	240
+MSG-058-003	    3  The Ten Attendants assassinate He Jin{05 05 05}	240
+MSG-058-004	    4  Yuan Shao and Cao Cao slaughter the Ten Attendants{05 05 05}	300
+MSG-058-005	    5  Dong Zhuo receives He Jin's letter and enters the capital{05 05 05}	300
+MSG-058-006	    6  The Ten Attendants' Revolt <He Jin's death>{05 05 05}	255
+MSG-058-007	    7  The Ten Attendants' Revolt <the massacre>{05 05 05}	240
+MSG-058-008	    8  The Ten Attendants' Revolt <Dong Zhuo enters the capital>{05 05 05}	9999
+MSG-058-009	    9  The Ten Attendants' Revolt <massacre, Dong Zhuo enters>{05 05 05}	9999
 MSG-058-010	  10  Dong Zhuo deposes Emperor Shao{05 05 05}
-MSG-058-011	  11  Cao Cao fails to assassinate Dong Zhuo and flees{05 05 05}
-MSG-058-012	  12  The alliance against Dong Zhuo is formed{05 05 05}
-MSG-058-013	  13  Dong Zhuo burns Luoyang and moves the capital{05 05 05}
-MSG-058-014	  14  Chain Stratagem: banquet at Wang Yun's house{05 05 05}
-MSG-058-015	  15  Chain Stratagem: tryst at Fengyi Pavilion{05 05 05}
-MSG-058-016	  16  Chain Stratagem: the imperial envoy arrives{05 05 05}
-MSG-058-017	  17  Chain Stratagem: Dong Zhuo is assassinated{05 05 05}
-MSG-058-018	  18  Chain Stratagem: the remnants rise up{05 05 05}
-MSG-058-019	  19  Cao Cao's father is killed by Zhang Kai{05 05 05}
+MSG-058-011	  11  Cao Cao fails to assassinate Dong Zhuo and flees{05 05 05}	300
+MSG-058-012	  12  The alliance against Dong Zhuo is formed{05 05 05}	240
+MSG-058-013	  13  Dong Zhuo burns Luoyang and moves the capital{05 05 05}	300
+MSG-058-014	  14  Chain Stratagem: banquet at Wang Yun's house{05 05 05}	255
+MSG-058-015	  15  Chain Stratagem: tryst at Fengyi Pavilion{05 05 05}	240
+MSG-058-016	  16  Chain Stratagem: the imperial envoy arrives{05 05 05}	240
+MSG-058-017	  17  Chain Stratagem: Dong Zhuo is assassinated{05 05 05}	240
+MSG-058-018	  18  Chain Stratagem: the remnants rise up{05 05 05}	240
+MSG-058-019	  19  Cao Cao's father is killed by Zhang Kai{05 05 05}	240
 MSG-058-020	  20  Tao Qian cedes Xu to Liu Bei{05 05 05}
 MSG-058-021	  21  The royal hunt at Xutian{05 05 05}
-MSG-058-022	  22  Dong Cheng receives the edict hidden in a jade belt{05 05 05}
-MSG-058-023	  23  Dong Cheng shows Liu Bei the secret edict{05 05 05}
+MSG-058-022	  22  Dong Cheng receives the edict hidden in a jade belt{05 05 05}	300
+MSG-058-023	  23  Dong Cheng shows Liu Bei the secret edict{05 05 05}	240
 MSG-058-024	  24  Discussing heroes over warm wine{05 05 05}
-MSG-058-025	  25  The edict is discovered; Dong Cheng is executed{05 05 05}
+MSG-058-025	  25  The edict is discovered; Dong Cheng is executed{05 05 05}	300
 MSG-058-026	  26  The military farms begin{05 05 05}
-MSG-058-027	  27  Bronze Sparrow Tower: the bronze sparrow is found{05 05 05}
-MSG-058-028	  28  Bronze Sparrow Tower: construction begins{05 05 05}
-MSG-058-029	  29  Bronze Sparrow Tower: the tower is completed{05 05 05}
-MSG-058-030	  30  Bronze Sparrow Tower: the archery contest{05 05 05}
+MSG-058-027	  27  Bronze Sparrow Tower: the bronze sparrow is found{05 05 05}	300
+MSG-058-028	  28  Bronze Sparrow Tower: construction begins{05 05 05}	240
+MSG-058-029	  29  Bronze Sparrow Tower: the tower is completed{05 05 05}	255
+MSG-058-030	  30  Bronze Sparrow Tower: the archery contest{05 05 05}	240
 MSG-058-031	  31  Zuo Ci visits the Villain <calm>{05 05 05}
 MSG-058-032	  32  Zuo Ci visits the Villain <anger>{05 05 05}
-MSG-058-033	  33  Zuo Ci throws a cup and mocks the Villain{05 05 05}
+MSG-058-033	  33  Zuo Ci throws a cup and mocks the Villain{05 05 05}	240
 MSG-058-034	  34  The Villain is finished{05 05 05}
 MSG-058-035	  35  The Nine-Rank system is established{05 05 05}
-MSG-058-036	  36  Sun Ce pawns the Imperial Seal for troops{05 05 05}
-MSG-058-037	  37  Sun Ce is outraged at Yuan Shu's claim to the throne{05 05 05}
+MSG-058-036	  36  Sun Ce pawns the Imperial Seal for troops{05 05 05}	240
+MSG-058-037	  37  Sun Ce is outraged at Yuan Shu's claim to the throne{05 05 05}	300
 MSG-058-038	  38  Sun Ce kills Xu Gong{05 05 05}
 MSG-058-039	  39  Xu Gong's retainers attack Sun Ce{05 05 05}
 MSG-058-040	  40  The Ameng of Wu{05 05 05}
 MSG-058-041	  41  No longer the Ameng of Wu{05 05 05}
-MSG-058-042	  42  Lament of the idle thighs <on heroes>{05 05 05}
-MSG-058-043	  43  Lament of the idle thighs <restoring Han>{05 05 05}
-MSG-058-044	  44  Water Mirror recommends the Dragon and the Phoenix{05 05 05}
+MSG-058-042	  42  Lament of the idle thighs <on heroes>{05 05 05}	240
+MSG-058-043	  43  Lament of the idle thighs <restoring Han>{05 05 05}	240
+MSG-058-044	  44  Water Mirror recommends the Dragon and the Phoenix{05 05 05}	300
 MSG-058-045	  45  Xu Shu arrives{05 05 05}
 MSG-058-046	  46  Xu Shu takes his leave of Liu Bei{05 05 05}
-MSG-058-047	  47  Three visits: recommended by Xu Shu{05 05 05}
-MSG-058-048	  48  Three visits: recommended by Water Mirror{05 05 05}
-MSG-058-049	  49  Three visits: second visit <Xu Shu's advice>{05 05 05}
-MSG-058-050	  50  Three visits: second visit <Water Mirror's advice>{05 05 05}
-MSG-058-051	  51  Three visits: third visit <with Guan Yu and Zhang Fei>{05 05 05}
+MSG-058-047	  47  Three visits: recommended by Xu Shu{05 05 05}	240
+MSG-058-048	  48  Three visits: recommended by Water Mirror{05 05 05}	240
+MSG-058-049	  49  Three visits: second visit <Xu Shu's advice>{05 05 05}	240
+MSG-058-050	  50  Three visits: second visit <Water Mirror's advice>{05 05 05}	300
+MSG-058-051	  51  Three visits: third visit <with Guan Yu and Zhang Fei>{05 05 05}	300
 MSG-058-052	  52  Three visits: third visit{05 05 05}
-MSG-058-053	  53  Kongming leaves his hut of his own accord{05 05 05}
+MSG-058-053	  53  Kongming leaves his hut of his own accord{05 05 05}	240
 MSG-058-054	  54  Strife in Jing: Jing divided{05 05 05}
-MSG-058-055	  55  Strife in Jing: Cao Cao marches south{05 05 05}
+MSG-058-055	  55  Strife in Jing: Cao Cao marches south{05 05 05}	240
 MSG-058-056	  56  Eve of Chibi: a hunt at Jiangxia{05 05 05}
-MSG-058-057	  57  Eve of Chibi: visit to Wu <Zhuge Liang>{05 05 05}
+MSG-058-057	  57  Eve of Chibi: visit to Wu <Zhuge Liang>{05 05 05}	240
 MSG-058-058	  58  Eve of Chibi: visit to Wu <Guan Yu>{05 05 05}
-MSG-058-059	  59  Eve of Chibi: visit to Wu <Zhang Fei>{05 05 05}
-MSG-058-060	  60  Liu Bei gives Kongming his opinion of Ma Su{05 05 05}
-MSG-058-061	  61  The Young Phoenix is no mere county magistrate{05 05 05}
-MSG-058-062	  62  Zhang Song seeks a buyer for Western Shu{05 05 05}
-MSG-058-063	  63  No match for the Lord of the Beautiful Beard{05 05 05}
+MSG-058-059	  59  Eve of Chibi: visit to Wu <Zhang Fei>{05 05 05}	240
+MSG-058-060	  60  Liu Bei gives Kongming his opinion of Ma Su{05 05 05}	240
+MSG-058-061	  61  The Young Phoenix is no mere county magistrate{05 05 05}	300
+MSG-058-062	  62  Zhang Song seeks a buyer for Western Shu{05 05 05}	240
+MSG-058-063	  63  No match for the Lord of the Beautiful Beard{05 05 05}	240
 MSG-058-064	  64  The Five Tiger Generals{05 05 05}
 MSG-058-065	  65  The Five Tiger Generals <Wei Yan>{05 05 05}
-MSG-058-066	  66  The Memorial on Dispatching the Troops{05 05 05}
+MSG-058-066	  66  The Memorial on Dispatching the Troops{05 05 05}	240
 MSG-058-067	  67  Huang Hao's slander{05 05 05}
 MSG-058-068	  68  The Emperor of Wei is enthroned{05 05 05}
-MSG-058-069	  69  The Emperor of Shu Han is enthroned <Kongming feigns illness>{05 05 05}
-MSG-058-070	  70  The Emperor of Shu Han is enthroned{05 05 05}
+MSG-058-069	  69  The Emperor of Shu Han is enthroned <Kongming feigns illness>{05 05 05}	9999
+MSG-058-070	  70  The Emperor of Shu Han is enthroned{05 05 05}	240
 MSG-058-071	  71  The Emperor of Wu is enthroned{05 05 05}
 MSG-058-072	  72  The Emperor of Cheng is enthroned{05 05 05}
 MSG-058-073	  73  The King of Wei is enthroned{05 05 05}
@@ -76,30 +76,30 @@ MSG-058-074	  74  The King of Hanzhong is enthroned{05 05 05}
 MSG-058-075	  75  The King of Wu is enthroned{05 05 05}
 MSG-058-076	  76  The King of Yan is enthroned{05 05 05}
 MSG-058-077	  77  Uproar over the Duke of Wei title{05 05 05}
-MSG-058-078	  78  Uproar over the Duke of Wei title <Xun Yu's death>{05 05 05}
-MSG-058-079	  79  Lu Bu among men, Red Hare among horses{05 05 05}
-MSG-058-080	  80  On the two Xuns' advice, Cheng Yu is employed{05 05 05}
-MSG-058-081	  81  On Cheng Yu's advice, Guo Jia is employed{05 05 05}
-MSG-058-082	  82  On Guo Jia's advice, Liu Ye is employed{05 05 05}
-MSG-058-083	  83  On Liu Ye's advice, Man Chong and Lu Qian are employed{05 05 05}
-MSG-058-084	  84  On Man Chong and Lu Qian's advice, Mao Jie is employed{05 05 05}
-MSG-058-085	  85  Dian Wei chases a tiger in the mountains{05 05 05}
+MSG-058-078	  78  Uproar over the Duke of Wei title <Xun Yu's death>{05 05 05}	300
+MSG-058-079	  79  Lu Bu among men, Red Hare among horses{05 05 05}	240
+MSG-058-080	  80  On the two Xuns' advice, Cheng Yu is employed{05 05 05}	255
+MSG-058-081	  81  On Cheng Yu's advice, Guo Jia is employed{05 05 05}	240
+MSG-058-082	  82  On Guo Jia's advice, Liu Ye is employed{05 05 05}	240
+MSG-058-083	  83  On Liu Ye's advice, Man Chong and Lu Qian are employed{05 05 05}	300
+MSG-058-084	  84  On Man Chong and Lu Qian's advice, Mao Jie is employed{05 05 05}	300
+MSG-058-085	  85  Dian Wei chases a tiger in the mountains{05 05 05}	240
 MSG-058-086	  86  Xu Chu vs. Dian Wei{05 05 05}
 MSG-058-087	  87  Zhou Yu asks Lu Su for provisions{05 05 05}
-MSG-058-088	  88  On Zhou Yu's advice, the two Zhangs join{05 05 05}
-MSG-058-089	  89  On Zhou Yu's advice, Lu Su is employed{05 05 05}
-MSG-058-090	  90  On Lu Su's advice, Zhuge Jin is employed{05 05 05}
-MSG-058-091	  91  On Zhang Hong's advice, Gu Yong is employed{05 05 05}
+MSG-058-088	  88  On Zhou Yu's advice, the two Zhangs join{05 05 05}	240
+MSG-058-089	  89  On Zhou Yu's advice, Lu Su is employed{05 05 05}	240
+MSG-058-090	  90  On Lu Su's advice, Zhuge Jin is employed{05 05 05}	240
+MSG-058-091	  91  On Zhang Hong's advice, Gu Yong is employed{05 05 05}	255
 MSG-058-092	  92  Zhao Yun takes Dilu from bandits{05 05 05}
-MSG-058-093	  93  On Yi Ji's advice, the Ma brothers are employed{05 05 05}
+MSG-058-093	  93  On Yi Ji's advice, the Ma brothers are employed{05 05 05}	255
 MSG-058-094	  94  Emperor Ling passes away{05 05 05}
 MSG-058-095	  95  Emperor Shao passes away{05 05 05}
-MSG-058-096	  96  Kongming gives Jiang Wei his book of war{05 05 05}
-MSG-058-097	  97  Sima Yi leaves his last words to his two sons{05 05 05}
-MSG-058-098	  98  Zhuge Jin leaves his last words to his son{05 05 05}
+MSG-058-096	  96  Kongming gives Jiang Wei his book of war{05 05 05}	240
+MSG-058-097	  97  Sima Yi leaves his last words to his two sons{05 05 05}	240
+MSG-058-098	  98  Zhuge Jin leaves his last words to his son{05 05 05}	240
 MSG-058-099	  99  Guo Jia dies young{05 05 05}
-MSG-058-100	100  Zhou Yu coughs blood and curses Heaven{05 05 05}
-MSG-058-101	Here we form an alliance against Dong Zhuo.\nLet us join our strength and face this crisis of the realm together!{05 05 05}
+MSG-058-100	100  Zhou Yu coughs blood and curses Heaven{05 05 05}	240
+MSG-058-101	Here we form an alliance against Dong\nZhuo.\nLet us join our strength and face this\ncrisis of the realm together!{05 05 05}
 MSG-058-102	I swear before Heaven... to save the house of Han from chaos and aid the Emperor, we shall sweep Dong Zhuo from the face of the earth!{05 05 05}
 MSG-058-103	The alliance, formed to overthrow Dong Zhuo, lost its goal when Dong Zhuo moved the capital to Chang'an...{05 05 05}
 MSG-058-104	The lords lost their unity and went home, each pursuing his own ambitions as relations between them soured.{05 05 05}
@@ -139,7 +139,7 @@ MSG-058-137	Cao Cao fears your valor, my lord, and his officers too spoke of you
 MSG-058-138	Only Guo Jia made light of you, my lord, and spoke ill of you.{05 05 05}
 MSG-058-139	Oh...? And what did Guo Jia say?{05 05 05}
 MSG-058-140	He said, "Sun Ce has only the courage of a common brute. Sooner or later he will die at the hands of some nobody."{05 05 05}
-MSG-058-141	.............\nHmph! He must be terrified of my great talent.{05 05 05}
+MSG-058-141	.............\nHmph! He must be terrified of my great\ntalent.{05 05 05}
 MSG-058-142	One day I will take Xuchang as well. Then I will show them whether I am a common brute or not!{05 05 05}
 MSG-058-143	Having conquered the north, Yuan Shao marched an army said to number 700,000 to Guandu to settle matters with Cao Cao.{05 05 05}
 MSG-058-144	The battle swayed back and forth, but when his adviser Xu You betrayed him, his supply base at Wuchao was burned and Yuan Shao suffered a crushing defeat.{05 05 05}
@@ -149,7 +149,7 @@ MSG-058-147	...It is over. I shall die soon.{05 05 05}
 MSG-058-148	After I am gone, the head of the family shall be...{05 05 05}
 MSG-058-149	...My lord?! What is it?! Who is to be the head of the family?{05 05 05}
 MSG-058-150	Ah, how can this be? He has already passed away.{05 05 05}
-MSG-058-151	...Father!{NL}{05 05 05}
+MSG-058-151	...Father!{0A 05 05 05}
 MSG-058-152	(...Our lord has died with no heir chosen. This will surely lead to strife.){05 05 05}
 MSG-058-153	Our spies report that Yuan Shao has died of illness.{05 05 05}
 MSG-058-154	They say his third son, Yuan Shang, has succeeded him, but...{05 05 05}
@@ -184,8 +184,8 @@ MSG-058-182	In the 2nd year of Ganlu (257), Zhuge Dan was in Huainan as Wei's Gr
 MSG-058-183	Meanwhile in Luoyang, Sima Zhao held power as he pleased and was secretly plotting to usurp the throne.{05 05 05}
 MSG-058-184	Sima Zhao resented Zhuge Dan, who always spoke of his loyalty to the Emperor of Wei, and resolved to do away with him.{05 05 05}
 MSG-058-185	An imperial edict, my lord. You are appointed Minister of Works and are to return to Luoyang...{05 05 05}
-MSG-058-186	A high post with no reason given...?\n...Hah, I see. This is Sima Zhao's scheme!{05 05 05}
-MSG-058-187	...........!{NL}{05 05 05}
+MSG-058-186	A high post with no reason given...? ...Hah, I see. This is Sima Zhao's scheme!{05 05 05}
+MSG-058-187	...........!{0A 05 05 05}
 MSG-058-188	Speak honestly! Do so, and I will spare your life.{05 05 05}
 MSG-058-189	Forgive me! It is just as you say, my lord!{05 05 05}
 MSG-058-190	Sima Zhao's ambition is plain now. I can no longer allow his tyranny to continue.{05 05 05}

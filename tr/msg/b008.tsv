@@ -1,5 +1,5 @@
-# block 8: officer life history (ambitions, historical events, service, battles, titles)
-MSG-008-001	{#1}{T}Loses the ambition they once held{05 05 05}
+# block 8
+MSG-008-001	{NT}{05 05 04 02 01 85 04 3D 30 01 4A 41 1F 05 05 05 05 05 04 02 01 85 04 3D 31 01 4A 42 1F 05 05 05 05 05 04 02 01 85 04 3D 32 01 4A 43 1F 05 05 05 05 05 04 02 01 85 04 3D 33 01 4A 44 1F 05 05 05 05 05 04 02 01 85 04 3D 34 01 4A 45 1F 05 05 05 05 05 04 02 01 85 04 3D 35 01 4A 46 1F 05 05 05 05 05 04 02 01 85 04 3D 36 01 4A 47 1F 05 05 05 05 05 04 02 01 85 04 3D 37 01 4A 48 1F 05 05 05 05 05 04 02 01 85 04 3D 38 01 4A 49 1F 05 05 05 05 05 04 02 01 85 04 3D 39 01 4A 4A 1F 05 05 05 05 05 04 02 01 85 04 3D 31 30 01 4A 4B 1F 05 05 05}{T}Loses the ambition they once held{05 05 05}
 MSG-008-002	Newly resolves to become a pillar of the state{05 05 05}
 MSG-008-003	Newly resolves to live for the cause of righteousness{05 05 05}
 MSG-008-004	Newly resolves to put their talents to use for the world{05 05 05}
@@ -15,7 +15,7 @@ MSG-008-013	Pacifies the land and unifies the realm{05 05 05}
 MSG-008-014	Takes the Han Emperor under their protection{05 05 05}
 MSG-008-015	The Han Emperor under their protection escapes{05 05 05}
 MSG-008-016	Accepts {02 02 65}{T}'s invitation and enters their service{05 05 05}
-MSG-008-017	{#1*}{T} discovers them, and they enter {02 03 65}{T}'s service{05 05 05}
+MSG-008-017	{NT}{05 05 04 02 02 6A 04 3D 30 01 4A 51 1F 05 05 05 02 02 65}{T} discovers them, and they enter {02 03 65}{T}'s service{05 05 05}
 MSG-008-018	Discovered by {02 02 65}{T}, enters service{05 05 05}
 MSG-008-019	Discovered by {02 02 65}{T}, but declines to serve{05 05 05}
 MSG-008-020	Persuaded by {02 02 65}{T} to serve {02 03 65}{T}{05 05 05}
@@ -32,12 +32,12 @@ MSG-008-030	Yields to {02 02 65}{T}'s intimidation and enters their service{05 0
 MSG-008-031	Becomes {02 02 65}{T}'s vassal ally and joins their banner{05 05 05}
 MSG-008-032	Breaks off vassalage to {02 02 65}{T}{05 05 05}
 MSG-008-033	Plunders {02 0B 65}{T}{05 05 05}
-MSG-008-034	{02 01 65}{T} takes the imperial throne{05 05 05}
-MSG-008-035	{02 01 65}{T} becomes King{05 05 05}
-MSG-008-036	{02 01 65}{T} is enfeoffed as King{05 05 05}
-MSG-008-037	{02 01 65}{T} is enfeoffed as King by {02 02 65}{T}{05 05 05}
-MSG-008-038	{02 01 65}{T} is enfeoffed as Duke{05 05 05}
-MSG-008-039	{02 01 65}{T} is enfeoffed as Duke by {02 02 65}{T}{05 05 05}
+MSG-008-034	{NT}{02 01 65}{T} takes the imperial throne{05 05 05}
+MSG-008-035	{NT}{02 01 65}{T} becomes King{05 05 05}
+MSG-008-036	{NT}{02 01 65}{T} is enfeoffed as King{05 05 05}
+MSG-008-037	{NT}{02 01 65}{T} is enfeoffed as King by {02 02 65}{T}{05 05 05}
+MSG-008-038	{NT}{02 01 65}{T} is enfeoffed as Duke{05 05 05}
+MSG-008-039	{NT}{02 01 65}{T} is enfeoffed as Duke by {02 02 65}{T}{05 05 05}
 MSG-008-040	Appointed {02 33 65}{T} by {02 02 65}{T}{05 05 05}
 MSG-008-041	Appointed General-in-Chief by {02 02 65}{T}{05 05 05}
 MSG-008-042	Appointed General of Agile Cavalry by {02 02 65}{T}{05 05 05}
@@ -359,19 +359,19 @@ MSG-008-357	As envoy, safely delivers gifts to {02 02 65}{T}{05 05 05}
 MSG-008-358	As envoy to {02 02 65}{T}, negotiates a surrender{05 05 05}
 MSG-008-359	As envoy to {02 02 65}{T}, negotiates vassalage{05 05 05}
 MSG-008-360	As envoy to {02 02 65}{T}, negotiates the return of captives{05 05 05}
-MSG-008-361	{02 01 65}{T} becomes {02 3D 65}{T}{05 05 05}
-MSG-008-362	{02 01 65}{T} is appointed {02 3D 65}{T}{05 05 05}
-MSG-008-363	{02 01 65}{T} is appointed {02 3D 65}{T} by {02 02 65}{T}{05 05 05}
-MSG-008-364	{02 01 65}{T} is appointed Chancellor{05 05 05}
-MSG-008-365	{02 01 65}{T} is appointed Chancellor by {02 02 65}{T}{05 05 05}
-MSG-008-366	{02 01 65}{T} is appointed Grand Marshal{05 05 05}
-MSG-008-367	{02 01 65}{T} is appointed Grand Marshal by {02 02 65}{T}{05 05 05}
-MSG-008-368	{02 01 65}{T} is appointed Grand Commandant{05 05 05}
-MSG-008-369	{02 01 65}{T} is appointed Grand Commandant by {02 02 65}{T}{05 05 05}
-MSG-008-370	{02 01 65}{T} is appointed Minister over the Masses{05 05 05}
-MSG-008-371	{02 01 65}{T} is appointed Minister over the Masses by {02 02 65}{T}{05 05 05}
-MSG-008-372	{02 01 65}{T} is appointed Minister over the Masses{05 05 05}
-MSG-008-373	{02 01 65}{T} is appointed Minister over the Masses by {02 02 65}{T}{05 05 05}
+MSG-008-361	{NT}{02 01 65}{T} becomes {02 3D 65}{T}{05 05 05}
+MSG-008-362	{NT}{02 01 65}{T} is appointed {02 3D 65}{T}{05 05 05}
+MSG-008-363	{NT}{02 01 65}{T} is appointed {02 3D 65}{T} by {02 02 65}{T}{05 05 05}
+MSG-008-364	{NT}{02 01 65}{T} is appointed Chancellor{05 05 05}
+MSG-008-365	{NT}{02 01 65}{T} is appointed Chancellor by {02 02 65}{T}{05 05 05}
+MSG-008-366	{NT}{02 01 65}{T} is appointed Grand Marshal{05 05 05}
+MSG-008-367	{NT}{02 01 65}{T} is appointed Grand Marshal by {02 02 65}{T}{05 05 05}
+MSG-008-368	{NT}{02 01 65}{T} is appointed Grand Commandant{05 05 05}
+MSG-008-369	{NT}{02 01 65}{T} is appointed Grand Commandant by {02 02 65}{T}{05 05 05}
+MSG-008-370	{NT}{02 01 65}{T} is appointed Minister over the Masses{05 05 05}
+MSG-008-371	{NT}{02 01 65}{T} is appointed Minister over the Masses by {02 02 65}{T}{05 05 05}
+MSG-008-372	{NT}{02 01 65}{T} is appointed Minister over the Masses{05 05 05}
+MSG-008-373	{NT}{02 01 65}{T} is appointed Minister over the Masses by {02 02 65}{T}{05 05 05}
 MSG-008-374	Marches on {02 0B 65}{T} as commander-in-chief{05 05 05}
 MSG-008-375	Marches on {02 0B 65}{T}{05 05 05}
 MSG-008-376	Attacks {02 0B 65}{T} as part of {02 02 65}{T}'s joint army{05 05 05}
@@ -426,7 +426,7 @@ MSG-008-424	Removed as strategist of {02 02 65}{T}'s army{05 05 05}
 MSG-008-425	Appointed spy for {02 02 65}{T}'s army{05 05 05}
 MSG-008-426	Removed as spy for {02 02 65}{T}'s army{05 05 05}
 MSG-008-427	Receives {02 29 65}{T} from {02 02 65}{T}{05 05 05}
-MSG-008-428	{02 29 65}{T} is taken away by {02 02 65}{T}{05 05 05}
+MSG-008-428	{NT}{02 29 65}{T} is taken away by {02 02 65}{T}{05 05 05}
 MSG-008-429	As envoy to {02 02 65}{T}, fails to conclude an alliance{05 05 05}
 MSG-008-430	As envoy to {02 02 65}{T}, fails to arrange a joint attack{05 05 05}
 MSG-008-431	As envoy to {02 02 65}{T}, has their gifts refused{05 05 05}

@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import s6img
-UP = '/mnt/user-data/uploads/San6WPK/'
+UP = s6img.GAME
 FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'fonts', 'tahomabd.ttf')
 BOXES = [(172, 209, 'Units'), (228, 267, 'Troops'), (318, 357, 'Morale'), (384, 423, 'Food')]
 BANDS = [(0, 20), (20, 40)]

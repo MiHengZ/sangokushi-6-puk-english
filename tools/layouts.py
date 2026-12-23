@@ -144,3 +144,39 @@ def post_officer_info_262(D, before):
     stretch_band(D, before, 80, 10000)   # y in scaled DLU: everything below the portrait
 
 POST_FIT = {262: post_officer_info_262}
+
+# ---------------------------------------------------------------------------
+# Final layouts: exact positions/sizes (DLU) and styles, applied after everything above. One row per control in
+# tr/dialog_layouts.tsv: dialog, index (T = the window itself), control id, x, y, w, h, style, text (for orientation only).
+# To move something in the game, edit its row (or add one); rules above only matter for controls without a row.
+import csv as _csv, json as _json, os as _os
+_TR = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'tr')
+PATCH_VERSION = '1.6.3'
+PATCH_CREDIT = f'English Patch {PATCH_VERSION} by Motrini (made with Claude)'     # Help > About (dialog 121)
+
+def apply_final(res):
+    import rsrcbuild as RB
+    rows = {}
+    for r in _csv.DictReader(open(_os.path.join(_TR, 'dialog_layouts.tsv'), encoding='utf-8'), delimiter='\t'):
+        rows.setdefault(int(r['dialog']), []).append(r)
+    n = 0
+    for x in res:
+        if x['type'] != 5 or (x['name'] not in rows and x['name'] != 121): continue
+        D = RB.parse_dialog(x['data'])
+        if x['name'] == 121:
+            D['items'].append(dict(D['items'][1], rect=[0, 0, 0, 0], text=PATCH_CREDIT))
+        for r in rows.get(x['name'], []):
+            rect = [int(r[k]) for k in 'xywh']; n += 1
+            if r['index'] == 'T': D['rect'] = rect; continue
+            I = D['items'][int(r['index'])]; assert I['id'] & 0xFFFF == int(r['id']), (x['name'], r['index'])
+            I['rect'] = rect; I['style'] = int(r['style'], 16)
+        x['data'] = RB.build_dialog(D)
+    return n
+
+def apply_pixels(res):
+    """Small icons / bitmaps whose kanji were redrawn as letters: only the changed bytes are stored."""
+    P = _json.load(open(_os.path.join(_TR, 'icon_pixels.json')))
+    for x in res:
+        for off, hx in P.get(f"{x['type']}-{x['name']}", []):
+            b = bytearray(x['data']); v = bytes.fromhex(hx); b[off:off + len(v)] = v; x['data'] = bytes(b)
+    return len(P)

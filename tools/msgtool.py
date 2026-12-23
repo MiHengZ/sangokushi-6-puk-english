@@ -1,9 +1,6 @@
 """message.s6 block parser / renderer / rebuilder (lossless).
 
-Block layout (little-endian u16 offsets, relative to block start):
-  [main table: n u16]  [optional pad bytes]  [entries...]
-  Entry 0 is sometimes a nested pointer table addressing a second run of
-  entries placed after the main entries.
+Block layout (little-endian u16): [count] [count pointers, relative to the block start] [entries...]
 
 Entry script grammar (as far as needed for text):
   01 22 <text>   start a text run; text = Shift-JIS / ASCII / half-width kana,
@@ -16,53 +13,24 @@ import struct
 def u16(b, o): return struct.unpack_from('<H', b, o)[0]
 
 def parse_block(b):
-    n = u16(b, 0) // 2
-    top = [u16(b, 2 * i) for i in range(n)]
-    nested = None
-    if n > 1:
-        s, e = top[0], top[1]
-        if (e - s) % 2 == 0 and e > s:
-            vals = [u16(b, s + 2 * j) for j in range((e - s) // 2)]
-            if (all(max(top) <= v <= len(b) for v in vals)
-                    and all(vals[i] <= vals[i + 1] for i in range(len(vals) - 1))):
-                nested = vals
-    targets = sorted(set(top[1:] if nested else top) | set(nested or []))
+    n = u16(b, 0)
+    ptr = [u16(b, 2 + 2 * i) for i in range(n)]
+    assert ptr[0] == 2 + 2 * n, 'pointer table'
+    targets = sorted(set(ptr))
     ends = {t: (targets[i + 1] if i + 1 < len(targets) else len(b)) for i, t in enumerate(targets)}
-    first = min(top) if not nested else top[0]
-    blk = {'n': n, 'top': top, 'nested': nested, 'pad': b[2 * n:first],
-           'entries': {t: b[t:ends[t]] for t in targets}}
-    return blk
+    return {'n': n, 'ptr': ptr, 'entries': {t: b[t:ends[t]] for t in targets}}
 
 def entry_list(blk):
-    """Ordered (key, bytes) list. key = ('m', i) main or ('s', j) nested."""
-    out = []
-    for i, t in enumerate(blk['top']):
-        if blk['nested'] and i == 0: continue
-        out.append((('m', i), t))
-    for j, t in enumerate(blk['nested'] or []):
-        out.append((('s', j), t))
-    return out
+    """Ordered (number, original offset) list; numbers start at 1 (MSG-bbb-nnn)."""
+    return [(i + 1, t) for i, t in enumerate(blk['ptr'])]
 
 def rebuild_block(blk, new_entries):
     """new_entries: dict original_offset -> bytes. Order preserved by original offset."""
-    n = blk['n']
-    order = sorted(blk['entries'])
-    head = 2 * n + len(blk['pad'])
-    nested_len = 2 * len(blk['nested']) if blk['nested'] else 0
-    pos = head + nested_len
-    newoff = {}
-    body = bytearray()
-    for t in order:
-        newoff[t] = pos + len(body)
-        body += new_entries.get(t, blk['entries'][t])
-    total = pos + len(body)
-    if total > 0xFFFF: raise ValueError('block exceeds 64 KiB (%d)' % total)
-    top = [newoff.get(t, 0) for t in blk['top']]
-    nested = b''
-    if blk['nested']:
-        top[0] = head
-        nested = struct.pack('<%dH' % len(blk['nested']), *[newoff[t] for t in blk['nested']])
-    return struct.pack('<%dH' % n, *top) + blk['pad'] + nested + bytes(body)
+    newoff = {}; body = bytearray(); head = 2 + 2 * blk['n']
+    for t in sorted(blk['entries']):
+        newoff[t] = head + len(body); body += new_entries.get(t, blk['entries'][t])
+    if head + len(body) > 0xFFFF: raise ValueError('block exceeds 64 KiB (%d)' % (head + len(body)))
+    return struct.pack('<%dH' % (blk['n'] + 1), blk['n'], *[newoff[t] for t in blk['ptr']]) + bytes(body)
 
 # ---------- script <-> editable text ----------
 def _is_lead(c): return 0x81 <= c <= 0x9F or 0xE0 <= c <= 0xFC

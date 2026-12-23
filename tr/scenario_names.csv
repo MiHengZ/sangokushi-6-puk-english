@@ -262,3 +262,62 @@ ITEM,アイテム４３,Item 43
 EMP,霊帝,Emperor Ling
 EMP,少帝,Emperor Shao
 EMP,献帝,Emperor Xian
+NPC,南華老仙,Nanhua
+NPC,左慈,Zuo Ci
+NPC,司馬徽,Sima Hui
+NPC,文官,Official
+NPC,兵士,Soldier
+NPC,武将,Officer
+NPC,陳留王,Liu Xie
+NPC,民,Villager
+NPC,老人,Old Man
+NPC,徐庶の母,Mother Xu
+NPC,貂蝉,Diaochan
+NPC,使者,Envoy
+NPC,侍女,Maid
+NPC,子供,Child
+NPC,童子,Boy
+NPC,曹嵩,Cao Song
+NPC,関定,Guan Ding
+NPC,華佗,Hua Tuo
+NPC,于吉,Yu Ji
+NPC,劉禅,Liu Shan
+NPC,蔡夫人,Lady Cai
+NPC,曹叡,Cao Rui
+NPC,諸葛亮,Zhuge Liang
+NPC,曹髦,Cao Mao
+NPC,許劭,Xu Shao
+NPC,管輅,Guan Lu
+NPC,紫虚上人,Zixu
+NPC,黄巾賊,Yellow Turban
+KINGDOM,燕,Yan
+KINGDOM,斉,Qi
+KINGDOM,魏,Wei
+KINGDOM,趙,Zhao
+KINGDOM,晋,Jin
+KINGDOM,楚,Chu
+KINGDOM,魯,Lu
+KINGDOM,鄭,Zheng
+KINGDOM,宋,Song
+KINGDOM,陳,Chen
+KINGDOM,韓,Han
+KINGDOM,周,Zhou
+KINGDOM,秦,Qin
+KINGDOM,涼,Liang
+KINGDOM,漢,Han
+KINGDOM,蜀,Shu
+KINGDOM,巴,Ba
+KINGDOM,唐,Tang
+KINGDOM,呉,Wu
+KINGDOM,越,Yue
+KINGDOM,蔡,Cai
+KINGDOM,代,Dai
+KINGDOM,夏,Xia
+KINGDOM,蛮,Man
+KINGDOM,成,Cheng
+KINGDOM,漢中,Hanzhong
+KINGDOM,成都,Chengdu
+KINGDOM,襄平,Xiangping
+KINGDOM,山越,Shanyue
+NPC,老仙,Old Sage
+NPC,南華,Nanhua

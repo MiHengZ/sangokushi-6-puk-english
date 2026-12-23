@@ -97,7 +97,7 @@ def patch_code(d):
     return n
 
 if __name__ == '__main__':
-    imgs = apply(s6img.unpack('/mnt/user-data/uploads/San6WPK/TOSHI.S6'))
+    imgs = apply(s6img.unpack(s6img.GAME + 'TOSHI.S6'))
     pal = s6img.palette(); tiles = []
     for label, ids in CITY + BATTLE:
         for i in ids:

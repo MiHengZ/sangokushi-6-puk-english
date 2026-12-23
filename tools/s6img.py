@@ -1,13 +1,14 @@
 """Koei S6 image packs: u32 count, count*(u32 off,size,w,h), then pixel data (8bpp, offsets from data start)."""
 import struct, sys, os
 from PIL import Image
+GAME = os.path.join(os.environ.get('RTK6_GAME', '/mnt/user-data/uploads/San6WPK'), '')    # folder with the original game files
 def load(path):
     d = open(path, 'rb').read(); n = struct.unpack('<I', d[:4])[0]
     ents = [struct.unpack('<4I', d[4+16*i:20+16*i]) for i in range(n)]
     base = 4 + 16*n
     return d, base, ents
-def palette(bmp='/mnt/user-data/uploads/San6WPK/setup.S6'):
-    b = open(bmp, 'rb').read(); p = b[54:54+1024]
+def palette(bmp=None):
+    b = open(bmp or GAME + 'setup.S6', 'rb').read(); p = b[54:54+1024]
     return [c for i in range(256) for c in (p[4*i+2], p[4*i+1], p[4*i])]
 def sheet(path, out, pal=None, maxw=1600, scale=1):
     d, base, ents = load(path); pal = pal or palette()

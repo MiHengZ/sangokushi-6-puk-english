@@ -1,5 +1,4 @@
-# block 12: command refusals, city-panel tooltips, end-of-game notices
-# id	english   (Japanese source: out/messages.csv; tags as in msgtool.render; line breaks added by msgwrap)
+# block 12
 MSG-012-001	There are no officers available to carry this out.{05 05 05}
 MSG-012-002	Lord {02 01 65}{T}, shall we end our commands for this month?{05 05 05}
 MSG-012-003	There is no merchant here.{05 05 05}
@@ -55,13 +54,13 @@ MSG-012-052	There are no officers held captive.{05 05 05}
 MSG-012-053	There are no forces we can ask to return captives.{05 05 05}
 MSG-012-054	There are no ties we can break.{05 05 05}
 MSG-012-055	There is a unit with 0 troops.{05 05 05}
-MSG-012-056	{02 01 65}{T} is appointed the new Prefect of {02 0B 65}{T}.{05 05 05}
-MSG-012-057	{02 01 65}{T}'s Loyalty has decreased.{05 05 05}
+MSG-012-056	{NT}{02 01 65}{T} is appointed the new Prefect of\n{02 0B 65}{T}.{05 05 05}
+MSG-012-057	{NT}{02 01 65}{T}'s Loyalty has decreased.{05 05 05}
 MSG-012-058	There are no officers who can move.{05 05 05}
-MSG-012-059	Lord {02 01 65}{T}, please choose a Prefect for {02 0B 65}{T}.{05 05 05}
+MSG-012-059	Lord {02 01 65}{T}, please choose a Prefect for\n{02 0B 65}{T}.{05 05 05}
 MSG-012-060	We have no troops.{05 05 05}
 MSG-012-061	An army is already preparing to sortie.{05 05 05}
-MSG-012-062	{02 0B 65}{T} is cut off from our Supply Lines and cannot be given orders.{05 05 05}
+MSG-012-062	{NT}{02 0B 65}{T} is cut off from our Supply Lines and cannot be given orders.{05 05 05}
 MSG-012-063	As a vassal, we cannot launch an invasion.{05 05 05}
 MSG-012-064	We have no regular army that can send reinforcements.{05 05 05}
 MSG-012-065	This cannot be done in a tribal base.{05 05 05}
@@ -69,8 +68,8 @@ MSG-012-066	That cannot be placed there!{05 05 05}
 MSG-012-067	{NT}{05 05 04 02 D0 04 3D 25 32 33}{T}We do not hold the Wei Emperor.{05 05 05}{T}We do not hold the Han Emperor.{05 05 05}
 MSG-012-068	There is no city where we can draft troops.{05 05 05}
 MSG-012-069	The ruler {02 01 65}{T} has met his end here.{05 05 05}
-MSG-012-070	{NT}{05 05 04 02 01 C9 01 4A 26 2F 05 05 05 05 05 04 02 01 CA 01 4A 26 2F 05 05 05 05 05 04 02 01 CB 01 4A 26 2F 05 05 05}The forces of {02 01 65}{T} have been destroyed and vanished from history.{05 05 05}
-MSG-012-071	{02 15 66}{T} has been destroyed and vanished from history.{05 05 05}
+MSG-012-070	{NT}{05 05 04 02 01 C9 01 4A 26 2F 05 05 05 05 05 04 02 01 CA 01 4A 26 2F 05 05 05 05 05 04 02 01 CB 01 4A 26 2F 05 05 05}{T}The forces of {02 01 65}{T} have been destroyed and vanished from history.{05 05 05}
+MSG-012-071	{NT}{02 15 66}{T} has been destroyed and vanished from history.{05 05 05}
 MSG-012-072	The rulers who fought through this age of chaos passed away without realizing their dreams. Turmoil continued to grip the land until its unification by the Sui in 589.{05 05 05}
 MSG-012-073	We have already relocated our base this month.{05 05 05}
 MSG-012-074	Trade Available{05 05 05}
@@ -89,8 +88,8 @@ MSG-012-086	Tribal City{05 05 05}
 MSG-012-087	Castle Size{05 05 05}
 MSG-012-088	Trade City{05 05 05}
 MSG-012-089	Year %d, Month %d: {02 01 65}{T} achieved the victory conditions, and his fame quickly spread throughout the land.{05 05 05}
-MSG-012-091	{NT}{05 05 04 02 3D 64 04 3D 30 01 4A 3B 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 01 4A 3B 2F 05 05 05 05 05 04 02 3D 64 04 3D 32 01 4A 3B 2F 05 05 05 05 05 04 02 3D 64 04 3D 33 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 34 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 35 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 36 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 37 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 38 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 39 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 30 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 31 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 32 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 33 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 34 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 35 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 36 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 37 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 38 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 39 01 4A 3C 2F 05 05 05}{T}Year %d, Month %d: {02 15 65}{T} unified all of China.{05 05 05}
-MSG-012-092	Year %d, Month %d: {02 15 66 02 3D 65}{T} {02 15 65}{T} unified all of China.{05 05 05}
-MSG-012-093	Year %d, Month %d: {02 3D 65}{T} {02 15 65}{T} unified all of China.{05 05 05}
 MSG-012-090	There is nothing we can trade with the merchant.{05 05 05}
+MSG-012-091	{NT}{05 05 04 02 3D 64 04 3D 30 01 4A 3B 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 01 4A 3B 2F 05 05 05 05 05 04 02 3D 64 04 3D 32 01 4A 3B 2F 05 05 05 05 05 04 02 3D 64 04 3D 33 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 34 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 35 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 36 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 37 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 38 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 39 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 30 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 31 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 32 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 33 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 34 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 35 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 36 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 37 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 38 01 4A 3C 2F 05 05 05 05 05 04 02 3D 64 04 3D 31 39 01 4A 3C 2F 05 05 05}{T}Year %d, Month %d: {02 15 65}{T} unified all of China.{05 05 05}
+MSG-012-092	Year %d, Month %d: {02 15 66 02 3D 65}{T} {02 15 65}{T}\nunified all of China.{05 05 05}
+MSG-012-093	Year %d, Month %d: {02 3D 65}{T} {02 15 65}{T}\nunified all of China.{05 05 05}
 MSG-012-094	There is no city we can Incite.{05 05 05}

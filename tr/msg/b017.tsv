@@ -1,0 +1,184 @@
+# block 17
+MSG-017-001	{NT}{01 53 02 C0 25 33 02 02 65}{T}, thanks to your virtue we prosper. Please accept this.{05 05 05}{T}We've come with New Year's greetings. We will follow Lord {02 02 65}{T}\nalways.{05 05 05}{T}We live in peace thanks to Lord\n{02 02 65}{T}. Please accept this.{05 05 05}
+MSG-017-002	{NT}{02 0B 65}{T} has paid 1000 gold to\n{02 01 65}{T}.{05 05 05}
+MSG-017-003	Lord {02 01 65}{T}, we could not pay the troops' salaries in {02 0B 65}{T}.{05 05 05}
+MSG-017-004	{NT}{01 53 02 C0 25 32}{T}I seem to have chosen the wrong lord. I can no longer follow you.{05 05 05}{T}I can no longer go along with your thinking... Next time we meet will be on the battlefield.{05 05 05}
+MSG-017-005	Lord {02 02 65}{T}, {02 01 65}{T} has deserted.{05 05 05}
+MSG-017-006	Lord {02 03 65}{T}, {02 01 65}{T} has left {02 02 65}{T} and come seeking service with us.{05 05 05}
+MSG-017-007	{NT}{05 05 04 02 01 6A 04 3D 30 02 0B 65}{T}: %d people seem to have moved from there to {02 0C 65}{T}.{05 05 05 01 53 02 C0 25 32}{T}My lord, %d people have moved from\n{02 0B 65}{T} to {02 0C 65}{T}. Probably the result of poor rule in\n{02 0B 65}{T}.{05 05 05}{T}My lord, %d people from\n{02 0B 65}{T} have moved to\n{02 0C 65}{T}, drawn by your rule.{05 05 05}
+MSG-017-008	{NT}{05 05 04 02 01 6A 04 3D 30}{T}Hmm, %d people moved from\n{02 0B 65}{T} to {02 0C 65}{T}...{05 05 05 01 53 02 C0 25 32}{T}My lord, %d people have moved from\n{02 0B 65}{T} to {02 0C 65}{T}. Perhaps we should review our administration.{05 05 05}{T}My lord, unable to bear the rule in\n{02 0B 65}{T}, %d people have moved to {02 0C 65}{T}.{05 05 05}
+MSG-017-009	%d people of {02 0B 65}{T} are leaving for {02 0C 65}{T}.{05 05 05}
+MSG-017-010	{NT}{02 02 65}{T} has come of age and is visiting {02 0B 65}{T}, wishing to join Lord {02 01 65}{T}.{05 05 05}
+MSG-017-011	{NT}{05 05 04 02 02 64 04 3D 02 03 64 06 26 02 03 CD 01 4A 73 42 05 05 05 05 05 04 02 03 CD 01 4A 74 42 05 05 05 05 05 04 02 02 64 04 3D 02 03 64 01 4A 75 42 05 05 05 01 53 02 C0 25 32}{T}I will serve faithfully, following my great mother's example. Please let me join you.{05 05 05}{T}I have finally come of age... Like my mother, I wish to serve Lord\n{02 02 65}{T}.{05 05 05}
+MSG-017-012	{NT}{05 05 04 02 01 91 04 3C 25 35}{T}I have finally come of age. From now on, let me work under you, Father.{05 05 05}{T}Father! Please give me a place among your followers.{05 05 05}
+MSG-017-013	{NT}{01 53 02 C0 25 33}{T}I intend to serve Lord {02 02 65}{T}\nfaithfully alongside my father. Please let me join you.{05 05 05}{T}I have finally come of age... Like my father, I wish to serve Lord\n{02 02 65}{T}.{05 05 05 02 02 65}{T}, I intend to do even more than my father under you. I look forward to serving.{05 05 05}
+MSG-017-014	{NT}{05 05 04 02 01 91 04 3C 25 35}{T}I have finally come of age. From now on, let me work under you, Mother.{05 05 05}{T}Mother! Please give me a place among your followers.{05 05 05}
+MSG-017-015	Lord {02 01 65}{T}, a tribute envoy has come from the land of Wa across the sea.{05 05 05}
+MSG-017-016	Lord {02 01 65}{T}, a tribute envoy has come from distant Goguryeo in the east.{05 05 05}
+MSG-017-017	Lord {02 01 65}{T}, a tribute envoy has come from distant Dayuan in the west.{05 05 05}
+MSG-017-018	Lord {02 01 65}{T}, a tribute envoy has come from the distant Kushan Empire in the west.{05 05 05}
+MSG-017-019	Lord {02 01 65}{T}, a tribute envoy has come from the distant Parthian Kingdom in the west.{05 05 05}
+MSG-017-020	Lord {02 01 65}{T}, a tribute envoy has come from far-off Rome.{05 05 05}
+MSG-017-021	Lord {02 01 65}{T}, I bring gifts from our King of Wa. Please accept them.{05 05 05}
+MSG-017-022	The King of Goguryeo has sent me as his envoy to Lord {02 01 65}{T}. Please accept this.{05 05 05}
+MSG-017-023	I have brought gifts from Dayuan. Please, accept them.{05 05 05}
+MSG-017-024	I come all the way from Kushan. Please, accept this.{05 05 05}
+MSG-017-025	I have come all the way from Parthia to see you. Please accept this.{05 05 05}
+MSG-017-026	I am an envoy sent by the Emperor of Rome. Please accept this.{05 05 05}
+MSG-017-027	Received 1000 gold and 5000 food.{05 05 05}
+MSG-017-028	{NT}{02 01 65}{T} sees me only as a political tool! I cannot bear living here any longer!{05 05 05}
+MSG-017-029	{NT}{02 1F 65}{T} has escaped from\n{02 01 65}{T}'s base of {02 0B 65}{T}\nand fled to {02 0C 65}{T}.{05 05 05}
+MSG-017-030	{NT}{05 05 04 02 01 C9 01 4A 86 42 05 05 05 05 05 04 02 01 CA 01 4A 87 42 05 05 05 05 05 04 02 01 CB 01 4A 88 42 05 05 05 05 05 04 02 01 64 04 3D 31 31 01 4A 89 42 05 05 05 05 05 04 02 01 64 04 3D 31 33 01 4A 89 42 05 05 05 05 05 04 02 01 64 04 3D 32 33 38 01 4A 89 42 05 05 05 05 05 04 02 01 64 04 3D 32 34 30 01 4A 89 42 05 05 05 05 05 04 02 01 64 04 3D 32 32 34 01 4A 89 42 05 05 05 05 05 04 02 01 64 04 3D 32 35 35 01 4A 89 42 05 05 05 05 05 04 02 01 64 04 3D 32 35 34 01 4A 89 42 05 05 05 05 05 04 02 01 64 04 3D 32 35 38 01 4A 89 42 05 05 05 05 05 04 02 01 64 04 3D 34 34 38 01 4A 89 42 05 05 05 02 01 65}{T} has died suddenly of illness.{05 05 05}
+MSG-017-031	{NT}{02 01 65}{T}, Emperor of\n{02 15 66}{T}, has passed away.{05 05 05}
+MSG-017-032	{NT}{02 01 65}{T}, King of {02 15 66}{T}, has passed away.{05 05 05}
+MSG-017-033	{NT}{02 01 65}{T}, Duke of {02 15 66}{T}, has passed away.{05 05 05}
+MSG-017-034	A great star has fallen... {02 01 65}{T}\nhas died with his ambitions unfulfilled.{05 05 05}
+MSG-017-035	Lord {02 02 65}{T}, we hear\n{02 01 65}{T}, who was searching for talent, has died of illness in\n{02 0B 65}{T}.{05 05 05}
+MSG-017-036	Lord {02 02 65}{T}, we hear\n{02 01 65}{T}, held captive by\n{02 03 65}{T}, has died of illness.{05 05 05}
+MSG-017-037	Lord {02 03 65}{T}, we hear\n{02 01 65}{T}, {02 02 65}{T}'s officer held captive by us, has died of illness in prison.{05 05 05}
+MSG-017-038	Lord {02 02 65}{T}, we hear\n{02 01 65}{T}, whom we planted with\n{02 03 65}{T}, has died of illness.{05 05 05}
+MSG-017-039	Lord {02 02 65}{T}, news of a death has just come from {02 0B 65}{T}.\n{02 01 65}{T} has died of illness.{05 05 05}
+MSG-017-040	According to news just received,\n{02 01 65}{T}, an officer of\n{02 02 65}{T}, has died of illness in\n{02 0B 65}{T}.{05 05 05}
+MSG-017-041	{NT}{02 0B 65}{T} is mine, {02 01 65}{T}'s! Now I too am lord of my own domain!{05 05 05}
+MSG-017-042	Lord {02 02 65}{T}, {02 01 65}{T}, Prefect of {02 0B 65}{T}, has rebelled and declared independence.{05 05 05}
+MSG-017-043	{NT}{02 01 65}{T} of {02 02 65}{T}'s army has revolted, seized {02 0B 65}{T} and declared independence.{05 05 05}
+MSG-017-044	I can't keep working under\n{02 02 65}{T}. Now is the time to rise up!{05 05 05}
+MSG-017-045	Lord {02 02 65}{T}, {02 01 65}{T} has raised troops in {02 0B 65}{T} and attacked the castle.{05 05 05}
+MSG-017-046	Strife has broken out in {02 0B 65}{T}, ruled by {02 02 65}{T}. {02 01 65}{T}\nhas attacked the castle.{05 05 05}
+MSG-017-047	{NT}{01 53 02 C0 25 32}{T}Has Heaven forsaken me...? But while I live, one day I will surely...{05 05 05}{T}Tch, I failed... I'll hide in the wilds and bide my time.{05 05 05}
+MSG-017-048	The revolt has been put down, but\n{02 01 65}{T} seems to have escaped.{05 05 05}
+MSG-017-049	The revolt failed, but we hear\n{02 01 65}{T} got away.{05 05 05}
+MSG-017-050	Regrettably our army was defeated by the rebel {02 01 65}{T}, and the castle has fallen.{05 05 05}
+MSG-017-051	We hear {02 01 65}{T}'s rebels won in\n{02 0B 65}{T} and took the castle.{05 05 05}
+MSG-017-052	We hear remnants of the Yellow Turbans have attacked the castle in\n{02 0B 65}{T}, ruled by {02 01 65}{T}.{05 05 05}
+MSG-017-053	{NT}{05 05 04 02 01 6A 04 3D 30}{T}Will we be scorned by mere bandits? I'll show them our strength!{05 05 05 01 53 02 C0 25 33}{T}Yellow Turban remnants, at this late date... I'll brush them aside.{05 05 05}{T}Fighting bandits will be good training for the troops.{05 05 05}{T}Will we be scorned by mere bandits? I'll show them our strength!{05 05 05}
+MSG-017-054	{NT}{05 05 04 02 01 6A 04 3D 30}{T}The revolt is crushed, and I've taken the surrendered troops into our army.{05 05 05}{T}The revolt is crushed. I've added the best of the bandits to our army.{05 05 05}
+MSG-017-055	{NT}{05 05 04 02 01 6A 04 3D 30}{T}The bandits are defeated, and the revolt has been safely put down.{05 05 05}{T}The bandits are defeated, and the revolt has been safely put down.{05 05 05}
+MSG-017-056	{NT}{05 05 04 02 01 6A 04 3D 30}{T}The bandits resisted more than expected, and I was wounded...{05 05 05}{T}The bandits resisted more than expected, and I was wounded.{05 05 05}
+MSG-017-057	With no officers present, no force could be raised, and the bandits have badly damaged order in the city.{05 05 05}
+MSG-017-058	The people have revolted in the following cities.{05 05 05}
+MSG-017-059	{NT}{05 05 04 02 01 6A 04 3D 30}{T}The people have risen?! What shall I do...{05 05 05}{T}My lord, a revolt has broken out among the people of {02 0B 65}{T}.{05 05 05}
+MSG-017-060	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A A4 42 05 05 05}{T}My lord, the people listened to reason and the revolt has ended peacefully.{05 05 05}
+MSG-017-061	Somehow the people listened to reason.{05 05 05}
+MSG-017-062	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A A6 42 05 05 05}{T}My lord, the people would not listen, and the city has suffered heavy damage.{05 05 05}
+MSG-017-063	This is bad. Persuasion failed... The damage in the city is terrible.{05 05 05}
+MSG-017-064	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A A8 42 05 05 05}{T}My lord, the people demand %u gold. What shall we do?{05 05 05}
+MSG-017-065	Hmm, the people demand %u gold. What should I do...{05 05 05}
+MSG-017-066	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A AA 42 05 05 05}{T}With the gold received, the people are finally satisfied.{05 05 05}
+MSG-017-067	With the gold received, the people are finally satisfied.{05 05 05}
+MSG-017-068	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A AC 42 05 05 05 05 05 04 02 01 85 04 3D 30 01 4A AD 42 05 05 05 05 05 04 02 01 85 04 3D 31 01 4A AD 42 05 05 05}{T}The revolt was put down by force... The people's strength is not to be underestimated.{05 05 05}
+MSG-017-069	{NT}{05 05 04 02 01 CE}{T}We finally subdued the people with the garrison, though there was damage...{05 05 05}{T}We finally subdued the people with the garrison, but the damage was worse than expected.{05 05 05}
+MSG-017-070	The revolt was put down by force. But my lord, with the people against us we cannot fight enemies abroad.{05 05 05}
+MSG-017-071	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A AF 42 05 05 05 01 53 02 C0 25 33}{T}My lord, forgive me. My health has failed. I cannot beat old age...{05 05 05}{T}My lord, perhaps it's my age, but I am not feeling well.{05 05 05}{T}My lord, my health has been poor lately. I suppose I am getting old...{05 05 05}
+MSG-017-072	{NT}{05 05 04 02 01 CE}{T}I haven't been feeling well. I'm not young anymore...{05 05 05}{T}This won't do. I haven't been feeling well. I suppose I'm no longer young.{05 05 05}
+MSG-017-073	The epidemic seems to have subsided.{05 05 05}
+MSG-017-074	The epidemic has spread to the following cities.{05 05 05}
+MSG-017-075	An epidemic has broken out in the following cities.{05 05 05}
+MSG-017-076	The following officers have fallen to the epidemic.{05 05 05}
+MSG-017-077	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A B5 42 05 05 05}{T}My lord, %u local volunteers came to\n{02 0B 65}{T}, and I have added them to our army.{05 05 05}
+MSG-017-078	%u volunteers in {02 0B 65}{T} have asked to join our army. Most encouraging!{05 05 05}
+MSG-017-079	The following cities have earned income from trade.{05 05 05}
+MSG-017-080	The following cities are suffering from a plague of locusts.{05 05 05}
+MSG-017-081	Locusts are ravaging the following cities.{05 05 05}
+MSG-017-082	A typhoon has caused damage in the following cities.{05 05 05}
+MSG-017-083	Floods have caused damage in the following cities.{05 05 05}
+MSG-017-084	The following cities have had a good harvest.{05 05 05}
+MSG-017-085	The following cities have had a poor harvest.{05 05 05}
+MSG-017-086	{NT}{05 05 04 02 01 85 04 3D 30 06 26 02 D7 02 02 31 06 26 02 D8 04 3D 30 06 26 02 BF 25 33 30 01 4A BE 42 05 05 05 05 05 04 02 01 85 04 3D 33 06 26 02 BF 25 33 30 01 4A BF 42 05 05 05 05 05 04 02 01 85 04 3D 31 06 26 02 BF 25 33 30 01 4A C0 42 05 05 05 05 05 04 02 01 A1 06 26 02 BF 25 35 30 01 4A C6 42 05 05 05 05 05 04 02 01 A0 06 26 02 BF 25 35 35 01 4A C5 42 05 05 05 05 05 04 02 01 9D 06 26 02 BF 25 36 30 01 4A C2 42 05 05 05 05 05 04 02 01 9C 06 26 02 BF 25 36 35 01 4A C1 42 05 05 05 05 05 04 02 01 9F 06 26 02 BF 25 37 30 01 4A C4 42 05 05 05 05 05 04 02 01 9E 01 4A C3 42 05 05 05 05 05 04 02 01 9F 01 4A C4 42 05 05 05 05 05 04 02 01 9C 01 4A C1 42 05 05 05 05 05 04 02 01 9D 01 4A C2 42 05 05 05 05 05 04 02 01 A0 01 4A C5 42 05 05 05 05 05 04 02 01 A1 01 4A C6 42 05 05 05 05 05 04 02 01 85 04 3D 32 06 7C 02 01 85 04 3D 35 01 4A C7 42 05 05 05 05 05 04 02 01 85 04 3D 39 01 4A C8 42 05 05 05 01 53 02 C0 25 33}{T}I will work as hard as my\nhumble ability allows.\nPlease let me join you.{05 05 05 02 02 65}{T}, I have come hoping to\nbe of service. Please\nallow me to serve.{05 05 05}{T}If you will have me, I\nwill work hard for Lord\n{02 02 65}{T}.{05 05 05}
+MSG-017-087	{NT}{01 53 02 C0 25 33}{T}Please let me use my\nstrength to restore the\nHan dynasty.{05 05 05}{T}Restoring the Han is my\ndream. Please let me join\nyou.{05 05 05}{T}Nothing would please me\nmore than to help restore\nthe Han. Please allow me\nto serve!{05 05 05}
+MSG-017-088	{NT}{01 53 02 C0 25 33 02 02 65}{T}, I came believing you\nare the one to rule the\nrealm.{05 05 05 02 02 65}{T}, you are the one who\nwill be master of the\nrealm. So I came.{05 05 05 02 02 65}{T}, I came hoping to help\nyou seize mastery of the\nrealm.{05 05 05}
+MSG-017-089	{NT}{01 53 02 C0 25 33}{T}I have risen for the sake\nof righteousness. I would\nbe glad of even the\nlowest seat.{05 05 05}{T}No one can master this\nchaotic age without\nrighteousness. Please let\nme join you.{05 05 05 02 02 65}{T}, I came hoping to build\na peaceful world with you.{05 05 05}
+MSG-017-090	{NT}{01 53 02 C0 25 33}{T}I have loved books on\nstrategy since childhood\nand know them by heart.\nAll I need is\nexperience...{05 05 05}{T}I know a little about\nwarfare. I came hoping to\nbe of use to Lord\n{02 02 65}{T}.{05 05 05}{T}Leave matters of strategy\nto me. I will surely be\nof use.{05 05 05}
+MSG-017-091	{NT}{01 53 02 C0 25 33}{T}I have some confidence in\nadministration. If I\ncould be of use to Lord\n{02 02 65}{T}...{05 05 05}{T}Leave matters of\ngovernment to me. I will\nsurely be of use.{05 05 05}{T}I am confident in\nadministration. Please\nlet me join you.{05 05 05}
+MSG-017-092	{NT}{01 53 02 C0 25 33}{T}I am confident in\nnegotiation. I will\nsurely be of use.{05 05 05}{T}Negotiation is my\nspecialty. Please let me\njoin you.{05 05 05}{T}If you seek a skilled\nnegotiator, look no\nfurther!{05 05 05}
+MSG-017-093	{NT}{01 53 02 C0 25 33}{T}I may be young, but in\nespionage I'm second to\nnone. Care to give me a\ntry?{05 05 05}{T}No one surpasses me in\nespionage. Please let me\njoin you.{05 05 05}{T}Espionage is my\nspecialty. Please let me\njoin you.{05 05 05}
+MSG-017-094	{NT}{01 53 02 C0 25 33}{T}I am skilled with arms.\nIn battle I can protect\nLord {02 02 65}{T}. Please\nmake me your retainer.{05 05 05}{T}War needs warriors like\nme. Please let me join\nyou.{05 05 05}{T}I have some confidence in\nmy valor. I will surely\nbe of use.{05 05 05}
+MSG-017-095	{NT}{01 53 02 C0 25 33}{T}Leading armies and\ncommanding troops is my\nspecialty. Please allow\nme to serve.{05 05 05}{T}I am confident in\ncommanding units. I will\nsurely be of use. Please\nlet me join you.{05 05 05}{T}Commanding troops takes\nmore than strength.\nSomeone like me is just\nthe right person.{05 05 05}
+MSG-017-096	{NT}{01 53 02 C0 25 33}{T}I came hoping my\nabilities could be of use\nto you.{05 05 05 02 02 65}{T}, nothing would please me\nmore than to show my\nability under you.{05 05 05}{T}Please give me a chance\nto prove myself.{05 05 05}
+MSG-017-097	{NT}{01 53 02 C0 25 33}{T}Lord {02 02 65}{T} is the\nonly one I could serve\nwith all my heart. Please\nlet me join you.{05 05 05}{T}I came wishing above all\nto work for Lord\n{02 02 65}{T}. Please allow\nme to serve.{05 05 05}{T}I feel I have found the\nlord I was meant to\nserve. Please let me join\nyou.{05 05 05}
+MSG-017-098	Lord {02 01 65}{T}, will you employ this person?{05 05 05}
+MSG-017-099	{NT}{01 53 02 C0 25 33}{T}Why? Am I under\nsuspicion...?{05 05 05}{T}So someone like me isn't\nneeded...{05 05 05}{T}Oh well... I'll try\nelsewhere.{05 05 05}
+MSG-017-100	{NT}{05 05 04 02 D7 02 01 30 06 26 02 D7 02 02 30 01 4A CC 42 05 05 05 05 05 04 02 D7 02 01 31 06 26 02 D7 02 02 31 01 4A CC 42 05 05 05 05 05 04 02 D7 02 01 32 06 26 02 D7 02 02 32 01 4A CC 42 05 05 05 05 05 04 02 01 85 04 3D 39 06 26 02 DC 02 01 02 02 01 4A CD 42 05 05 05 05 05 04 02 01 85 04 3D 35 01 4A CE 42 05 05 05 05 05 04 02 01 85 04 3D 32 01 4A CF 42 05 05 05 05 05 04 02 01 91 04 3E 25 39 01 4A D0 42 05 05 05 01 53 02 C0 25 32}{T}Thank you. I will do my\nbest to meet your\nexpectations.{05 05 05}{T}Thank you. I am\ndetermined to live up to\nyour expectations.{05 05 05}
+MSG-017-101	{NT}{01 53 02 C0 25 33}{T}I feel I have finally\nfound the lord I should\nserve. Expect great\nthings from me.{05 05 05}{T}I am able to serve the\nman I have long wished to\nserve.{05 05 05 02 02 65}{T}, I have always admired\nyou. It is a great honor\nto serve you.{05 05 05}
+MSG-017-102	To serve the lord of\none's choosing is a\nwarrior's greatest wish.{05 05 05}
+MSG-017-103	Thank you. If there is\nany way I can serve Lord\n{02 02 65}{T}, just say the\nword.{05 05 05}
+MSG-017-104	Thank you. Make full use\nof my abilities.{05 05 05}
+MSG-017-105	{NT}{01 53 02 C0 25 32}{T}Thank you. For Lord\n{02 02 65}{T}, I will throw\nmyself into any danger.{05 05 05}{T}Thank you. I will strive\nto repay this kindness.{05 05 05}
+MSG-017-106	Lord {02 02 65}{T}, {02 01 65}{T}, whom we planted in {02 0B 65}{T}, has returned.{05 05 05}
+MSG-017-107	Lord {02 02 65}{T}, {02 0B 65}{T} has become unruled, so {02 01 65}{T}, whom we planted there, has returned.{05 05 05}
+MSG-017-108	Lord {02 02 65}{T}, my apologies. I failed to get into their service. Did they suspect me?{05 05 05}
+MSG-017-109	{NT}{05 05 04 02 01 6A 04 3D 30}{T}Sorry to have worried everyone, but I've finally recovered.{05 05 05 01 53 02 C0 25 32}{T}My lord, I am sorry to have worried you, but I am fully healthy again.{05 05 05}{T}My lord, I have made a full recovery. Health is everything, after all.{05 05 05}
+MSG-017-110	{NT}{05 05 04 02 01 73 04 3E 02 01 71}{T}I talked my way past the guards, escaped {02 0B 65}{T} and made it back to {02 0C 65}{T}.{05 05 05}{T}I smashed the cell, knocked down the guards and somehow made it back to\n{02 0C 65}{T}.{05 05 05}
+MSG-017-111	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A D7 42 05 05 05 05 05 04 02 03 A0 06 26 02 BF 25 35 30}{T}My lord, we've had word that the captive {02 03 65}{T} has escaped. A fearsome enemy.{05 05 05 05 05 04 02 03 73 04 3E 25 38 30 06 26 02 BF 25 35 30}{T}My lord, the captive {02 03 65}{T} has escaped. The guards seem to have been drugged.{05 05 05 05 05 04 02 D7 02 01 30 06 26 02 BF 25 35 30}{T}My lord, the captive {02 03 65}{T} has escaped. We should have killed him...{05 05 05 01 53 02 C0 25 32}{T}My lord, the captive {02 03 65}{T} has escaped. We sent pursuers, but it was too late...{05 05 05}{T}My lord! The captive {02 03 65}{T} has escaped. He slipped out while the guards slept...{05 05 05}
+MSG-017-112	What?! {02 03 65}{T} escaped? What were the guards doing?{05 05 05}
+MSG-017-113	Lord {02 01 65}{T}, %s seems to be visiting {02 0B 65}{T}.{05 05 05}
+MSG-017-114	This is the Blue Bag Book, in which I recorded my medical arts for posterity. If it could be of use to you...{05 05 05}
+MSG-017-115	Let me give you this Taiping Qingling Dao, which holds arts to cure all people's ills.{05 05 05}
+MSG-017-116	This is the Book of Taiping Arts. Now that you have it, spread its teachings in Heaven's stead.{05 05 05}
+MSG-017-117	Let me give you these three heavenly scrolls. If you wish, I will also invite you to train on Mount Emei.{05 05 05}
+MSG-017-118	{NT}{02 01 65}{T} has received\n{02 29 65}{T} from %s.{05 05 05}
+MSG-017-119	With my medicine I will restore the health of the officers in {02 0B 65}{T} at once.{05 05 05}
+MSG-017-120	The officers of {02 0B 65}{T} have recovered their health.{05 05 05}
+MSG-017-121	{NT}{01 53 02 C0 25 35}{T}In Chen Deng's stomach...{05 05 05}{T}There is no one as brave as General Guan. His courage is truly godlike.{05 05 05}{T}There is no illness I cannot cure, yet he summons me and then doubts me... What a foolish man.{05 05 05}{T}I am Hua Tuo, styled Yuanhua, a physician from Qiao in Pei.{05 05 05}{T}I haven't been home in a long while. I'd like to see my wife's face soon.{05 05 05}
+MSG-017-122	{NT}{01 53 02 C0 25 35}{T}I spread virtue in Heaven's stead and have relieved the suffering of all people.{05 05 05}{T}I have never stolen from anyone, let alone led people astray...{05 05 05}{T}Kill me, who has done no wrong, and you will surely be cursed. Like a certain someone...{05 05 05}{T}I travel through Wu and Kuaiji reciting Taoist scripture and curing the sick with charms and water.{05 05 05}{T}I am Yu Ji, a Taoist from Langya. I travel the land curing the illnesses of the poor.{05 05 05}
+MSG-017-123	{NT}{01 53 02 C0 25 35}{T}I am the Old Immortal of Nanhua. I've lived in the mountains all my life.{05 05 05}{T}They say I'm known for my green eyes and childlike face. Is that so?{05 05 05}{T}I'm never without my goosefoot staff. They say it's light and keeps you from palsy.{05 05 05}{T}I am the Old Immortal of Nanhua, who gave Zhang Jiao the Book of Taiping Arts. He studied it well, it seems.{05 05 05}{T}By studying the Taiping Arts, Zhang Jiao could summon wind and rain and cure plague with charms and holy water.{05 05 05}
+MSG-017-124	{NT}{01 53 02 C0 25 35}{T}I was born in Qiao in Pei. My family name is Zuo, given name Ci, style Yuanfang. They call me Master Black Horn.{05 05 05}{T}I love oranges, wine, meat and mutton, but that short-legged fellow I can never stand.{05 05 05}{T}I can go ten years without eating, and a thousand sheep a day won't fill me.{05 05 05}{T}Following the earth rat and the metal tiger, the great villain will rest one day.{05 05 05}{T}Duel tactics... It seems some officers can never master certain ones.{05 05 05}
+MSG-017-125	{NT}{01 53 02 C0 25 35}{T}Even chickens and swans know the time. Should a man not know it?{05 05 05}{T}Running wild in three and eight, meeting the yellow boar and tiger; south of Dingjun, one limb is broken.{05 05 05}{T}In the lion's palace, the divine seat rests; the royal way renewed, descendants most noble.{05 05 05}{T}I would gladly discuss the Way with Sima Jizhu, but would never share a boat with a fisherman.{05 05 05}{T}I am Guan Lu, styled Gongming, born in Pingyuan. People know me as a lover of divination.{05 05 05}
+MSG-017-126	{NT}{01 53 02 C0 25 35}{T}A hermit like me cannot know men's fortunes.{05 05 05}{T}The dragon left and phoenix right fly into Xichuan; the young phoenix falls to earth, the sleeping dragon rises to heaven.{05 05 05}{T}Fate cannot be escaped. There is no use asking your allotted years.{05 05 05}{T}I live on Mount Jinping. They call me the Venerable Zixu.{05 05 05}{T}Zhang Ren would not believe a word I said.{05 05 05}
+MSG-017-127	Yesterday I drank with {02 01 65}{T} in a tavern in {02 0B 65}{T}. A man of real caliber. Talent hides in unlikely places.{05 05 05}
+MSG-017-128	{NT}{05 05 04 02 01 6A 04 3D 30 02 01 65}{T}, you yourself excel at strategy.{05 05 05 02 0B 65}{T}: {02 01 65}{T} is well versed in strategy. Appoint him to staff and his hidden talent will show.{05 05 05}
+MSG-017-129	{NT}{02 01 65}{T} of {02 0B 65}{T} is said to know much about administration...{05 05 05}
+MSG-017-130	{NT}{02 01 65}{T} of {02 0B 65}{T} is a skilled negotiator. He would make a good envoy.{05 05 05}
+MSG-017-131	{NT}{02 01 65}{T} of {02 0B 65}{T} excels at espionage. He is also suited to searching for talent.{05 05 05}
+MSG-017-132	The valor of {02 01 65}{T} of\n{02 0B 65}{T} is famous throughout the land. Even I know of it.{05 05 05}
+MSG-017-133	{NT}{02 01 65}{T} of {02 0B 65}{T} seems to have a hidden talent for commanding troops.{05 05 05}
+MSG-017-134	{NT}{05 05 04 02 01 84 04 3E 25 37 39 01 4A EE 42 05 05 05 05 05 04 02 01 84 04 3E 25 34 39 01 4A EF 42 05 05 05 02 0B 65}{T}: of all the officers there, the most discontented is {02 01 65}{T}...{05 05 05}
+MSG-017-135	{NT}{02 02 65}{T}, {02 01 65}{T} seems discontented. Surely you've noticed?{05 05 05}
+MSG-017-136	{NT}{02 01 65}{T} of {02 0B 65}{T} has built up a good deal of discontent. Keep that firmly in mind.{05 05 05}
+MSG-017-137	{NT}{05 05 04 02 01 9A 04 3D 34 01 4A F2 42 05 05 05 05 05 04 02 01 9A 04 3D 33 01 4A F1 42 05 05 05 05 05 04 02 01 9A 04 3D 32 01 4A F3 42 05 05 05 02 0B 65}{T}: {02 01 65}{T} will show his ability from a young age and only grow stronger with age.{05 05 05}
+MSG-017-138	{NT}{02 01 65}{T} of {02 0B 65}{T} is rather precocious. He'll be a full-fledged officer by about twenty.{05 05 05}
+MSG-017-139	{NT}{02 01 65}{T} of {02 0B 65}{T} looks like a late bloomer. He'll come into his own near fifty.{05 05 05}
+MSG-017-140	{NT}{02 01 65}{T} of {02 0B 65}{T} will mature around forty.{05 05 05}
+MSG-017-141	{NT}{02 01 65}{T} of {02 0B 65}{T} still has not forgotten his grudge against\n{02 02 65}{T}.{05 05 05}
+MSG-017-142	{NT}{05 05 04 02 0B 91 02 01 65}{T}, good news. {02 0B 65}{T} will have a fruitful autumn this year.{05 05 05 02 01 65}{T}, I'm sorry to say {02 0B 65}{T} will probably have a poor harvest...{05 05 05}
+MSG-017-143	{NT}{02 01 65}{T} of {02 0B 65}{T} has a fine face. A pity... Very well, I shall lengthen his life.{05 05 05}
+MSG-017-144	{NT}{05 05 04 02 01 6E 04 3C 02 01 9B 03 2A 25 36 03 2B 25 33 35 02 0B 65}{T}: by Heaven's decree, if {02 01 65}{T}\nlives to %u, he will have lived out his natural span.{05 05 05 02 0B 65}{T}: {02 01 65}{T} has already lived out his natural span.{05 05 05}
+MSG-017-145	The man called {02 01 65}{T} of\n{02 0B 65}{T}... I can't help feeling he's plotting something...{05 05 05}
+MSG-017-146	{NT}{05 05 04 02 01 6A 04 3D 30 06 26 02 01 CE}{T}What? {02 03 65}{T} has suddenly vanished? Curses, I was careless!{05 05 05 05 05 04 02 01 6A 04 3D 30}{T}What? {02 03 65}{T} has suddenly vanished? Curses, I was careless.{05 05 05 05 05 04 02 01 CE}{T}My lord, {02 03 65}{T} has suddenly disappeared. Very suspicious...{05 05 05}{T}My lord, {02 03 65}{T} has suddenly disappeared. Very suspicious...{05 05 05}
+MSG-017-147	{NT}{05 05 04 02 01 6A 04 3D 30 01 4A FB 42 05 05 05 01 53 02 C0 25 33 02 03 65}{T}, {02 02 65}{T} seems to have changed his mind. We can't count on him defecting in battle.{05 05 05 02 03 65}{T}, since we have not attacked,\n{02 02 65}{T} grew uneasy and gave up on defecting.{05 05 05 02 03 65}{T}, {02 02 65}{T} fell under suspicion and reconsidered his betrayal.{05 05 05}
+MSG-017-148	Tch, {02 02 65}{T} seems to have changed his mind about defecting. We missed our chance...{05 05 05}
+MSG-017-149	Lord {02 02 65}{T}, {02 01 65}{T}, who had infiltrated {02 0B 65}{T}, has returned. He seems to have been exposed.{05 05 05}
+MSG-017-150	{NT}{05 05 04 02 03 64 04 3D 31 31 35 01 4A FE 42 05 05 05 01 53 02 C0 25 33}{T}My lord, {02 03 65}{T} seems to have been a spy for another power, but by the time we noticed...{05 05 05}{T}My lord, {02 03 65}{T}'s behavior is clearly odd. Could he be a spy...?{05 05 05 02 03 65}{T}: we found proof that he is a spy! My lord, let us seize him.{05 05 05}
+MSG-017-151	My lord, that Huang Gai is trying to deceive us with self-injury. He must be a spy!{05 05 05}
+MSG-017-152	{NT}{02 01 65}{T} of {02 0B 65}{T} has suddenly disappeared. {02 01 65}{T}\nseems to have been a planted spy.{05 05 05}
+MSG-017-153	{NT}{01 53 02 C0 25 33}{T}This is when that legendary medical text,\n{02 29 65}{T}, should help. Ah, here it is!{05 05 05 02 29 65}{T}I read it, but I can't make head or tail of it. I know! I'll have the village doctor look at it...{05 05 05}{T}I'm sure {02 29 65}{T} was around here... Found it! Wow, it's thick...{05 05 05}
+MSG-017-154	Lord {02 01 65}{T}, thanks to\n{02 29 65}{T}, the active officers in\n{02 0B 65}{T} have recovered their health.{05 05 05}
+MSG-017-155	{NT}{05 05 04 02 01 6A 04 3D 30}{T}Three months have passed. The joint attack with {02 03 65}{T} has expired.{05 05 05}{T}My lord, three months have passed and the joint attack with {02 03 65}{T} has expired.{05 05 05}
+MSG-017-156	Free officers led by {02 02 65}{T} have attacked {02 0B 65}{T}, ruled by\n{02 01 65}{T}, and seized the castle.{05 05 05}
+MSG-017-157	Free officers led by {02 01 65}{T} have attacked {02 0B 65}{T} and seized the castle.{05 05 05}
+MSG-017-158	{NT}{01 53 02 C0 25 33 02 02 65}{T}, I have finished searching around\n{02 0B 65}{T} and just returned.{05 05 05}{T}My lord, I've finally returned from my long search for talent around\n{02 0B 65}{T}.{05 05 05}{T}My lord, I'm sorry to have been away so long. I've finally returned from my search.{05 05 05}
+MSG-017-159	Lord {02 03 65}{T}, {02 01 65}{T}, searching for talent, met a man named\n{02 02 65}{T} in {02 0B 65}{T}.{05 05 05}
+MSG-017-160	{NT}{01 53 02 C0 25 33 02 02 65}{T}, I have heard much of your martial skill. Please lend your strength to my lord,\n{02 03 65}{T}...{05 05 05 02 02 65}{T}, would you not use your valor for my lord, {02 03 65}{T}?{05 05 05}{T}My lord, {02 03 65}{T}, would welcome the aid of a skilled warrior like you.{05 05 05}
+MSG-017-161	{NT}{05 05 04 02 CB 02 01 02 03 04 3C 25 32 36 01 4A 0A 43 05 05 05 05 05 04 02 01 CE 01 4A 09 43 05 05 05 01 53 02 C0 25 32 02 03 65}{T}, I don't care for your lord, but I like you very much. Let me teach you some martial arts.{05 05 05}{T}Thank you, but I don't care for\n{02 03 65}{T}. I must decline to serve. Still, this must be fate. If you wish, I could show you a thing or two about martial arts.{05 05 05}
+MSG-017-162	{NT}{01 53 02 C0 25 32 02 03 65}{T}, I don't care for your lord, but I like you very much. Let me teach you some martial arts.{05 05 05}{T}Thank you, but {02 03 65}{T} is not to my liking. Still, this must be fate. If you wish, I could show you a thing or two about martial arts.{05 05 05}
+MSG-017-163	{NT}{05 05 04 02 01 CE 01 4A 0B 43 05 05 05 01 53 02 C0 25 32}{T}I'm sorry, but I don't wish to serve\n{02 03 65}{T} yet. Instead... let me teach you some martial arts.{05 05 05}{T}Thank you, but I don't wish to serve anyone for now. Still, if you like, I could show you a thing or two about martial arts.{05 05 05}
+MSG-017-164	{NT}{01 53 02 C0 25 32}{T}I'm sorry, but I don't wish to serve\n{02 03 65}{T} yet. Instead... let me teach you some martial arts.{05 05 05}{T}Thank you, but I don't wish to serve anyone for now. Still, if you like, I could show you a thing or two about martial arts.{05 05 05}
+MSG-017-165	{NT}{01 53 02 C0 25 33}{T}Really? Thank you very much.{05 05 05}{T}That's just what I hoped for... Please teach me.{05 05 05}{T}That would be wonderful. I'd be grateful.{05 05 05}
+MSG-017-166	{NT}{01 53 02 C0 25 32}{T}Not at all. Then I will teach you the duel tactic %s.{05 05 05}{T}Then let me show you a duel tactic called %s.{05 05 05}
+MSG-017-167	{NT}{01 53 02 C0 25 32}{T}Not at all. Then let us begin. My training is a little harsh.{05 05 05}{T}Then let's start right away. Are you ready? Here we go!{05 05 05}
+MSG-017-168	Thanks to the training, {02 01 65}{T}'s military experience has increased.{05 05 05}
+MSG-017-169	Through training, {02 01 65}{T} learned the duel tactic "%s" and gained military experience.{05 05 05}
+MSG-017-170	{NT}{05 05 04 02 01 CE 01 4A 12 43 05 05 05 01 53 02 C0 25 33}{T}Master, I have heard of your great fame. Please grant this fool your teaching...{05 05 05}{T}I, {02 01 65}{T}, humbly ask for your instruction.{05 05 05}{T}To meet the renowned Master\n{02 02 65}{T} in such a place... Would you share your wisdom with me?{05 05 05}
+MSG-017-171	{NT}{01 53 02 C0 25 33}{T}Master, I have heard of your great fame. Please grant me your teaching...{05 05 05}{T}I, {02 01 65}{T}, humbly ask for your instruction.{05 05 05}{T}To meet the renowned Master\n{02 02 65}{T} in such a place... Would you share your wisdom with me?{05 05 05}
+MSG-017-172	{NT}{01 53 02 C0 25 33}{T}I am just a country bumpkin. I cannot discuss the affairs of the realm.{05 05 05}{T}There is nothing someone like me could tell you.{05 05 05}{T}What could I know? I could never teach you anything...{05 05 05}
+MSG-017-173	{NT}{01 53 02 C0 25 33}{T}Please don't say that. Do not abandon me.{05 05 05}{T}Please, no need for modesty. Guide me.{05 05 05}{T}Such a chance may never come again... Please share your views.{05 05 05}
+MSG-017-174	{NT}{01 53 02 C0 25 33}{T}Is that so? Very well. If my humble opinion will do, I shall speak.{05 05 05}{T}Understood. I will help in my small way.{05 05 05}{T}If you insist, {02 02 65}{T}, I will pass on what I have learned.{05 05 05}
+MSG-017-175	Through {02 02 65}{T}'s teaching,\n{02 01 65}{T}'s domestic experience has increased.{05 05 05}
+MSG-017-176	{NT}{02 01 65}{T}, searching for talent, seems to have hit it off with a man named {02 02 65}{T} in {02 0B 65}{T}.{05 05 05}
+MSG-017-177	{NT}{01 53 02 C0 25 33}{T}I see, I see. Then would you serve my lord, {02 03 65}{T}?{05 05 05}{T}Is that so? Then how about serving my lord?{05 05 05}{T}Oh, what a coincidence. Then why not serve my lord as well?{05 05 05}
+MSG-017-178	{NT}{01 53 02 C0 25 33}{T}Indeed. Meeting you like this must be fate...{05 05 05}{T}If you put in a word for me, I'd be a fool to miss this chance.{05 05 05}{T}I was undecided anyway... I'll take a chance on you.{05 05 05}
+MSG-017-179	Lord {02 02 65}{T}, {02 01 65}{T}, searching for talent, was begged by the people of {02 0B 65}{T} to go and deal with %s.{05 05 05}
+MSG-017-180	{NT}{01 53 02 C0 25 32}{T}I am {02 01 65}{T}! Fight me fairly!{05 05 05}{T}I am {02 01 65}{T}! I'll scatter you bandits with ease!{05 05 05}
+MSG-017-181	{NT}{01 53 02 C0 25 36}{T}Raaah! I'm King Zhang! You won't get away with trampling my turf!{05 05 05}{T}Heh heh heh! Fool, crossing the Li family! I'll kill you!{05 05 05}{T}You'll get rid of me, King Lu? Don't make me laugh! Die!{05 05 05}{T}Hee hee hee! Nothing personal, but you die here!{05 05 05}{T}Raaah! For my father, Li Fu! Die!{05 05 05}{T}How dare you do that to our King Zhang! Yaaah!{05 05 05}
+MSG-017-182	{NT}{05 05 04 02 01 94 04 3E 25 35 01 4A 1E 43 05 05 05 01 53 02 C0 25 32}{T}There it is... Hyah! Here I come!{05 05 05}{T}Whoa, it's bigger than I thought. But it's just a tiger. I'll bring it down!{05 05 05}
+MSG-017-183	{NT}{01 53 02 C0 25 32}{T}One or two tigers won't make much of a heroic tale for me.{05 05 05}{T}Slaying tigers is nothing for me.{05 05 05}

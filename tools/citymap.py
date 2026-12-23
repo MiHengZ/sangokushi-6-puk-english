@@ -4,7 +4,7 @@ import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import s6img
-UP = '/mnt/user-data/uploads/San6WPK/'
+UP = s6img.GAME
 NAMES = ['Xiangping','Beiping','Ji','Nanpi','Ye','Pingyuan','Beihai','Jinyang','Xiapi','Xiaopei','Puyang','Chenliu',
  'Xuchang','Qiao','Runan','Henei','Luoyang',"Chang'an",'Tianshui','Anding','Xiliang','Wudu','Hanzhong','Zitong',
  'Chengdu','Jiangzhou',"Yong'an",'Jianning','Wan','Xinye','Xiangyang','Jiangling','Changsha','Lingling','Wuling',

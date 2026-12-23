@@ -1,4 +1,5 @@
 ﻿va,japanese,english
+0x75b168,ﾋ櫞,
 0x75b660,－－,--
 0x75b68c,ERROR!! [delete]は DestroyWindowを呼んでからにしましょう!!,ERROR!! Call DestroyWindow before [delete]!!
 0x75b820,太守,Prefect
@@ -161,6 +162,7 @@
 0x75cdc0,列伝はありません,No biography
 0x75d27c,官爵データに群雄が入っていません,Title data contains no ruler
 0x75d334,官爵が重複しています,Duplicate title
+0x75d5e4,あいうえお,
 0x75d628,%8sが兵法がないのに誘引を持ってる,%8s has Lure without Tactics
 0x75d670,%8sが交渉がないのに説得を持ってる,%8s has Persuade without Negotiation
 0x75d6b8,%8sが諜報がないのに虚報を持ってる,%8s has Bluff without Espionage
@@ -245,13 +247,13 @@
 0x75e588,名前,Name
 0x75e590,人徳,Virtue
 0x75e598,所在,Location
-0x75e5a4,少帝,Emperor Shao
-0x75e5ac,献帝,Emperor Xian
-0x75e5b4,霊帝,Emperor Ling
-0x75e5e8,使者,Envoy
-0x75e5f0,武将,Officer
-0x75e5f8,兵士,Soldier
-0x75e600,貂蝉,Diaochan
+0x75e5a4,少帝,
+0x75e5ac,献帝,
+0x75e5b4,霊帝,
+0x75e5e8,使者,
+0x75e5f0,武将,
+0x75e5f8,兵士,
+0x75e600,貂蝉,
 0x75e6fc,同盟,Alliance
 0x75e704,共同,Joint Attack
 0x75e70c,進物,Gift
@@ -265,24 +267,30 @@
 0x75eac0,捕虜　夢と条件なしで拒否,"Captive: refused, dream and no terms"
 0x75eb08,・・・ ,... 
 0x75ecac,ヒープの作成に失敗しました,Failed to create the heap
+0x75ed2c,%s\KOEI\35th\三國志Ⅵ with パワーアップキット\,
+0x75ed5c,"mkdir ""%s\KOEI\35th\三國志Ⅵ with パワーアップキット\""",
 0x75ed94,メッセージデータの初期化に失敗しました,Failed to initialize the message data
 0x75eebc,「シナリオデータ」,"""Scenario data"""
-0x75eed0,違うシナリオデータをロードしました\n処理を中止します,Different scenario data was loaded.\nAborting.
+0x75eed0,"違うシナリオデータをロードしました
+処理を中止します",Different scenario data was loaded.\nAborting.
 0x75ef04,「マップデータ」,"""Map data"""
 0x75ef18,「登録武将データ」,"""Registered officer data"""
 0x75ef2c,「登録アイテムデータ」,"""Registered item data"""
 0x75ef64,「シナリオデータ」,"""Scenario data"""
-0x75ef78,違うシナリオデータをロードしました\n処理を中止します,Different scenario data was loaded.\nAborting.
+0x75ef78,"違うシナリオデータをロードしました
+処理を中止します",Different scenario data was loaded.\nAborting.
 0x75efac,「マップデータ」,"""Map data"""
 0x75efc0,「登録武将データ」,"""Registered officer data"""
 0x75efd4,「登録アイテムデータ」,"""Registered item data"""
 0x75f00c,「シナリオデータ」,"""Scenario data"""
-0x75f020,違うシナリオデータをロードしました\n処理を中止します,Different scenario data was loaded.\nAborting.
+0x75f020,"違うシナリオデータをロードしました
+処理を中止します",Different scenario data was loaded.\nAborting.
 0x75f054,「マップデータ」,"""Map data"""
 0x75f084,「セーブデータ」,"""Save data"""
 0x75f098,「ロードデータ」,"""Load data"""
-0x75f0ac,データのロードに失敗しました。初期設定に戻ります。,Failed to load the data. Returning to setup.
+0x75f0ac,データのロードに失敗しました。初期設定に戻ります。,Failed to load the data. Returning to the main menu.
 0x75f0e0,保存しました,Saved
+0x75f0fc,%s\KOEI\35th\三國志Ⅵ with パワーアップキット\%s,
 0x75f13c,すでに登録されていた！！,Already registered!!
 0x75f16c,ユーザーになれる群雄がいません,There is no ruler the player can take
 0x75f18c,これ以上ユーザーは設定できません,No more players can be set
@@ -291,8 +299,12 @@
 0x75f1e8,読み込みに失敗しました,Failed to read
 0x75f200,書き込みに失敗しました,Failed to write
 0x75f218,存在しません,Does not exist
-0x75f228, 作成に失敗しました。\n空き容量を確認してください。\n(WindowsNTをご使用の方はﾌｫﾙﾀﾞの\nｱｸｾｽ権等をご確認ください)," could not be created.\nPlease check the free disk space.\n(On Windows NT, also check the folder\naccess rights.)"
-0x75f298,メモリが足りません\n(ゲーム単体での動作を推奨しています),Not enough memory.\n(Running the game alone is recommended.)
+0x75f228," 作成に失敗しました。
+空き容量を確認してください。
+(WindowsNTをご使用の方はﾌｫﾙﾀﾞの
+ｱｸｾｽ権等をご確認ください)"," could not be created.\nPlease check the free disk space.\n(On Windows NT, also check the folder\naccess rights.)"
+0x75f298,"メモリが足りません
+(ゲーム単体での動作を推奨しています)",Not enough memory.\n(Running the game alone is recommended.)
 0x75f2d0,データにエラーが見つかりました,An error was found in the data
 0x75f2f0,未定義のバージョン情報です。読み込みできません,Unknown version information. Cannot load.
 0x75f320,原因不明のエラーが発生しました,An unknown error occurred
@@ -353,7 +365,7 @@
 0x75ff10,出陣武将選択,Select Sortie Officers
 0x75ff20,参軍武将選択,Select Staff Officer
 0x75ff44,取引(k:%s)(b:%s) (金:%u)(兵糧:%u)->,Trade(k:%s)(b:%s) (Gold:%u)(Food:%u)->
-0x75ff7c,使者,Envoy
+0x75ff7c,使者,
 0x75ff84,・・・ ,... 
 0x75ff8c,%sの討伐令を承諾しますか？,Will you accept the edict to punish %s?
 0x760028,なし,None
@@ -364,7 +376,9 @@
 0x760064,%sの帝都建設,Build the capital at %s
 0x760074,%sの解雇,Dismiss %s
 0x760080,%sの支配都市を６ヶ月以内に攻略,Take a city of %s within 6 months
-0x7600a8,%sの要求\n「%s」\n%s様承諾しますか,"%s demands:\n""%s""\nLord %s, do you accept?"
+0x7600a8,"%sの要求
+「%s」
+%s様承諾しますか","%s demands:\n""%s""\nLord %s, do you accept?"
 0x7600cc,－－－－,----
 0x7600e8,部隊,Unit
 0x7600f0,軍団,Corps
@@ -478,31 +492,42 @@
 0x763390,－－－－,----
 0x76339c,ﾎﾞﾀﾝ,Button
 0x7633a4,%sの部隊への命令,Orders to %s's unit
-0x7633b8,移動先が\n指定されていません！,No destination\nhas been set!
-0x7633d8,追撃目標が\n指定されていません！,No pursuit target\nhas been set!
-0x7633f8,追撃目標が\n指定されていません！,No pursuit target\nhas been set!
-0x763418,追撃目標が\n指定されていません！,No pursuit target\nhas been set!
-0x763438,追撃目標が\n指定されていません！,No pursuit target\nhas been set!
-0x763458,火計ﾎﾟｲﾝﾄが\n指定されていません！,No fire point\nhas been set!
+0x7633b8,"移動先が
+指定されていません！",No destination\nhas been set!
+0x7633d8,"追撃目標が
+指定されていません！",No pursuit target\nhas been set!
+0x7633f8,"追撃目標が
+指定されていません！",No pursuit target\nhas been set!
+0x763418,"追撃目標が
+指定されていません！",No pursuit target\nhas been set!
+0x763438,"追撃目標が
+指定されていません！",No pursuit target\nhas been set!
+0x763458,"火計ﾎﾟｲﾝﾄが
+指定されていません！",No fire point\nhas been set!
 0x76347c,水上の敵部隊,Enemy unit on water
-0x76348c,計略目標が\n指定されていません！,No scheme target\nhas been set!
-0x7634ac,目標の門が\n指定されていません！,No target gate\nhas been set!
-0x7634cc,目標の門が\n指定されていません！,No target gate\nhas been set!
+0x76348c,"計略目標が
+指定されていません！",No scheme target\nhas been set!
+0x7634ac,"目標の門が
+指定されていません！",No target gate\nhas been set!
+0x7634cc,"目標の門が
+指定されていません！",No target gate\nhas been set!
 0x7634ec,%sの城門,%s's gate
-0x7634f8,移動目標が\n指定されていません！,No move target\nhas been set!
+0x7634f8,"移動目標が
+指定されていません！",No move target\nhas been set!
 0x763518,－－,--
 0x76352c,江夏付近,Near Jiangxia
 0x763538,{G:E060}城,Luo Castle
 0x763540,定軍山,Mount Dingjun
 0x763548,建業付近,Near Jianye
-0x763554,これはﾃﾞﾊﾞｯｸﾞ用のｺﾏﾝﾄﾞです\n戦闘を強制的に終了しますがよろしいですか？,This is a debug command.\nForce the battle to end?
+0x763554,"これはﾃﾞﾊﾞｯｸﾞ用のｺﾏﾝﾄﾞです
+戦闘を強制的に終了しますがよろしいですか？",This is a debug command.\nForce the battle to end?
 0x763760,%sに敵軍団が侵攻してきました,An enemy corps has invaded %s
 0x763780,%s様、いかがなさいますか,"Lord %s, what are your orders?"
 0x7637a0,焦土,Scorched Earth
 0x7637a8,帝都,Imperial Capital
 0x7637b0,普通,Normal
 0x7637f0,民,People
-0x7637f4,兵士,Soldier
+0x7637f4,兵士,
 0x7637fc,・・・,...
 0x763804,・・・,...
 0x76380c,・・・,...
@@ -525,8 +550,10 @@
 0x7641bc,暑さ,Heat
 0x7641c4,むし暑さ,Humidity
 0x7641d0,寒さ,Cold
-0x7642d8,相場が安いので\n買い時ではありますな,"Prices are low,\nso now is a good time to buy."
-0x7642fc,今は相場が高いですが\nいたしかたありませんな,"Prices are high right now,\nbut it can't be helped."
+0x7642d8,"相場が安いので
+買い時ではありますな","Prices are low,\nso now is a good time to buy."
+0x7642fc,"今は相場が高いですが
+いたしかたありませんな","Prices are high right now,\nbut it can't be helped."
 0x764370,地図,Map
 0x764378,武具,Weapon
 0x764380,兵書,Mil. Text
@@ -547,9 +574,12 @@
 0x764408,－－－－－－－,-------
 0x764440,－,-
 0x764524,効果 %s 健康が１カ月で回復,Effect: %s  Health recovers in 1 month
-0x764540,効果 \n退却確率上昇,Effect:\nBetter retreat chance
-0x764554,効果 %s 100\n群雄のみ有効,Effect: %s 100\nRulers only
-0x764570,効果 一騎討ち\n作戦「暗器」,"Effect: Duel\ntactic ""Hidden Weapon"""
+0x764540,"効果 
+退却確率上昇",Effect:\nBetter retreat chance
+0x764554,"効果 %s 100
+群雄のみ有効",Effect: %s 100\nRulers only
+0x764570,"効果 一騎討ち
+作戦「暗器」","Effect: Duel\ntactic ""Hidden Weapon"""
 0x76458c,効果 %s +%d,Effect: %s +%d
 0x764598,このアイテムに関する説明はありません,No description for this item
 0x7645c0,－－,--
@@ -585,24 +615,25 @@
 0x76a32c,「登録アイテムデータ」,"""Registered item data"""
 0x76a378,練習試合,Practice Match
 0x76a384,トーナメント,Tournament
-0x76a4bc,操,Ctrl
-0x76a4c0,見,Watch
-0x76a4c4,略,Auto
-0x76a588,操,Ctrl
-0x76a58c,見,Watch
-0x76a590,略,Auto
+0x76a4bc,操,Play
+0x76a4c0,見,View
+0x76a4c4,略,Skip
+0x76a588,操,Play
+0x76a58c,見,View
+0x76a590,略,Skip
 0x76a5e0,副将,Deputy
-0x76a5e8,大将,Commander
+0x76a5e8,大将,Captain
 0x76a5f0,団体編成,Organize Team
 0x76a608,個人戦トーナメント,Individual Tournament
 0x76a61c,個人戦トーナメント結果,Individual Tournament Results
 0x76a634,団体戦トーナメント,Team Tournament
 0x76a648,団体戦トーナメント結果,Team Tournament Results
-0x76a750,操,Ctrl
-0x76a754,見,Watch
-0x76a758,略,Auto
+0x76a750,操,Play
+0x76a754,見,View
+0x76a758,略,Skip
 0x76a8e0,developing : 武将詳細情報を開きます,developing : opens officer details
-0x76a904,入力された作戦数が多すぎます.\n「%s」方針の最大使用作戦数は %dです,"Too many tactics selected.\nThe ""%s"" policy allows at most %d."
+0x76a904,"入力された作戦数が多すぎます.
+「%s」方針の最大使用作戦数は %dです","Too many tactics selected.\nThe ""%s"" policy allows at most %d."
 0x76a948,良好,Good
 0x76a950,軽症,Ill
 0x76a958,重症,Critical
@@ -644,7 +675,7 @@
 0x76b5d4,－－,--
 0x76b5dc,－－,--
 0x76b5e4,－－,--
-0x76b5ec,将軍, 
+0x76b5ec,将軍,
 0x76b62c,－－,--
 0x76b634,－－,--
 0x76b63c,－－,--
@@ -683,9 +714,11 @@
 0x76b9c0,知力上昇値,INT Bonus
 0x76b9cc,政治上昇,POL Up
 0x76b9d8,政治上昇値,POL Bonus
-0x76b9e4,魅力 100\n群雄のみ有効,CHR 100\nRulers only
+0x76b9e4,"魅力 100
+群雄のみ有効",CHR 100\nRulers only
 0x76b9fc,退却確率上昇,Better retreat chance
-0x76ba0c,治癒\n健康が１カ月で回復,Healing\nHealth recovers in 1 month
+0x76ba0c,"治癒
+健康が１カ月で回復",Healing\nHealth recovers in 1 month
 0x76ba24,一騎討ち作戦「暗器」,"Duel tactic ""Hidden Weapon"""
 0x76bc74,新規アイテムの作成 (Alt+N),Create a new item (Alt+N)
 0x76bc90,登録アイテムの変更 (Alt+E),Edit a registered item (Alt+E)
@@ -696,6 +729,7 @@
 0x76bd38,新アイテム登録を中止してもよろしいですか？,Stop registering items?
 0x76bd64,シナリオデータのロードに失敗しました,Failed to load the scenario data
 0x76bd8c,「登録武将データ」,"""Registered officer data"""
+0x76bdac,%s\KOEI\35th\三國志Ⅵ with パワーアップキット\%s,
 0x76c084,覇,Might
 0x76c088,礼,Courtesy
 0x76c08c,和,Harmony
@@ -869,7 +903,7 @@
 0x76d2b8,越,Yue
 0x76d2bc,越,Yue
 0x76d2c0,代,Dai
-0x76d2c4,夏,Summer
+0x76d2c4,夏,Xia
 0x76d2c8,秦,Qin
 0x76d2cc,越,Yue
 0x76d2d0,蛮,Man
@@ -990,20 +1024,24 @@
 0x76e8ac,全,All
 0x76e8b0,全,All
 0x76e8b4,確認,OK
-0x76e9a4,約,About 
+0x76e9a4,約,about 
 0x76e9ac,万,"0,000"
-0x76e9b0,約,About 
+0x76e9b0,約,about 
 0x76e9b8,千,",000"
-0x76e9c0,ごく少数,Very few
-0x76eaac,%s様\n勢力名を変更しますか,"Lord %s,\nchange the force name?"
+0x76e9c0,ごく少数,very few
+0x76eaac,"%s様
+勢力名を変更しますか","Lord %s,\nchange the force name?"
 0x76eac8,勢力名を「%s」に変更しました,"The force is now named ""%s"""
-0x76eae8,%s様、%sの兵士を\nすべて民に戻しますか,"Lord %s, return all troops of %s\nto the people?"
+0x76eae8,"%s様、%sの兵士を
+すべて民に戻しますか","Lord %s, return all troops of %s\nto the people?"
 0x76eb10,兵士を民に戻しました,The troops returned to the people
-0x76eb28,新たにユーザー群雄を設定します\nよろしいですか,Set a new player ruler?
+0x76eb28,"新たにユーザー群雄を設定します
+よろしいですか",Set a new player ruler?
 0x76ebf0,三國志Ⅵ パワーアップキット,Romance of the Three Kingdoms VI Power Up Kit
 0x76ec18,終了できません,Cannot end
 0x76ec28,終了条件(&S)...,Conditions (&S)...
-0x76ec6c,武将が移動されています\n武将を移動してから都市を変更しますか？,Officers have been moved.\nChange the city after moving them?
+0x76ec6c,"武将が移動されています
+武将を移動してから都市を変更しますか？",Officers have been moved.\nChange the city after moving them?
 0x76f42c,平地,Plain
 0x76f434,草地,Grassland
 0x76f43c,森,Forest
@@ -1047,7 +1085,11 @@
 0x76f5f8,申し訳ございません,We apologize
 0x76f60c,メッセージファイルがオープンできません,Cannot open the message file
 0x76f634,メモリが確保できませんでした,Could not allocate memory
-0x76f658,〒２２３－８５０３\n横浜市港北区箕輪町.\n１－１８－１２\n株式会社光栄\nＥ＆Ｅ事業部ソフトウェア１部,"KOEI Co., Ltd.\nE&E Division, Software Dept. 1\n1-18-12 Minowa-cho, Kohoku-ku\nYokohama 223-8503, Japan"
+0x76f658,"〒２２３－８５０３
+横浜市港北区箕輪町.
+１－１８－１２
+株式会社光栄
+Ｅ＆Ｅ事業部ソフトウェア１部","KOEI Co., Ltd.\nE&E Division, Software Dept. 1\n1-18-12 Minowa-cho, Kohoku-ku\nYokohama 223-8503, Japan"
 0x76f6c8,状態,Status
 0x76f6d0,軍事,Military
 0x76f6d8,外交,Diplomacy
@@ -1090,16 +1132,19 @@
 0x770698,親似型,Like Parent
 0x7706a0,国士無双,Peerless
 0x7706ac,※初期値,* Default
-0x7706b8,※この武将には親が設定されているので、誕生年の変更はできません\n 親武将 : %s,"* This officer has a parent, so the birth year cannot be changed.\n Parent: %s"
+0x7706b8,"※この武将には親が設定されているので、誕生年の変更はできません
+ 親武将 : %s","* This officer has a parent, so the birth year cannot be changed.\n Parent: %s"
 0x770704,※この武将は誰かの親として設定されているので、誕生年の変更は出来ません,"* This officer is someone's parent, so the birth year cannot be changed."
-0x770768,登録武将のデータを更新します\nよろしいですか？,Save the registered officer data?
-0x77079c,データが更新されています\n中止してもよろしいですか？,The data has changed.\nQuit anyway?
+0x770768,"登録武将のデータを更新します
+よろしいですか？",Save the registered officer data?
+0x77079c,"データが更新されています
+中止してもよろしいですか？",The data has changed.\nQuit anyway?
 0x7707d0,顔番号変更：%d->,Portrait No.: %d->
 0x7707f4,顔番号変更：%d->,Portrait No.: %d->
 0x770810,顔番号変更：%d->,Portrait No.: %d->
 0x770858,ｼﾅﾘｵ%d (%3d年) :,Scenario %d (%3d) :
 0x77086c,ｼﾅﾘｵ %d (%3d年) :,Scenario %d (%3d) :
-0x770880,%3d歳,Age %3d
+0x770880,%3d歳,Age %d
 0x7708d0,ルビに半角以外の文字が入力されています,The reading contains invalid characters
 0x77090c,半角文字を使った名前を付けることは出来ません,Names cannot use half-width characters
 0x77093c,不正な文字を使った名前を付けることは出来ません,Names cannot contain invalid characters
@@ -1132,24 +1177,29 @@
 0x770bac,血縁設定を変更しますか？,Save the relative settings?
 0x770bc8,血縁設定を中止してもよろしいですか？,Stop editing relatives?
 0x770c44,シナリオデータのロードに失敗しました,Failed to load the scenario data
+0x770c78,%s\KOEI\35th\三國志Ⅵ with パワーアップキット\%s,
 0x770cac,選択対象外の項目です,This item cannot be selected
 0x770cc4,既に５人の子供が設定されています,This officer already has 5 children
 0x770ce8,誕生年が１６年以上離れていなくてはいけません,Birth years must be at least 16 years apart
 0x770d28,"親子化判定：親=%s, 子=%s(%d生) => %s","Parent check: parent=%s, child=%s(born %d) => %s"
 0x770d50,史実武将,Historical
 0x770d5c,登録武将,Registered
-0x7716b4,老仙,Old Sage
-0x7716bc,南華,Nanhua
-0x7716c4,献帝,Emperor Xian
-0x7716cc,使者,Envoy
-0x7716d4,兵士,Soldier
-0x7716dc,文官,Official
-0x7716e4,禅, Shan
-0x7716e8,劉,Liu
+0x7716b4,老仙,
+0x7716bc,南華,
+0x7716c4,献帝,
+0x7716cc,使者,
+0x7716d4,兵士,
+0x7716dc,文官,
+0x7716e4,禅,
+0x7716e8,劉,
 0x771744,三國志Ⅵ with パワーアップキット,Romance of the Three Kingdoms VI with Power Up Kit
-0x771768,画面のﾌﾟﾛﾊﾟﾃｨで色数を256色以上に設定してください。\nERRORCODE[%x],Please set the display to 256 colors or more.\nERRORCODE[%x]
-0x7717ac,Windows NT4.0以降でないと動作しません。\nERRORCODE[%x],Requires Windows NT 4.0 or later.\nERRORCODE[%x]
-0x7717e4,Windows NT4.0以降でないと動作しません。\nERRORCODE[%x.%x],Requires Windows NT 4.0 or later.\nERRORCODE[%x.%x]
+0x771768,"画面のﾌﾟﾛﾊﾟﾃｨで色数を256色以上に設定してください。
+ERRORCODE[%x]",Please set the display to 256 colors or more.\nERRORCODE[%x]
+0x7717ac,"Windows NT4.0以降でないと動作しません。
+ERRORCODE[%x]",Requires Windows NT 4.0 or later.\nERRORCODE[%x]
+0x7717e4,"Windows NT4.0以降でないと動作しません。
+ERRORCODE[%x.%x]",Requires Windows NT 4.0 or later.\nERRORCODE[%x.%x]
+0x771820,ＭＳ 明朝,
 0x771ab8,皇帝,Emperor
 0x771ac0,王,King
 0x771ac4,公,Duke
@@ -1174,6 +1224,7 @@
 0x771b78,・,", "
 0x771b7c,－,-
 0x771b80,－,-
+0x7721ec,%s\KOEI\35th\三國志Ⅵ with パワーアップキット\%s,
 0x772fd8,魏,Wei
 0x772fdc,漢,Han
 0x772fe0,呉,Wu
@@ -1204,42 +1255,42 @@
 0x77326c,張松を処刑する,Execute Zhang Song
 0x77327c,張松を叩き出す,Throw Zhang Song out
 0x77328c,曹操様、いかがなさいますか,"Lord Cao Cao, what are your orders?"
-0x7732f8,老仙,Old Sage
-0x773300,南華,Nanhua
-0x773308,左慈,Zuo Ci
-0x773310,徽, Hui
-0x773314,司馬,Sima
-0x77331c,文官,Official
-0x773324,兵士,Soldier
-0x77332c,兵士,Soldier
-0x773334,武将,Officer
-0x77333c,武将,Officer
-0x773344,王,King
-0x773348,陳留,Chenliu
-0x773350,霊帝,Emperor Ling
-0x773358,少帝,Emperor Shao
-0x773360,献帝,Emperor Xian
-0x773368,民,People
-0x77336c,民,People
-0x773370,民,People
-0x773374,老人,Old Man
-0x77337c,の母,'s Mother
-0x773384,徐庶,Xu Shu
-0x77338c,貂蝉,Diaochan
-0x773394,使者,Envoy
-0x77339c,侍女,Maid
-0x7733a4,子供,Child
-0x7733ac,童子,Boy
-0x7733b4,嵩, Song
-0x7733b8,曹,Cao
-0x7733bc,定, Ding
-0x7733c0,関,Guan
-0x7733c4,佗, Tuo
-0x7733c8,華,Hua
-0x7733cc,吉, Ji
-0x7733d0,于,Yu
-0x7733d4,夫人, (Lady)
-0x7733dc,蔡,Cai
+0x7732f8,老仙,
+0x773300,南華,
+0x773308,左慈,
+0x773310,徽,
+0x773314,司馬,
+0x77331c,文官,
+0x773324,兵士,
+0x77332c,兵士,
+0x773334,武将,
+0x77333c,武将,
+0x773344,王,
+0x773348,陳留,
+0x773350,霊帝,
+0x773358,少帝,
+0x773360,献帝,
+0x773368,民,
+0x77336c,民,
+0x773370,民,
+0x773374,老人,
+0x77337c,の母,
+0x773384,徐庶,
+0x77338c,貂蝉,
+0x773394,使者,
+0x77339c,侍女,
+0x7733a4,子供,
+0x7733ac,童子,
+0x7733b4,嵩,
+0x7733b8,曹,
+0x7733bc,定,
+0x7733c0,関,
+0x7733c4,佗,
+0x7733c8,華,
+0x7733cc,吉,
+0x7733d0,于,
+0x7733d4,夫人,
+0x7733dc,蔡,
 0x7733e8,徐庶に偽手紙を送る,Send Xu Shu a forged letter
 0x7733fc,徐庶に偽手紙を送らない,Do not send the letter
 0x773414,%s様、徐庶に偽手紙を送りますか,"Lord %s, send Xu Shu a forged letter?"
@@ -1325,10 +1376,16 @@
 0x774258,救援元都市選択,Select Relief City
 0x7746cc,戦術シミュレーションモード用背景のセット失敗しました。,Failed to set the Tactical Simulation background.
 0x774704,戦術シミュレーションモード用背景のセット失敗しました。,Failed to set the Tactical Simulation background.
-0x77473c,セットアップ画面のセット失敗しました。\nSETUP.S6があるか確認してください,Failed to set up the setup screen.\nPlease check that SETUP.S6 exists.
-0x774784,セットアップ画面のセット失敗しました。\nSETUP.S6があるか確認してください,Failed to set up the setup screen.\nPlease check that SETUP.S6 exists.
+0x77473c,"セットアップ画面のセット失敗しました。
+SETUP.S6があるか確認してください",Failed to set up the setup screen.\nPlease check that SETUP.S6 exists.
+0x774784,"セットアップ画面のセット失敗しました。
+SETUP.S6があるか確認してください",Failed to set up the setup screen.\nPlease check that SETUP.S6 exists.
 0x7747e4,ヘルプの初期化に失敗しました,Failed to initialize Help
-0x774804,グラフィックデータの初期化に失敗しました\nﾒﾓﾘが不足しているか、またはﾃﾞｰﾀﾌｧｲﾙが破損している\nおそれがあります。他のｱﾌﾟﾘｹｰｼｮﾝを終了もしくはﾊｰﾄﾞ\nﾃﾞｨｽｸの空き容量を確認していただくか、再ｲﾝｽﾄｰﾙをし\nてみてください,"Failed to initialize the graphics data.\nMemory may be low or a data file may be damaged.\nPlease close other applications, check the free\ndisk space, or reinstall the game."
+0x774804,"グラフィックデータの初期化に失敗しました
+ﾒﾓﾘが不足しているか、またはﾃﾞｰﾀﾌｧｲﾙが破損している
+おそれがあります。他のｱﾌﾟﾘｹｰｼｮﾝを終了もしくはﾊｰﾄﾞ
+ﾃﾞｨｽｸの空き容量を確認していただくか、再ｲﾝｽﾄｰﾙをし
+てみてください","Failed to initialize the graphics data.\nMemory may be low or a data file may be damaged.\nPlease close other applications, check the free\ndisk space, or reinstall the game."
 0x7748d4,メインマップのロードに失敗しました,Failed to load the main map
 0x774904,戦闘用グラフィックのロードに失敗しました,Failed to load the battle graphics
 0x774930,ドキュメントの作成に失敗しました,Failed to create the document
@@ -1337,14 +1394,19 @@
 0x7749d0,未行動にする武将を選択してください,Select an officer to make ready
 0x7749f4,殺す武将を選択してください,Select an officer to kill
 0x774a10,忠誠度を設定してください,Set the loyalty
-0x774a2c,コンピュータに任せますが\nよろしいですか？,Let the computer play?
-0x774a58,全員コンピュータに任せますが\nよろしいですか？,Let the computer play for everyone?
-0x774a88,初期設定に戻ります\nよろしいですか？,Return to setup?
-0x774aac,新たにユーザー群雄を設定しますか？\nよろしいですか？,Set a new player ruler?
+0x774a2c,"コンピュータに任せますが
+よろしいですか？",Let the computer play?
+0x774a58,"全員コンピュータに任せますが
+よろしいですか？",Let the computer play for everyone?
+0x774a88,"初期設定に戻ります
+よろしいですか？",Return to Main Menu?
+0x774aac,"新たにユーザー群雄を設定しますか？
+よろしいですか？",Set a new player ruler?
 0x774ae0,終了(&X),Close (&X)
 0x774aec,終了(&X),Close (&X)
 0x774af8,終了(&X),Close (&X)
 0x774b54,上書きしてもよろしいですか？,Overwrite?
+0x774b74,%s\KOEI\35th\三國志Ⅵ with パワーアップキット\SAVEDA%02d.S6,
 0x774bb0,ロード,Load
 0x774bb8,セーブ,Save
 0x774bc0,未 使 用,Empty
@@ -1400,7 +1462,9 @@
 0x775258,将軍位選択,Select General Rank
 0x775270,将軍位選択,Select General Rank
 0x7752c4,将軍位の設定を変更しますか？,Save the general rank settings?
-0x7752e4,将軍位の設定が変更されています。\n変更を取り消して処理を中止しますが\nよろしいですか？,The general ranks have been changed.\nDiscard the changes and quit?
+0x7752e4,"将軍位の設定が変更されています。
+変更を取り消して処理を中止しますが
+よろしいですか？",The general ranks have been changed.\nDiscard the changes and quit?
 0x7756b4,失敗しました,Failed
 0x7756c4,失敗しました,Failed
 0x7756d4,失敗しました,Failed
@@ -1408,14 +1472,14 @@
 0x7756f4,失敗しました,Failed
 0x775704,失敗しました,Failed
 0x775714,失敗しました,Failed
-0x775774,叡, Rui
-0x775778,曹,Cao
-0x77577c,禅, Shan
-0x775780,劉,Liu
-0x775784,亮, Liang
-0x775788,諸葛,Zhuge
-0x775790,髦, Mao
-0x775794,曹,Cao
+0x775774,叡,
+0x775778,曹,
+0x77577c,禅,
+0x775780,劉,
+0x775784,亮,
+0x775788,諸葛,
+0x775790,髦,
+0x775794,曹,
 0x77579c,%sｼｮｳｸﾞﾝ,%s General
 0x7757b0,%s将軍,%s
 0x775820,番号,No.
@@ -1504,6 +1568,7 @@
 0x7761f4,城跡,Castle Ruins
 0x7761fc,流星,Falling Star
 0x776204,・・・,...
+0x77620c,%s\KOEI\35th\三國志Ⅵ with パワーアップキット\SAVEDA%02d.S6,
 0x776270,０,0
 0x776274,１,1
 0x776278,２,2
@@ -1618,30 +1683,31 @@
 0x777224,糜,Mi
 0x777228,炎, Yan
 0x77722c,司馬,Sima
-0x777234,定陶の戦い,Battle of Dingtao
-0x777240,白馬の戦い,Battle of Baima
-0x77724c,官渡の戦い,Battle of Guandu
-0x777258,潼関の戦い,Battle of Tong Pass
-0x777264,荊州攻防戦,Battle for Jing Province
+0x777234,定陶の戦い,Dingtao
+0x777240,白馬の戦い,Baima
+0x77724c,官渡の戦い,Guandu
+0x777258,潼関の戦い,Tong Pass
+0x777264,荊州攻防戦,Jing Province
 0x777270,エンディング,Ending
-0x777280,牛渚攻防戦,Battle for Niuzhu
-0x77728c,江夏の戦い,Battle of Jiangxia
-0x777298,赤壁の戦い,Battle of Chibi
-0x7772a4,濡須の戦い,Battle of Ruxu
-0x7772b0,夷陵の戦い,Battle of Yiling
+0x777280,牛渚攻防戦,Niuzhu
+0x77728c,江夏の戦い,Jiangxia
+0x777298,赤壁の戦い,Chibi
+0x7772a4,濡須の戦い,Ruxu
+0x7772b0,夷陵の戦い,Yiling
 0x7772bc,エンディング,Ending
-0x7772cc,博望坡の戦い,Battle of Bowang
-0x7772dc,{G:E060}城攻防戦,Battle for Luo Castle
-0x7772e8,定軍山の戦い,Battle of Mount Dingjun
+0x7772cc,博望坡の戦い,Bowang
+0x7772dc,{G:E060}城攻防戦,Luo Castle
+0x7772e8,定軍山の戦い,Mount Dingjun
 0x7772f8,南蛮征討戦,Southern Campaign
-0x777304,祁山の戦い,Battle of Qishan
+0x777304,祁山の戦い,Qishan
 0x777310,エンディング,Ending
-0x777320,街亭の戦い,Battle of Jieting
-0x77732c,五丈原の戦い,Battle of Wuzhang Plains
-0x77733c,襄平包囲戦,Siege of Xiangping
-0x777348,寿春攻囲戦,Siege of Shouchun
+0x777320,街亭の戦い,Jieting
+0x77732c,五丈原の戦い,Wuzhang Plains
+0x77733c,襄平包囲戦,Xiangping
+0x777348,寿春攻囲戦,Shouchun
 0x777354,呉討伐戦,Conquest of Wu
 0x777360,エンディング,Ending
+0x7773bc,%s\KOEI\35th\三國志Ⅵ with パワーアップキット\%s,
 0x7773f0,定陶の戦い,Battle of Dingtao
 0x7773fc,白馬の戦い,Battle of Baima
 0x777408,官渡の戦い,Battle of Guandu
@@ -1973,7 +2039,8 @@
 0x779d14,はぁはぁ、･･･待ってください,"Huff, huff... wait for me"
 0x779d30,ううむ・・・,Hmm...
 0x779d40,ううむ・・・,Hmm...
-0x779d64,%d年%2d月\n%s 中国全土を統一,%d / %2d\n%s unifies China
+0x779d64,"%d年%2d月
+%s 中国全土を統一",%d / %2d\n%s unifies China
 0x779db0,新規武将の作成 (Alt+N),Create a new officer (Alt+N)
 0x779dc8,登録武将の変更 (Alt+E),Edit a registered officer (Alt+E)
 0x779de0,登録武将の削除 (Alt+D),Delete a registered officer (Alt+D)
@@ -1984,8 +2051,11 @@
 0x779e78,登録武将データのセーブに失敗しました,Failed to save the registered officer data
 0x779ea0,新武将登録を中止してもよろしいですか？,Stop registering officers?
 0x779f38,シナリオデータのロードに失敗しました,Failed to load the scenario data
+0x779f6c,%s\KOEI\35th\三國志Ⅵ with パワーアップキット\%s,
+0x779fa0,%s\KOEI\35th\三國志Ⅵ with パワーアップキット,
 0x77a0e8,初期メッセージ,Initial message
-0x77a120,初めてゲームを始める\nまとめ,First game\nSummary
+0x77a120,"初めてゲームを始める
+まとめ",First game\nSummary
 0x77a13c,内政,Domestic
 0x77a144,軍事,Military
 0x77a14c,移動,Move
@@ -1997,41 +2067,45 @@
 0x77a17c,戦闘,Battle
 0x77a414,あなたは，十分戦いました,You have fought well enough.
 0x77a580,武将所属エラー(%d:%s)(%d:%s)(君主),Officer affiliation error(%d:%s)(%d:%s)(ruler)
-0x77a83c,使者,Envoy
+0x77a83c,使者,
 0x77a8d8,人口流出:(%s)->(%s) %d,Population moved:(%s)->(%s) %d
 0x77a8f0,収入 金(%d:%s),Income gold(%d:%s)
+0x77a904,者,
+0x77a908,使,
 0x77a990,説得する,Persuade them
 0x77a99c,金を与える,Give them gold
 0x77a9a8,鎮圧する,Suppress them
 0x77a9b4,%s様、どうなさいますか?,"Lord %s, what will you do?"
-0x77a9cc,金%uを払いますか？\n(所持金:%u),Pay %u gold?\n(Gold on hand: %u)
+0x77a9cc,"金%uを払いますか？
+(所持金:%u)",Pay %u gold?\n(Gold on hand: %u)
 0x77aa74,朔北交易,Northern Trade
 0x77aa80,南海交易,South Sea Trade
 0x77aa8c,シルクロード交易,Silk Road Trade
 0x77aaa0,南中交易,Nanzhong Trade
-0x77aaac,\n%-6s金%-5d%s,\n%-6s Gold %-5d%s
+0x77aaac,"
+%-6s金%-5d%s",\n%-6s Gold %-5d%s
 0x77ab94,埋伏戻り(%s),Infiltrator returns(%s)
 0x77ac10,捕虜登用:%s:%s,Captive recruited:%s:%s
 0x77ac20,捕虜返還:%s:%s,Captive returned:%s:%s
 0x77ac30,捕虜斬首:%s:%s,Captive executed:%s:%s
 0x77ac58,捕虜脱走:%s:%s,Captive escaped:%s:%s
-0x77ac68,華佗,Hua Tuo
-0x77ac70,徽, Hui
-0x77ac74,司馬,Sima
-0x77ac7c,許劭,Xu Shao
-0x77ac84,于吉,Yu Ji
-0x77ac8c,老仙,Old Sage
-0x77ac94,南華,Nanhua
-0x77ac9c,左慈,Zuo Ci
-0x77aca4,管輅,Guan Lu
-0x77acac,上人,Sage
-0x77acb4,紫虚,Zixu
+0x77ac68,華佗,
+0x77ac70,徽,
+0x77ac74,司馬,
+0x77ac7c,許劭,
+0x77ac84,于吉,
+0x77ac8c,老仙,
+0x77ac94,南華,
+0x77ac9c,左慈,
+0x77aca4,管輅,
+0x77acac,上人,
+0x77acb4,紫虚,
 0x77ad80,海賊,Pirates
 0x77ad88,黄巾賊,Yellow Turbans
 0x77ad90,山賊,Bandits
 0x77ad98,虎,Tiger
-0x77adc8,賊,Bandits
-0x77adcc,黄巾,Yellow Turbans
+0x77adc8,賊,
+0x77adcc,黄巾,
 0x77af0c,開発 up(%2d) ,Farming up(%2d) 
 0x77af1c,商業 up(%2d) ,Commerce up(%2d) 
 0x77af2c,治安 up(%2d) ,Order up(%2d) 
@@ -2051,13 +2125,13 @@
 0x77b268,後漢皇帝を擁していません,You do not hold the Han Emperor
 0x77b284,実行できません,Cannot be done
 0x77b294,与えられる将軍位がありません,There is no general rank to give
-0x77b360,ｼｮｰﾄｼﾅﾘｵ%d,Short Scenario %d
-0x77b36c,ｼｮｰﾄｼﾅﾘｵ%s,Short Scenario %s
-0x77b378,ｼｮｰﾄｼﾅﾘｵ%s,Short Scenario %s
-0x77b384,  ｼﾅﾘｵ%d  ,  Scenario %d  
-0x77b390,  ｼﾅﾘｵ%s  ,  Scenario %s  
-0x77b39c,  ｼﾅﾘｵ%s  ,  Scenario %s  
-0x77b3a8,%s　%3d年 %2d月　%-8s　%s人 %02d/%02d/%02d %02d:%02d:%02d,%s  %3d/%2d  %-8s  %s ruler(s) %02d/%02d/%02d %02d:%02d:%02d
+0x77b360,ｼｮｰﾄｼﾅﾘｵ%d,Short %d
+0x77b36c,ｼｮｰﾄｼﾅﾘｵ%s,Short %s
+0x77b378,ｼｮｰﾄｼﾅﾘｵ%s,Short %s
+0x77b384,  ｼﾅﾘｵ%d  ,Scenario %d
+0x77b390,  ｼﾅﾘｵ%s  ,Scenario %s
+0x77b39c,  ｼﾅﾘｵ%s  ,Scenario %s
+0x77b3a8,%s　%3d年 %2d月　%-8s　%s人 %02d/%02d/%02d %02d:%02d:%02d,%s %3d/%2d %.10s %s-player %02d/%02d/%02d %02d:%02d
 0x77b404,このセーブデータは使用できません,This save data cannot be used
 0x77b448,－－－－,----
 0x77b454,罠を仕掛けます,Set traps
@@ -2072,3 +2146,15 @@
 0x778978,,Ye
 0x7789bc,,Qiao
 0x778ad4,,Di
+0x763814,%s門,%s Gate
+0x77ab38,%-5s,%s   
+0x75d8c0,%-9s,%s   
+0x75d8cc,%-9s,%s   
+0x77aa14,%-5s,%s   
+0x77aa20,%-9s,%s   
+0x77aa2c,%-5s,%s   
+0x77ab04,%-5s,%s   
+0x77ab20,%-5s,%s   
+0x77ab2c,%-5s,%s   
+0x77ab58,%-5s,%s   
+0x77ab64,%-5s,%s   

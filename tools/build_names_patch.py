@@ -34,185 +34,41 @@ DICT_GETTERS = {
     'rank':    (0x64A340, 0x401A90), 'item':    (0x4E26C3, 0x4E2677), 'force':   (0x54D1F7, 0x546260),
 }
 RAW_FLAG = 0x80D488     # set by the game while copying/serialising objects -> return the raw name
-DHOOK = r'''
-dhook_{name}:
-    push ecx
-    mov  eax, {isvalid}
-    call eax
-    pop  ecx
-    test eax, eax
-    jz   2f
-    lea  eax, [ecx+8]
-    cmp  dword ptr [{flag}], 0
-    jne  3f
-    jmp  dict_lookup
-2:  mov  eax, dword ptr [{empty}]
-3:  ret
-raw_{name}:
-    push ecx
-    mov  eax, {isvalid}
-    call eax
-    pop  ecx
-    test eax, eax
-    jz   2b
-    lea  eax, [ecx+8]
-    ret
-'''
 # temporary speaker records (0x410A16) store the name in the 5-byte family field: callers that feed it
 # a dict-getter name must get the raw Japanese name (it is translated again when displayed)
 FACE_SETUP = 0x410A16
 INTERNAL_FUNCS = [0x405777, 0x4057B6, 0x4057F5, 0x405886, 0x4058F1, 0x40FDEC, 0x592FB7, 0x5966F6]
 
-ASM = r'''
-.intel_syntax noprefix
-.code32
-.text
-# ---- lookup: in ecx=this ; out eax=table entry or 0 ; preserves ecx
-lookup:
-    push edx
-    mov  eax, dword ptr [{c0}]
-    call try_base
-    test eax, eax
-    jnz  1f
-    mov  eax, dword ptr [{c1}]
-    call try_base
-1:  pop  edx
-    ret
-try_base:
-    test eax, eax
-    jz   9f
-    mov  edx, ecx
-    sub  edx, eax
-    jb   9f
-    cmp  edx, {span}
-    jae  9f
-    push ecx
-    mov  eax, edx
-    xor  edx, edx
-    mov  ecx, {obj}
-    div  ecx
-    pop  ecx
-    test edx, edx
-    jnz  9f
-    imul eax, eax, {entry}
-    add  eax, {table}
-    # guard: only use the entry if the object still holds the scenario's Japanese name
-    push esi
-    push edi
-    lea  esi, [ecx+0x1A]
-    lea  edi, [eax+{jpfam}]
-    call streq5
-    jnz  8f
-    lea  esi, [ecx+0x1F]
-    lea  edi, [eax+{jpgiv}]
-    call streq5
-8:  pop  edi
-    pop  esi
-    jz   7f
-    xor  eax, eax
-7:  ret
-9:  xor  eax, eax
-    ret
-# ---- streq5: compare C strings esi/edi over at most 5 bytes; ZF=1 if equal
-streq5:
-    push ecx
-    push edx
-    mov  ecx, 5
-1:  mov  dl, byte ptr [esi]
-    cmp  dl, byte ptr [edi]
-    jne  2f
-    test dl, dl
-    je   2f
-    inc  esi
-    inc  edi
-    dec  ecx
-    jnz  1b
-    xor  edx, edx
-2:  pop  edx
-    pop  ecx
-    ret
-# ---- dict_lookup: in eax = Japanese string; out eax = English string or unchanged
-dict_lookup:
-    push ebx
-    push esi
-    push edi
-    push edx
-    mov  ebx, {dict}
-1:  mov  esi, dword ptr [ebx]
-    test esi, esi
-    jz   5f
-    mov  edi, eax
-2:  mov  dl, byte ptr [esi]
-    cmp  dl, byte ptr [edi]
-    jne  3f
-    test dl, dl
-    je   4f
-    inc  esi
-    inc  edi
-    jmp  2b
-3:  add  ebx, 8
-    jmp  1b
-4:  mov  eax, dword ptr [ebx+4]
-5:  pop  edx
-    pop  edi
-    pop  esi
-    pop  ebx
-    ret
-'''
-HOOK = r'''
-hook_{name}:
-    push ecx
-    mov  eax, {isvalid}
-    call eax
-    pop  ecx
-    test eax, eax
-    jz   2f
-    call lookup
-    test eax, eax
-    jz   3f
-    cmp  byte ptr [eax+{tf}], 0
-    je   3f
-    add  eax, {tf}
-    ret
-3:  lea  eax, [ecx+{of}]
-    cmp  dword ptr [{flag}], 0
-    jne  5f
-    jmp  dict_lookup
-5:  ret
-2:  mov  eax, dword ptr [{empty}]
-    ret
-orig_{name}:
-    push ecx
-    mov  eax, {isvalid}
-    call eax
-    pop  ecx
-    test eax, eax
-    jz   4f
-    lea  eax, [ecx+{of}]
-    ret
-4:  mov  eax, dword ptr [{empty}]
-    ret
-'''
 
-def assemble(src):
-    td = tempfile.mkdtemp()
-    s, o, b = [os.path.join(td, x) for x in ('a.s', 'a.o', 'a.bin')]
-    open(s, 'w').write(src)
-    subprocess.check_call(['as', '--32', '-o', o, s])
-    subprocess.check_call(['objcopy', '-O', 'binary', '-j', '.text', o, b])
-    syms = subprocess.check_output(['nm', o]).decode().split('\n')
-    sym = {l.split()[2]: int(l.split()[0], 16) for l in syms if len(l.split()) == 3}
-    return open(b, 'rb').read(), sym
+# extra call sites: (address, original bytes, 'call' / 'jmp', routine in asm/names.s, what for)
+SITES = [
+    (0x50E6A2, 'e877e31c00', 'call', 'kingdom_space', 'city panel: "Wei Emperor"'),
+    (0x51100C, 'e80dba1c00', 'call', 'kingdom_space', "other rulers' city panel"),
+    (0x54633E, '83c008eb08', 'call', 'kingdom_thunk', 'kingdom name getter 0x546316'),
+    (0x59326C, 'e89a24e7ff', 'call', 'edit_family', 'Officer Editor: full-length names'),
+    (0x59328D, 'e89d24e7ff', 'call', 'edit_given', ''),
+    (0x5932AE, 'e8a024e7ff', 'call', 'edit_courtesy', ''),
+    (0x593D69, 'e8871ae7ff', 'call', 'set_family_short', 'Officer Editor: store names'),
+    (0x593D8A, 'e8f71ae7ff', 'call', 'set_given_short', ''),
+    (0x593DAB, 'e8411be7ff', 'call', 'set_courtesy_short', ''),
+    (0x593DCC, 'e8af1be7ff', 'call', 'store_reading', ''),
+    (0x595D48, 'e80ea21400', 'call', 'set_name_text', 'Create Officer: "family given"'),
+    (0x595F37, 'c745e80000', 'jmp', 'check_new_name', 'Create Officer: name check'),
+    (0x596721, 'e8e5efe6ff', 'call', 'edit_family', 'Create Officer: full-length names'),
+    (0x59674A, 'e8e0efe6ff', 'call', 'edit_given', ''),
+    (0x596773, 'e8dbefe6ff', 'call', 'edit_courtesy', ''),
+]
+# plain byte changes that belong to the long names: (address, old, new)
+NAME_BYTES = [
+    (0x59372B, '6a04', '6a0c'), (0x59373B, '6a04', '6a0c'), (0x59374B, '6a04', '6a0c'),   # name boxes accept 12 letters
+    (0x595E3C, '0f8ea9000000', 'e9aa00000090'),                                              # no kana check on the Reading
+]
 
 def build_code():
-    src = ASM.format(c0=hex(CONTAINERS[0]), c1=hex(CONTAINERS[1]), span=hex(NSLOTS * OBJ_SIZE),
-                     obj=hex(OBJ_SIZE), entry=ENTRY, table=hex(SEC_VA + TABLE_OFF),
-                     jpfam=F_JPFAM, jpgiv=F_JPGIV, dict=hex(SEC_VA + DICT_OFF))
-    for name, (_, iv) in DICT_GETTERS.items():
-        src += DHOOK.format(name=name, isvalid=hex(iv), flag=hex(RAW_FLAG), empty=hex(EMPTY_PTR))
-    for name, (_, of, tf) in GETTERS.items():
-        src += HOOK.format(name=name, isvalid=hex(ISVALID), tf=tf, of=hex(of), empty=hex(EMPTY_PTR), flag=hex(RAW_FLAG))
-    return assemble(src)
+    import asmtool
+    code, sym = asmtool.assemble('names.s', SEC_VA)
+    assert sym['NAME_TABLE'] == SEC_VA + TABLE_OFF and sym['DICT'] == SEC_VA + DICT_OFF
+    return code, sym
 
 def pe(d):
     p = struct.unpack_from('<I', d, 0x3C)[0]; opt = p + 24
@@ -308,7 +164,7 @@ def main(src, dst, names_csv, dict_csv=None):
     assert DICT_OFF + len(dic) <= SEC_SIZE
     body[DICT_OFF:DICT_OFF + len(dic)] = dic
     d += body
-    va = lambda s: SEC_VA + CODE_OFF + sym[s]
+    va = lambda s: sym[s]
     # 4. reroute internal callers to the original-field getters (before hooking!)
     tmp = dst + '.tmp'; open(tmp, 'wb').write(d)
     by_addr = {a: n for n, (a, _, _) in GETTERS.items()}
@@ -323,7 +179,7 @@ def main(src, dst, names_csv, dict_csv=None):
     # 4b. dict-getter calls whose result goes straight into a temporary speaker record -> raw name
     face = 0
     by_dict = {a: n for n, (a, _) in DICT_GETTERS.items()}
-    lines = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'out', 'text.asm')).read().split('\n')
+    lines = subprocess.check_output(['objdump', '-d', '-M', 'intel', '--no-show-raw-insn', src]).decode().split('\n')
     for i, l in enumerate(lines):
         m = re.match(r'\s*([0-9a-f]+):\s+call\s+0x([0-9a-f]+)$', l)
         if m and int(m.group(2), 16) in by_dict:
@@ -342,6 +198,14 @@ def main(src, dst, names_csv, dict_csv=None):
         fo = addr - IMAGE_BASE
         assert d[fo] == 0x55, hex(addr)
         d[fo:fo + 5] = b'\xE9' + rel32(addr, va('dhook_' + name))
+    # 6. other call sites
+    orig = open(src, 'rb').read()              # (step 4 may already have redirected some of them)
+    for site, old, op, name, _ in SITES:
+        fo = site - IMAGE_BASE; assert orig[fo:fo + 5].hex() == old, hex(site)
+        d[fo:fo + 5] = {'call': b'\xE8', 'jmp': b'\xE9'}[op] + rel32(site, va(name))
+    for site, old, new in NAME_BYTES:
+        old, new = bytes.fromhex(old), bytes.fromhex(new); fo = site - IMAGE_BASE
+        assert d[fo:fo + len(old)] == old, hex(site); d[fo:fo + len(new)] = new
     open(dst, 'wb').write(d)
     print(f'patched: {len(GETTERS)} getters hooked, {rerouted} internal call sites rerouted, '
           f'{len(load_names(names_csv))} names, {len(DICT_GETTERS)} other name getters, {ndict} dictionary entries, code {len(code)} bytes')

@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import s6img
-UP = '/mnt/user-data/uploads/San6WPK/'
+UP = s6img.GAME
 FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'fonts')
 ROUNDS = {8: 'I', 9: 'II', 10: 'III', 11: 'IV', 12: 'V'}
 TACTICS = {13: 'Roar', 14: 'Capture', 15: 'Lure', 16: 'Switch', 17: 'Persuade', 18: 'Bluff', 19: 'Deathblow',

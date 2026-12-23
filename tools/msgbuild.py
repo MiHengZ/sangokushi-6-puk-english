@@ -1,6 +1,6 @@
 """Build a translated message file from message.s6 + tr/msg_*.tsv.
 
-usage: msgbuild.py SRC_message.s6 OUT_file [tsv ...]
+usage: msgbuild.py SRC_message.s6 OUT_file tr/msg_b12.tsv tr/msg_b61.tsv tr/msg/*.tsv
 Translations use msgtool.render tags. Plain spaces in English text are turned
 into line breaks (0A 01 22) so that no line is wider than the block's width.
 """
@@ -19,19 +19,7 @@ ENCYC_FONT = GdiFont(os.path.join(ROOT, 'fonts', 'tahoma.ttf'), 9.75)
 ENCYC_BLOCKS = (61, 62)
 
 # usable line width in pixels per block (Japanese max line = chars * 12 px)
-WIDTH = {12: 300, 61: 300, 62: 300, 7: 9999, 8: 9999, 9: 9999, 10: 9999, 11: 9999}   # 7-11: one-line chronology rows, never wrap      # explicit overrides; other blocks: measured from the Japanese text
-WIDTH_RANGES = [(52, 41, 105, 240), (58, 1, 100, 9999), (40, 1, 37, 255)]   # (block, first, last, px): ending narration lines
-
-def jp_width(blk):
-    """95th-percentile Japanese line length of a block, in px (12 px per character)"""
-    L = []
-    for _, t in msgtool.entry_list(blk):
-        r = msgtool.render(blk['entries'][t])
-        for line in re.split(r'\n|\{NL\}|\{0A\}|\{n\}|\{05 05 0[45][^}]*\}', r):
-            n = len(re.sub(r'\{G:[^}]*\}', 'X', re.sub(r'\{(?!G:)[^}]*\}', '', line)))
-            if n: L.append(n)
-    L.sort()
-    return 12 * L[int(len(L) * 0.95)] if L else DEFAULT_WIDTH
+WIDTH = {7: 9999, 8: 9999, 9: 9999, 10: 9999, 11: 9999, 12: 300, 13: 168, 14: 180, 15: 192, 16: 180, 18: 192, 19: 192, 20: 180, 21: 168, 22: 180, 23: 192, 24: 192, 25: 192, 29: 192, 32: 192, 40: 180, 41: 180, 42: 180, 45: 180, 46: 9999, 48: 192, 50: 168, 51: 180, 54: 192, 56: 180, 61: 300, 62: 300}   # px per block; 9999 = never wrapped; other blocks 200
 
 def normalize(en):
     """make the run structure valid: text after a control tag needs {T}; leading {NT} as needed"""
@@ -50,7 +38,6 @@ def normalize(en):
         s = '{NT}' + s
     if s.startswith('{T}'): s = s[3:]
     return s
-DEFAULT_WIDTH = 300
 VAR_W = 70          # estimated width of a {02 ..} variable (names)
 PCT_W = 24          # %d
 
@@ -94,39 +81,50 @@ def ctrl_bytes(s):
     from collections import Counter
     return Counter(b for t in ctrl_tags(s) for b in t[1:-1].split())
 
+def load(tsvs):
+    """rows: MSG-bbb-nnn (block, entry number from 1) <tab> text <tab> width. Width: empty = the block's default, a number = px,
+    'fixed' = the line breaks in the text are final. \\n is a line break, {..} are msgtool control tags."""
+    out = {}
+    for fn in tsvs:
+        for l in open(fn, encoding='utf-8'):
+            p = l.rstrip('\n').split('\t')
+            if len(p) < 2 or not p[0].startswith('MSG-'): continue
+            _, b, e = p[0].split('-'); e = int(e)
+            assert e not in out.setdefault(int(b), {}), 'duplicate ' + p[0]
+            out[int(b)][e] = (p[0], tsvload.unesc(p[1]), p[2] if len(p) > 2 else '')
+    return out
+
+def layout(bi, en, width, blockdefault):
+    """final text of an entry (normalised and wrapped)"""
+    global FONT
+    FONT = ENCYC_FONT if bi in ENCYC_BLOCKS else TEXT_FONT
+    if width == 'fixed': return en, en.count('\n') + 1, max(line_widths(en))
+    en = normalize(en); w = int(width) if width else blockdefault
+    if bi in ENCYC_BLOCKS:      # encyclopedias: name line stays as is, description wrapped
+        head, _, body = en.partition('\n')
+        body, lines, widest = wrap(body, w)
+        return head + '\n' + body, lines, widest
+    return wrap(en, w)
+
 def build(src, dst, tsvs, report=None):
     dic, blocks = ls11.unpack(src)
-    tr = tsvload.load(*tsvs)
-    tr = {k: v for k, v in tr.items() if k.startswith('MSG-')}
-    byblock = {}
-    for k, v in tr.items():
-        _, b, e = k.split('-'); byblock.setdefault(int(b), {})[int(e)] = (k, v)
-    rep = []; warn = []; widths = {}
+    byblock = load(tsvs)
+    rep = []; warn = []
     for bi, items in sorted(byblock.items()):
         blk = msgtool.parse_block(blocks[bi])
         keyoff = dict(msgtool.entry_list(blk))
         new = {}
-        for key, (mid, en) in items.items():
+        for key, (mid, en, width) in items.items():
             t = keyoff[key]
             jp = msgtool.render(blk['entries'][t])
-            en = normalize(msgexport.expand(en, jp))
+            en = msgexport.expand(en, jp)
             sj, se = structure(jp), structure(en)
             if sj[:2] != se[:2]:
                 raise ValueError('%s: branch structure differs %s vs %s\n EN %s' % (mid, sj[:2], se[:2], en))
             if re.findall(r'%[a-z]', jp) != re.findall(r'%[a-z]', en):
                 raise ValueError('%s: printf args differ %s vs %s' % (mid, re.findall(r'%[a-z]', jp), re.findall(r'%[a-z]', en)))
             if set(sj[2]) - set(se[2]): warn.append('%s: variables dropped %s' % (mid, sorted(set(sj[2]) - set(se[2]))))
-            width = WIDTH.get(bi) or min(200, widths.setdefault(bi, jp_width(blk)))
-            for rb, r0, r1, rw in WIDTH_RANGES:
-                if rb == bi and r0 <= key <= r1: width = rw
-            global FONT
-            FONT = ENCYC_FONT if bi in ENCYC_BLOCKS else TEXT_FONT
-            if bi in ENCYC_BLOCKS:      # encyclopedias: name line stays as is, description wrapped
-                head, _, body = en.partition('\n')
-                body, lines, widest = wrap(body, width)
-                en2 = head + '\n' + body
-            else:
-                en2, lines, widest = wrap(en, width)
+            en2, lines, widest = layout(bi, en, width, WIDTH.get(bi, 200))
             try:
                 raw = en2.encode('cp932')
             except UnicodeEncodeError as ex:

@@ -1,0 +1,137 @@
+# block 47
+MSG-047-001	That is not the right button.{05 05 05}
+MSG-047-002	That is not the right marker.{05 05 05}
+MSG-047-003	That is not the right unit.{05 05 05}
+MSG-047-004	This tutorial explains the commands that are most important and most often used in playing the game.{05 05 05}
+MSG-047-005	This is the state of Lord Liu Bei's realm at the start of Scenario 2.{05 05 05}
+MSG-047-006	At first you may wonder what to do,{05 05 05}
+MSG-047-007	but the commands you need as a minimum to play the game are not that many.{05 05 05}
+MSG-047-008	First, the most important is the "Domestic" command.{05 05 05}
+MSG-047-009	With "Domestic" commands, you can increase a city's income of gold and food.{05 05 05}
+MSG-047-010	In this game, a shortage of gold or food often limits what commands you can carry out.{05 05 05}
+MSG-047-011	In that case, the "Trade" command under "Special" is also useful.{05 05 05}
+MSG-047-012	By trading with merchants while watching the market rates, you can increase your gold and food.{05 05 05}
+MSG-047-013	"Personnel" is another basic command.{05 05 05}
+MSG-047-014	Without enough talented officers, you cannot carry out commands effectively.{05 05 05}
+MSG-047-015	When you have few officers, use "Personnel" commands to recruit talent.{05 05 05}
+MSG-047-016	These three are roughly the commands you need early in the game.{05 05 05}
+MSG-047-017	For more detailed explanations, choose the matching command on the Tutorial Topics screen.{05 05 05}
+MSG-047-018	Also, while you are viewing the tutorial, this window may close, leaving only my face.{05 05 05}
+MSG-047-019	This happens when you are actually entering commands. If you want to see what I said again,{05 05 05}
+MSG-047-020	move the mouse cursor over my face and left-click.{05 05 05}
+MSG-047-021	You can review what you should do.{05 05 05}
+MSG-047-022	A summary is shown at the end, so if you are short of time, you can read just that.{05 05 05}
+MSG-047-023	This concludes the explanation.{05 05 05}
+MSG-047-024	This is the state of Lord Liu Bei's realm at the start of Scenario 2.{05 05 05}
+MSG-047-025	The problem is that both gold and food are low.{05 05 05}
+MSG-047-026	At times like this, it is good to carry out "Domestic" commands.{05 05 05}
+MSG-047-027	There are three kinds of domestic work: "Farming," "Commerce" and "Order."{05 05 05}
+MSG-047-028	"Farming" increases food, and "Commerce" increases gold. The higher the value, the greater the income.{05 05 05}
+MSG-047-029	The higher "Order" is, the better the residents feel.{05 05 05}
+MSG-047-030	Now let's actually enter a command.{05 05 05}
+MSG-047-031	Left-click the pink square marker labeled "Domestic."{05 05 05}
+MSG-047-032	The Domestic window has opened. If you own several cities, you can enter commands for them all at once.{05 05 05}
+MSG-047-033	Left-click the button labeled "City."{05 05 05}
+MSG-047-034	By left-clicking your own square markers on the regional map, you can give orders to each city.{05 05 05}
+MSG-047-035	You cannot give orders to cities whose markers appear pressed in.{05 05 05}
+MSG-047-036	Lord Liu Bei has only one city, so left-click the green Pingyuan.{05 05 05}
+MSG-047-037	Food income comes in the 7th month and gold in the 1st month, so it is best to work on Farming from the 1st to the 6th month.{05 05 05}
+MSG-047-038	Now let's actually enter it. First, choose the officer in charge.{05 05 05}
+MSG-047-039	Click the "Select Officer" button for "Farming."{05 05 05}
+MSG-047-040	The "Select Officer" window has appeared. Let's choose Liu Bei here.{05 05 05}
+MSG-047-041	Left-click to check his box, confirm it is selected, then left-click the "OK" button.{05 05 05}
+MSG-047-042	Lord Liu Bei's name now appears as Farming Officer.{05 05 05}
+MSG-047-043	You are finished entering, so left-click the "OK" button.{05 05 05}
+MSG-047-044	Now let's see how the "Farming" value changes.{05 05 05}
+MSG-047-045	This is the info screen a few months after carrying out the "Farming" command. The "Farming" value has risen.{05 05 05}
+MSG-047-046	When the Farming value rises, food income increases.{05 05 05}
+MSG-047-047	Working on your cities' domestic affairs like this is the basic early strategy.{05 05 05}
+MSG-047-048	When you start a game, remember: "Domestic" first.{05 05 05}
+MSG-047-049	Here let's learn about the "Military" commands.{05 05 05}
+MSG-047-050	Look at "Infantry" on the main info screen.{05 05 05}
+MSG-047-051	It seems you have too few troops to invade another state.{05 05 05}
+MSG-047-052	If you attack another city like this, you will not have enough soldiers left to defend your own, and you will soon be attacked.{05 05 05}
+MSG-047-053	What should you do to increase your soldiers?{05 05 05}
+MSG-047-054	At such times, use the "Draft" command.{05 05 05}
+MSG-047-055	Now let's actually enter it.{05 05 05}
+MSG-047-056	Left-click the red square marker labeled "Military."{05 05 05}
+MSG-047-057	A bar listing five commands has appeared.{05 05 05}
+MSG-047-058	Next, left-click the marker labeled "Draft."{05 05 05}
+MSG-047-059	The "Draft" window has opened.{05 05 05}
+MSG-047-060	If you own several cities, you can choose which city to draft in by left-clicking the "City" button,{05 05 05}
+MSG-047-061	but Lord Liu Bei has only one city yet, so only Pingyuan can be chosen.{05 05 05}
+MSG-047-062	So first, choose the officer who will draft. Let's actually enter it.{05 05 05}
+MSG-047-063	Left-click the "Officer" button.{05 05 05}
+MSG-047-064	The number of soldiers you can draft is up to the leadership of the officer carrying out the command. Let's choose Zhang Fei here.{05 05 05}
+MSG-047-065	Select Zhang Fei and left-click.{05 05 05}
+MSG-047-066	Next, choose the troop type. The types you can draft differ by city.{05 05 05}
+MSG-047-067	You can choose the type by left-clicking the ▽ button to the right of "Type," but in Pingyuan only infantry can be chosen.{05 05 05}
+MSG-047-068	So next, decide how many soldiers to draft.{05 05 05}
+MSG-047-069	The number below "Type" shows how many will be drafted.{05 05 05}
+MSG-047-070	Set the number of soldiers to draft by moving the slider on the right with the mouse.{05 05 05}
+MSG-047-071	Move the slider to the position you want with the mouse cursor, then left-click the "OK" button.{05 05 05}
+MSG-047-072	Look at the Infantry value in the info window. Infantry and Total have increased.{05 05 05}
+MSG-047-073	Once the "Draft" is done, it is finally time to make war on another state. That is the "Sortie" command.{05 05 05}
+MSG-047-074	Now let's actually enter it.{05 05 05}
+MSG-047-075	Left-click the red square marker labeled "Military."{05 05 05}
+MSG-047-076	A bar listing five commands has appeared.{05 05 05}
+MSG-047-077	Next, left-click the marker labeled "Sortie."{05 05 05}
+MSG-047-078	The "Sortie" window has opened. First, choose the city to attack.{05 05 05}
+MSG-047-079	Left-click the "Target City" button.{05 05 05}
+MSG-047-080	Only cities adjacent to the one you sortie from can be targeted. Cities whose boxes appear pressed in cannot be chosen.{05 05 05}
+MSG-047-081	Let's choose Beihai here.{05 05 05}
+MSG-047-082	Left-click the gray button (Beihai) on the regional map, or the name Beihai below it.{05 05 05}
+MSG-047-083	Next, choose the officers to send.{05 05 05}
+MSG-047-084	Left-click the "Officers" button under "Organize Corps."{05 05 05}
+MSG-047-085	Officers who fight in a "Battle" should have high leadership, so let's give the job to Guan Yu.{05 05 05}
+MSG-047-086	Left-click to check Guan Yu's box, confirm it is selected, then left-click the "OK" button.{05 05 05}
+MSG-047-087	Next, choose the staff officer.{05 05 05}
+MSG-047-088	A staff officer should have high intelligence, so let's give the job to Jian Yong here.{05 05 05}
+MSG-047-089	Left-click to check Jian Yong's box, confirm it is selected, then left-click the "OK" button.{05 05 05}
+MSG-047-090	Next, choose the troop type.{05 05 05}
+MSG-047-091	You can choose by left-clicking the ▽ button to the right of "Type," but Pingyuan has only infantry, so it is set to infantry automatically.{05 05 05}
+MSG-047-092	So next, decide how many soldiers to send.{05 05 05}
+MSG-047-093	The number below "Troops" shows how many will be sent.{05 05 05}
+MSG-047-094	Set the number of soldiers to send by moving the slider on the right with the mouse.{05 05 05}
+MSG-047-095	Finally, decide the food to carry. The same amount of food as soldiers is entered automatically.{05 05 05}
+MSG-047-096	Basically, you need not change this value.{05 05 05}
+MSG-047-097	The number below "Food carried" shows how much food will be carried.{05 05 05}
+MSG-047-098	Move the sliders to the right of Troops and Food to the positions you want, then left-click the "OK" button.{05 05 05}
+MSG-047-099	That is all about sorties. For actual combat, see "Battle."{05 05 05}
+MSG-047-100	Finally, a brief explanation of "Reinforce," "Plunder" and "Traps."{05 05 05}
+MSG-047-101	"Reinforce" can only be used once a corps has been organized with the Sortie command.{05 05 05}
+MSG-047-102	It is used to strengthen your forces at a city where a battle is about to be fought.{05 05 05}
+MSG-047-103	"Plunder" takes gold and food from a city's people when you are short of them.{05 05 05}
+MSG-047-104	It lowers Farming, Order and so on, so it is best avoided unless you are desperate.{05 05 05}
+MSG-047-105	"Traps" sets traps in a city in advance, to prepare for an enemy attack.{05 05 05}
+MSG-047-106	Each kind of trap can only be set in certain places. Its effect covers the place where it is set and the 8 squares around it.{05 05 05}
+MSG-047-107	If you have gold to spare, it is good to set traps diligently.{05 05 05}
+MSG-047-108	"Military" commands are essential for unifying China. Use them well and aim for victory.{05 05 05}
+MSG-047-109	Here let's learn about the "Move" commands.{05 05 05}
+MSG-047-110	"Move" can only be used if you control two or more cities.{05 05 05}
+MSG-047-111	In this example, Lord Liu Bei owns Xiapi and Xiaopei.{05 05 05}
+MSG-047-112	If a city has few soldiers, the enemy may attack it.{05 05 05}
+MSG-047-113	At such times, if you control another city, you can move soldiers from there to strengthen its defense.{05 05 05}
+MSG-047-114	The "Move" command is used to send soldiers and officers from cities with many to cities with few,{05 05 05}
+MSG-047-115	or from safe cities in the rear to cities on the front line bordering the enemy.{05 05 05}
+MSG-047-116	Now let's actually move from Xiapi to Xiaopei.{05 05 05}
+MSG-047-117	Left-click the green square marker labeled "Move."{05 05 05}
+MSG-047-118	A bar listing two commands has appeared.{05 05 05}
+MSG-047-119	Next, left-click the marker labeled "Troops."{05 05 05}
+MSG-047-120	The "Troops" window has opened. First, choose the destination city.{05 05 05}
+MSG-047-121	Left-click the "Destination" button.{05 05 05}
+MSG-047-122	Only cities connected to the origin by supply lines can be targeted. Cities whose boxes appear pressed in cannot be chosen.{05 05 05}
+MSG-047-123	Let's choose Xiaopei here.{05 05 05}
+MSG-047-124	Left-click the green button (Xiaopei) on the regional map, or the name Xiaopei below it.{05 05 05}
+MSG-047-125	Soldiers cannot move on their own. So next, choose the officers to move.{05 05 05}
+MSG-047-126	Left-click the "Officers" button under "Officers Moving."{05 05 05}
+MSG-047-127	Let's give the job to Zhang Fei here.{05 05 05}
+MSG-047-128	Left-click to check Zhang Fei's box, confirm it is selected, then left-click the "OK" button.{05 05 05}
+MSG-047-129	Next, decide how many soldiers to move.{05 05 05}
+MSG-047-130	The number to the right of the infantry "Remaining" count shows how many will be moved.{05 05 05}
+MSG-047-131	Set the number of soldiers to move by moving the slider on the right with the mouse.{05 05 05}
+MSG-047-132	When moving soldiers, be careful to leave some soldiers in the city they are leaving.{05 05 05}
+MSG-047-133	Move the slider to the right of Troops to the position you want, then left-click the "OK" button.{05 05 05}
+MSG-047-134	The officers have been moved.{05 05 05}
+MSG-047-135	When you own several cities like this, make good use of the "Move" command{05 05 05}
+MSG-047-136	and run your cities efficiently, so that no city has too many or too few officers and soldiers.{05 05 05}

@@ -100,7 +100,7 @@ MSG-026-098	...It cannot be helped. I leave it to you.{05 05 05}
 MSG-026-099	And so, in the 9th month of the 6th year of Zhongping (189), Dong Zhuo enthroned the Prince of Chenliu as Emperor of Han (Emperor Xian).{05 05 05}
 MSG-026-100	Having spoken out against deposing the Emperor, I am no longer safe in Luoyang.{05 05 05}
 MSG-026-101	I shall flee somewhere until things calm down.{05 05 05}
-MSG-026-102	Fearing Dong Zhuo, Yuan Shao fled to {02 0B 65}. Yuan Shao is now an independent ruler.{05 05 05}
+MSG-026-102	Fearing Dong Zhuo, Yuan Shao fled to\n{02 0B 65}{T}. Yuan Shao is now an independent ruler.{05 05 05}
 MSG-026-103	One day, Cao Cao was late for court and was rebuked by Dong Zhuo.{05 05 05}
 MSG-026-104	Mengde, aren't you late for court? It is nearly noon.{05 05 05}
 MSG-026-105	Forgive me, my lord. My horse is old and slow, and I was delayed.{05 05 05}
@@ -120,11 +120,11 @@ MSG-026-118	Hmm, he did act strangely. Fengxian, bring Mengde here.{05 05 05}
 MSG-026-119	They say he rode straight out of the city gate.{05 05 05}
 MSG-026-120	What! He fled?! Capture Cao Cao at once!{05 05 05}
 MSG-026-121	Having failed to assassinate Dong Zhuo, Cao Cao kept his wits about him and escaped.{05 05 05}
-MSG-026-122	Having failed to assassinate Dong Zhuo, Cao Cao managed after many hardships to flee to {02 0B 65}, where his father lived.{05 05 05}
-MSG-026-123	Cao Cao raised funds from the wealthy men around {02 0B 65} and at once raised his banner to overthrow Dong Zhuo.{05 05 05}
+MSG-026-122	Having failed to assassinate Dong Zhuo, Cao Cao managed after many hardships to flee to {02 0B 65}{T}, where his father lived.{05 05 05}
+MSG-026-123	Cao Cao raised funds from the wealthy men around {02 0B 65}{T} and at once raised his banner to overthrow Dong Zhuo.{05 05 05}
 MSG-026-124	Raise the banner of loyalty and gather volunteers! We will overthrow Dong Zhuo and save the house of Han.{05 05 05}
 MSG-026-125	Loyalty alone will not draw men. You should speak more of your concern for the realm.{05 05 05}
-MSG-026-126	I am {02 01 65}. I heard that Lord Cao Cao was raising troops against Dong Zhuo, and came at once.{05 05 05}
+MSG-026-126	I am {02 01 65}{T}. I heard that Lord Cao Cao was raising troops against Dong Zhuo, and came at once.{05 05 05}
 MSG-026-127	Mengde, if you are rising up, we will spare no effort to help you.{05 05 05}
 MSG-026-128	Let us overthrow the traitor Dong Zhuo and make the name of the Cao clan ring throughout the realm.{05 05 05}
 MSG-026-129	I gladly offer you my right arm. We will be busy from now on.{05 05 05}
@@ -136,7 +136,7 @@ MSG-026-134	My lord, a call to arms has arrived from Lord Cao Cao.{05 05 05}
 MSG-026-135	A call to arms?! ...Someone read it out.{05 05 05}
 MSG-026-136	"I, Cao Cao, by the Emperor's secret edict, will strike down the traitor Dong Zhuo, enemy of the house of Han.{05 05 05}
 MSG-026-137	Lords of the land, will you not join me in defeating the traitor Dong Zhuo and laying the foundation for Han's restoration?"{05 05 05}
-MSG-026-138	...So it reads.{NL}{05 05 05}
+MSG-026-138	...So it reads.{0A 05 05 05}
 MSG-026-139	Hmm... What do you think?{05 05 05}
 MSG-026-140	Heaven has given us our moment. We too should rise up and fight for the house of Han.{05 05 05}
 MSG-026-141	Dong Zhuo's wickedness deserves destruction. I believe we should join forces with Cao Cao.{05 05 05}
@@ -145,10 +145,10 @@ MSG-026-143	Even if the edict is false, this uprising is just. It is a small mat
 MSG-026-144	True enough. Very well, we will rise up too.{05 05 05}
 MSG-026-145	If we defeat Dong Zhuo, our names will go down in history as loyal subjects who restored Han.{05 05 05}
 MSG-026-146	Very well, my mind is made up. I will defeat Dong Zhuo together with Cao Cao!{05 05 05}
-MSG-026-147	Lord {02 02 65}, a call to arms has come from Lord Cao Cao.{05 05 05}
+MSG-026-147	Lord {02 02 65}{T}, a call to arms has come from Lord Cao Cao.{05 05 05}
 MSG-026-148	The call read as follows... "I, Cao Cao, by the Emperor's secret edict, will strike down the traitor Dong Zhuo.{05 05 05}
-MSG-026-149	Lord {02 01 65}, will you not join me in defeating the traitor Dong Zhuo and laying the foundation for Han's restoration?"{05 05 05}
-MSG-026-150	Lord {02 01 65}, will you answer Cao Cao's call and join the alliance against Dong Zhuo?{05 05 05}
+MSG-026-149	Lord {02 01 65}{T}, will you not join me in defeating the traitor Dong Zhuo and laying the foundation for Han's restoration?"{05 05 05}
+MSG-026-150	Lord {02 01 65}{T}, will you answer Cao Cao's call and join the alliance against Dong Zhuo?{05 05 05}
 MSG-026-151	The lords who answered Cao Cao's call formed an alliance to defeat Dong Zhuo and swore to help one another.{05 05 05}
 MSG-026-152	Here we form an alliance against Dong Zhuo. Let us join our strength and face this crisis of the realm together!{05 05 05}
 MSG-026-153	Now, an alliance needs a leader. I would like to propose Lord Yuan Shao. What say you?{05 05 05}
@@ -176,7 +176,7 @@ MSG-026-174	"Han in the east, Han in the west. If the deer flees to Chang'an, th
 MSG-026-175	This song is popular in the streets now. It proves that moving to Chang'an is Heaven's will... Make your decision!{05 05 05}
 MSG-026-176	Will you follow Li Ru's advice and move the capital to Chang'an?{05 05 05}
 MSG-026-177	Yes, Li Ru is right. We move the capital to Chang'an. Begin preparations at once.{05 05 05}
-MSG-026-178	..........{NL}{05 05 05}
+MSG-026-178	..........{0A 05 05 05}
 MSG-026-179	By Dong Zhuo's order, the capital was moved. The people of Luoyang wept as they left for Chang'an.{05 05 05}
 MSG-026-180	Oh, why must we suffer like this...{05 05 05}
 MSG-026-181	I never thought I would have to move all the way to Chang'an at my age...{05 05 05}
@@ -201,7 +201,7 @@ MSG-026-199	It is my good fortune to serve you, my lord.{05 05 05}
 MSG-026-200	Wahaha, Wang Yun, you flatter me too much.{05 05 05}
 MSG-026-201	It is no flattery. I mean every word.{05 05 05}
 MSG-026-202	Well, well. If Heaven's mandate should come to me, I shall reward you richly.{05 05 05}
-MSG-026-203	You are too kind...{NL}{05 05 05}
+MSG-026-203	You are too kind...{0A 05 05 05}
 MSG-026-204	As a token of my thanks, let me show you something entertaining.{05 05 05}
 MSG-026-205	My lord, how did you like my daughter's dance?{05 05 05}
 MSG-026-206	W-well! I did not know you had a daughter, Lord Wang Yun. That is news to me.{05 05 05}
@@ -219,13 +219,13 @@ MSG-026-217	Do you know where my Diaochan went?{05 05 05}
 MSG-026-218	Yes, my lord. She is at Fengyi Pavilion, looking at the flowers.{05 05 05}
 MSG-026-219	Oh, I see. Fengyi Pavilion, is it?{05 05 05}
 MSG-026-220	If I cannot have you as my wife in this life...{05 05 05}
-MSG-026-221	..........{NL}{05 05 05}
+MSG-026-221	..........{0A 05 05 05}
 MSG-026-222	Am I not a hero too? Wait for me. I will surely...{05 05 05}
 MSG-026-223	Lu Bu! What are you doing?!{05 05 05}
 MSG-026-224	M-my lord! How long have you been there?{05 05 05}
 MSG-026-225	Never mind that! How dare you try to seduce my Diaochan!{05 05 05}
 MSG-026-226	Get out! I said get out!{05 05 05}
-MSG-026-227	...Y-yes, my lord.{NL}{05 05 05}
+MSG-026-227	...Y-yes, my lord.{0A 05 05 05}
 MSG-026-228	Diaochan, you too. Why were you talking with Lu Bu?{05 05 05}
 MSG-026-229	Well... I was looking at the flowers at Fengyi Pavilion when that man suddenly appeared.{05 05 05}
 MSG-026-230	I was startled and wanted to run, but my legs were shaking and I could not move.{05 05 05}
@@ -288,11 +288,11 @@ MSG-026-286	Inside, the ministers stood in rows, a lively scene fit for an abdic
 MSG-026-287	What! Why are there soldiers in the palace?! Explain yourself, Wang Yun!{05 05 05}
 MSG-026-288	You need an explanation...? Traitor and enemy of the house of Han!{05 05 05}
 MSG-026-289	Wang Yun, you tricked me! Lu Bu! Where is Fengxian?!{05 05 05}
-MSG-026-290	..........{NL}{05 05 05}
+MSG-026-290	..........{0A 05 05 05}
 MSG-026-291	Ah, Lu Bu! Cut these men down!{05 05 05}
 MSG-026-292	By imperial decree! Traitor Dong Zhuo, prepare to die!{05 05 05}
 MSG-026-293	What! Lu Bu, you too...{05 05 05}
-MSG-026-294	Guh... Gahh...{NL}{05 05 05}
+MSG-026-294	Guh... Gahh...{0A 05 05 05}
 MSG-026-295	I have slain the traitor Dong Zhuo!{05 05 05}
 MSG-026-296	On the 22nd day of the 4th month of the 3rd year of Chuping (192), Dong Zhuo was assassinated in the palace by Wang Yun and Lu Bu.{05 05 05}
 MSG-026-297	Dong Zhuo's son-in-law Li Ru was judged as guilty as Dong Zhuo, arrested and sentenced to death.{05 05 05}
@@ -300,13 +300,13 @@ MSG-026-298	So it has come to this after all...{05 05 05}
 MSG-026-299	All of Dong Zhuo's blood relatives were executed as equally guilty.{05 05 05}
 MSG-026-300	Alas, my brother's dream of supremacy was so close to fulfillment.{05 05 05}
 MSG-026-301	Ah, it cannot be helped. This too must be fate...{05 05 05}
-MSG-026-302	His officers, {02 01 65} and others, fled west.{05 05 05}
+MSG-026-302	His officers, {02 01 65}{T} and others, fled west.{05 05 05}
 MSG-026-303	There is nothing for it now. We must flee west and plan our return.{05 05 05}
 MSG-026-304	Diaochan, the beauty who toppled a state, was taken in by Lu Bu.{05 05 05}
 MSG-026-305	Diaochan! At last I have slain Dong Zhuo!{05 05 05}
 MSG-026-306	Oh... Is it true?{05 05 05}
 MSG-026-307	It is true, it is true! Now you are mine. I will never let you go.{05 05 05}
-MSG-026-308	..........{NL}{05 05 05}
+MSG-026-308	..........{0A 05 05 05}
 MSG-026-309	Diaochan, why do you weep? You need not weep, you need not weep...{05 05 05}
 MSG-026-310	Lu Bu has taken over Dong Zhuo's force.{05 05 05}
 MSG-026-311	After Dong Zhuo's death, his officers led by Li Jue fled west, but sent envoys to the court begging for a pardon.{05 05 05}
@@ -322,8 +322,8 @@ MSG-026-320	If we will be caught anyway, let us raise an army, attack Chang'an a
 MSG-026-321	What! Strike down Wang Yun?! But what if we lose?{05 05 05}
 MSG-026-322	If we win, we can serve the Emperor and clear our names as traitors.{05 05 05}
 MSG-026-323	If we lose, then is the time to flee.{05 05 05}
-MSG-026-324	Well said, Wenhe. A fine plan. Very well, we raise our troops in {02 0B 65}.{05 05 05}
-MSG-026-325	My lord! Li Jue and the others have raised troops in {02 0B 65} and are coming to attack us!{05 05 05}
+MSG-026-324	Well said, Wenhe. A fine plan. Very well, we raise our troops in {02 0B 65}{T}.{05 05 05}
+MSG-026-325	My lord! Li Jue and the others have raised troops in {02 0B 65}{T} and are coming to attack us!{05 05 05}
 MSG-026-326	Wh-what?! Those men dare defy the court?!{05 05 05}
 MSG-026-327	A cornered rat will bite the cat, they say. And it was you who cornered them, Lord Wang Yun.{05 05 05}
-MSG-026-328	Li Jue and Dong Zhuo's other remnants have raised troops in {02 0B 65}. Li Jue is now an independent ruler.{05 05 05}
+MSG-026-328	Li Jue and Dong Zhuo's other remnants have raised troops in {02 0B 65}{T}. Li Jue is now an independent ruler.{05 05 05}

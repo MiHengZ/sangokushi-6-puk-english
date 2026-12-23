@@ -1,5 +1,5 @@
-# block 35: envoy events (Deng Zhi, Zhang Wen & Qin Mi, Yi Ji)
-MSG-035-001	There is no need for an alliance with {02 02 65}{T}.{05 05 05}
+# block 35
+MSG-035-001	There is no need for an alliance with\n{02 02 65}{T}.{05 05 05}
 MSG-035-002	Why not try frightening the envoy a little?{05 05 05}
 MSG-035-003	Now, let's see what sort of man appears.{05 05 05}
 MSG-035-004	You come here as an envoy, yet you do not bow?{05 05 05}
@@ -9,16 +9,16 @@ MSG-035-007	Ha ha ha! To think you fear me so much.{05 05 05}
 MSG-035-008	To receive a mere scholar like me, you boil oil and make such a show of threats. How very timid.{05 05 05}
 MSG-035-009	..........{05 05 05}
 MSG-035-010	I am indeed an envoy seeking alliance, and I came believing it would benefit both houses.{05 05 05}
-MSG-035-011	I did not come to deceive you, Lord {02 02 65}{T}.{05 05 05}
+MSG-035-011	I did not come to deceive you, Lord\n{02 02 65}{T}.{05 05 05}
 MSG-035-012	You still seem to doubt me. Then I will show you proof.{05 05 05}
 MSG-035-013	No! Stop the envoy!{05 05 05}
 MSG-035-014	I am truly impressed. A servant who does not shame his lord's command as envoy - that is you, sir.{05 05 05}
 MSG-035-015	We are fortunate to be able to ally with one who keeps such loyal servants.{05 05 05}
-MSG-035-016	Thanks to Deng Zhi's efforts, {02 01 65}{T} and {02 02 65}{T} formed an alliance.{05 05 05}
-MSG-035-017	I am Zhang Wen, sent by {02 02 65}{T} to deliver gifts.{05 05 05}
+MSG-035-016	Thanks to Deng Zhi's efforts,\n{02 01 65}{T} and {02 02 65}{T}\nformed an alliance.{05 05 05}
+MSG-035-017	I am Zhang Wen, sent by {02 02 65}{T}\nto deliver gifts.{05 05 05}
 MSG-035-018	Thank you for coming so far. We gratefully accept.{05 05 05}
 MSG-035-019	So you are Lord Zhang Wen. I have heard of your fame.{05 05 05}
-MSG-035-020	By the way, Master Zhang Wen, how have you enjoyed sightseeing in {02 0B 65}{T}?{05 05 05}
+MSG-035-020	By the way, Master Zhang Wen, how have you enjoyed sightseeing in\n{02 0B 65}{T}?{05 05 05}
 MSG-035-021	Sightseeing? How rude! I came on my lord's orders.{05 05 05}
 MSG-035-022	Pardon me, pardon me. Ha ha ha!{05 05 05}
 MSG-035-023	Lord Kongming, who is he?{05 05 05}
@@ -41,12 +41,12 @@ MSG-035-039	Whichever of you and my lord governs better will become king of the 
 MSG-035-040	You use no flattery and speak only the truth. Truly admirable.{05 05 05}
 MSG-035-041	I envy {02 02 65}{T} for having so fine a servant as you.{05 05 05}
 MSG-035-042	An envoy from {02 02 65}{T} has come. I'll have a little fun with him.{05 05 05}
-MSG-035-043	I am Yi Ji. I bring gifts from {02 02 65}{T}.{05 05 05}
+MSG-035-043	I am Yi Ji. I bring gifts from\n{02 02 65}{T}.{05 05 05}
 MSG-035-044	How is it? Are you weary of serving a lawless lord?{05 05 05}
 MSG-035-045	I bow once and rise once, that is all... Hardly what you'd call weary.{05 05 05}
 MSG-035-046	Hmm... Neatly dodged. Impressive.{05 05 05}
-MSG-035-047	My lord asks for an alliance with {02 02 65}{T}.{05 05 05}
-MSG-035-048	...In your eyes, what sort of man is {02 02 65}{T}?{05 05 05}
+MSG-035-047	My lord asks for an alliance with\n{02 02 65}{T}.{05 05 05}
+MSG-035-048	...In your eyes, what sort of man is\n{02 02 65}{T}?{05 05 05}
 MSG-035-049	A lord of wisdom, insight, benevolence, cunning, valor and vision.{05 05 05}
 MSG-035-050	Hmm, is that so? Isn't that a bit much praise?{05 05 05}
 MSG-035-051	Not at all. Allow me to explain.{05 05 05}

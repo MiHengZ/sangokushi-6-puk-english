@@ -1,34 +1,41 @@
-"""Add extra EXE strings (by VA) to batch2_src.csv / string_refs.json with references found by disassembly."""
-import re, struct, json, csv, sys
-def add(vas, exe='work/San6WPK_unpacked.exe', asm='out/text_raw.asm', src='out/batch2_src.csv', refs_path='out/string_refs.json'):
-    d = open(exe, 'rb').read(); want = set(vas)
-    refs = json.load(open(refs_path))
-    pat = re.compile(r'^\s+([0-9a-f]+):\s+((?:[0-9a-f]{2} )+)\s*(\S*)')
-    for l in open(asm):
-        m = pat.match(l)
-        if not m: continue
-        a = int(m.group(1), 16); bs = bytes.fromhex(m.group(2).replace(' ', '')); op = m.group(3)
-        if op not in ('push', 'mov'): continue
-        for k in range(len(bs) - 3):
-            v = struct.unpack_from('<I', bs, k)[0]
-            if v in want and '[' not in l.split(op, 1)[1].split(',')[-1]:
-                refs['code'].setdefault(hex(v), [])
-                if [a + k, op] not in refs['code'][hex(v)]: refs['code'][hex(v)].append([a + k, op])
-    for lo, hi in ((0x30f000, 0x35b000), (0x35b000, 0x37e000)):
-        for o in range(lo, hi - 3, 4):
-            v = struct.unpack_from('<I', d, o)[0]
-            if v in want:
-                refs['data'].setdefault(hex(v), [])
-                if 0x400000 + o not in refs['data'][hex(v)]: refs['data'][hex(v)].append(0x400000 + o)
-    json.dump(refs, open(refs_path, 'w'))
-    rows = list(csv.DictReader(open(src, encoding='utf-8-sig'))); have = {r['va'] for r in rows}
-    for va in vas:
-        if hex(va) in have: continue
-        o = va - 0x400000; t = d[o:d.index(b'\0', o)].decode('cp932')
-        rows.append(dict(va=hex(va), japanese=t, code_refs=len(refs['code'].get(hex(va), [])),
-                         data_refs=len(refs['data'].get(hex(va), [])), slot=''))
-    with open(src, 'w', newline='', encoding='utf-8-sig') as fh:
-        w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
-    return {hex(v): (len(refs['code'].get(hex(v), [])), len(refs['data'].get(hex(v), []))) for v in vas}
+"""Make another EXE string translatable: finds its references and adds it to tr/strings_en.csv + tr/string_refs.json.
+usage: addstrings.py VA "English text" [VA "English" ...]      (VA = address of the Japanese string, hex)"""
+import csv, json, os, re, struct, subprocess, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+EXE = os.path.join(ROOT, 'work', 'San6WPK_unpacked.exe')
+CSV, REFS = os.path.join(ROOT, 'tr', 'strings_en.csv'), os.path.join(ROOT, 'tr', 'string_refs.json')
+
+def find_refs(vas):
+    d = open(EXE, 'rb').read(); code = {v: [] for v in vas}; data = {v: [] for v in vas}
+    for l in subprocess.check_output(['objdump', '-d', '-w', '-M', 'intel', EXE]).decode().split('\n'):
+        p = l.split('\t')
+        if len(p) < 3: continue
+        op = p[2].split()[0] if p[2].split() else ''
+        if op not in ('push', 'mov') or '[' in p[2].split(',')[-1]: continue
+        bs = bytes.fromhex(p[1].replace(' ', ''))
+        if len(bs) >= 5:
+            v = struct.unpack('<I', bs[-4:])[0]
+            if v in code: code[v].append([int(p[0].strip(' :'), 16) + len(bs) - 4, op])
+    for o in range(0x30f000, 0x37e000 - 3, 4):           # aligned pointers in .rdata / .data
+        v = struct.unpack_from('<I', d, o)[0]
+        if v in data: data[v].append(0x400000 + o)
+    return code, data
+
+def add(pairs):
+    d = open(EXE, 'rb').read(); code, data = find_refs(pairs)
+    rows = list(csv.DictReader(open(CSV, encoding='utf-8-sig'))); have = {r['va']: r for r in rows}; refs = json.load(open(REFS))
+    for va, en in pairs.items():
+        if not code[va] and not data[va]: raise SystemExit(f'{va:#x}: no reference found')
+        jp = d[va - 0x400000:d.index(b'\0', va - 0x400000)].decode('cp932')
+        if hex(va) in have: have[hex(va)]['english'] = en
+        else: rows.append(dict(va=hex(va), japanese=jp, english=en))
+        if code[va]: refs['code'][hex(va)] = code[va]
+        if data[va]: refs['data'][hex(va)] = data[va]
+        print(hex(va), jp, '->', en, len(code[va]) + len(data[va]), 'references')
+    with open(CSV, 'w', newline='', encoding='utf-8-sig') as f:
+        w = csv.DictWriter(f, ['va', 'japanese', 'english']); w.writeheader(); w.writerows(rows)
+    json.dump(refs, open(REFS, 'w'), separators=(',', ':'))
+
 if __name__ == '__main__':
-    print(add([int(x, 16) for x in sys.argv[1:]]))
+    a = sys.argv[1:]; add({int(a[i], 16): a[i + 1] for i in range(0, len(a), 2)})

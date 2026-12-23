@@ -35,7 +35,8 @@ def main():
         import battlebar; battlebar.write(a.citymaps); print('  battle bar: HEXUNIT.EN, code', battlebar.patch_code(d))
         import toshibtn; print('  command buttons: code', toshibtn.patch_code(d))
         import duelgfx; duelgfx.write(a.citymaps); print('  duel graphics: IKBKGND.EN, IKMODE.EN')
-        for n in (b'MAINSPR', b'MAINSMR', b'MAINAUT', b'MAINWIN', b'TOSHI', b'HEXUNIT', b'IKBKGND', b'IKMODE'):
+        import sslgtitles; print('  battle titles: SSLG.EN,', sslgtitles.patch_code(d, sslgtitles.write(a.citymaps)), 'battles')
+        for n in (b'MAINSPR', b'MAINSMR', b'MAINAUT', b'MAINWIN', b'TOSHI', b'HEXUNIT', b'IKBKGND', b'IKMODE', b'SSLG'):
             k = d.find(b'\0' + n + b'.S6\0'); assert k > 0 and d.find(b'\0' + n + b'.S6\0', k + 1) < 0
             d[k + 1 + len(n):k + 4 + len(n)] = b'.EN'
     face, pt = a.font[0], int(a.font[1])
@@ -58,6 +59,7 @@ def main():
     res = U.apply(d, tr, font=(face, pt), scale=scale, fitfont=fitfont, report=report, samples=samples)
     for n, title, g, st in report:
         if st != 'ok' or g: print(f'  dialog {n} {title!r}: +{g} DLU' + ('' if st == 'ok' else f' ({st}: not resized)'))
+    import layouts; print('  final layouts:', layouts.apply_final(res), 'controls,', layouts.apply_pixels(res), 'icons/bitmaps')
     if a.toolbars:
         import toolbars; print('  toolbars:', toolbars.apply(res), 'bars redrawn')
     rva, n = RB.install(d, res)
