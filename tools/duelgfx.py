@@ -94,8 +94,8 @@ if __name__ == '__main__':
             S.paste(im.convert('RGB'), (x, y)); x += w + 4
     S.resize((1800, 840), Image.NEAREST).save('/tmp/duel.png')
 
-# duel screen overlay (IKBKGND 7): red 武力 labels on the top bars -> WAR, blue 体力 on the stone plates -> Stamina
-OVERLAY = [((153, 1, 197, 24), 'WAR', 'red'), ((153, 25, 197, 48), 'WAR', 'red'),
+# duel screen overlay (IKBKGND 7): red 武力 labels on the top bars -> STR, blue 体力 on the stone plates -> Stamina
+OVERLAY = [((153, 1, 197, 24), 'STR', 'red'), ((153, 25, 197, 48), 'STR', 'red'),
            ((12, 259, 60, 285), 'Stamina', 'blue'), ((684, 399, 732, 425), 'Stamina', 'blue')]
 
 def overlay(imgs, pal, lum):
@@ -104,7 +104,7 @@ def overlay(imgs, pal, lum):
     black = nearest(pal, (0, 0, 0))
     for (x0, y0, x1, y1), lab, col in OVERLAY:
         sub = a[y0:y1, x0:x1]; P = pal[sub]
-        m = (P[:, :, 0] > 150) & (P[:, :, 1] < 90) if col == 'red' else (P[:, :, 2] > 150) & (P[:, :, 0] < 90)
+        m = (P[:, :, 0] > 150) & (P[:, :, 1] < 110) if col == 'red' else (P[:, :, 2] > 150) & (P[:, :, 0] < 90)
         fg = np.bincount(sub[m]).argmax()
         mask = np.zeros((h, w), np.uint8); mask[y0:y1, x0:x1] = cv2.dilate(m.astype(np.uint8), np.ones((3, 3), np.uint8))
         rgb = pal[a].astype(np.uint8)

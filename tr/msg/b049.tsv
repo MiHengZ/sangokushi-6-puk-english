@@ -74,8 +74,8 @@ MSG-049-072	Officers with loyalty of 90 or more cannot be recruited either.{05 0
 MSG-049-073	Early in the game, "Search" is surer than "Recruit."{05 05 05}
 MSG-049-074	Finally, a brief explanation of the "Items" command.{05 05 05}
 MSG-049-075	"Items" gives things the ruler owns to officers, or takes things officers own for the ruler.{05 05 05}
-MSG-049-076	Besides raising the loyalty of the officer you "Grant" them to, some items add bonuses such as raising war or intelligence,{05 05 05}
-MSG-049-077	so giving weapons to officers with high war, and books to officers with high intelligence, makes them even more useful.{05 05 05}
+MSG-049-076	Besides raising the loyalty of the officer you "Grant" them to, some items add bonuses such as raising strength or intelligence,{05 05 05}
+MSG-049-077	so giving weapons to officers with high strength, and books to officers with high intelligence, makes them even more useful.{05 05 05}
 MSG-049-078	On the other hand, "Confiscate" lowers loyalty, so it is not really recommended.{05 05 05}
 MSG-049-079	That is all about personnel. Do your best to make good use of many officers.{05 05 05}
 MSG-049-080	Here let's learn about the "Appoint" commands.{05 05 05}
@@ -220,7 +220,7 @@ MSG-049-218	When a flag appears at that spot, the command has been entered corre
 MSG-049-219	You have given orders to every unit, so left-click the "Next" button.{05 05 05}
 MSG-049-220	In this way, you enter commands every 3 days, and a battle lasts up to 30 days.{05 05 05}
 MSG-049-221	Finally, an explanation of "Duels."{05 05 05}
-MSG-049-222	If you win a "Duel," you can capture an enemy officer in one stroke, so trying one with a high-war officer is a good tactic.{05 05 05}
+MSG-049-222	If you win a "Duel," you can capture an enemy officer in one stroke, so trying one with a high-strength officer is a good tactic.{05 05 05}
 MSG-049-223	Move the mouse cursor over Lord Guan Yu's unit and left-click.{05 05 05}
 MSG-049-224	Left-click the "Pursue" button.{05 05 05}
 MSG-049-225	Move the cursor over the adjacent blue enemy unit and left-click.{05 05 05}

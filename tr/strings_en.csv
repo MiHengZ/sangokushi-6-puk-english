@@ -65,8 +65,8 @@
 0x75c9e8,年齢,Age
 0x75c9f0,統率,LDR
 0x75c9f8,統率,LDR
-0x75ca00,武力,WAR
-0x75ca08,武力,WAR
+0x75ca00,武力,STR
+0x75ca08,武力,STR
 0x75ca10,知力,INT
 0x75ca18,知力,INT
 0x75ca20,政治,POL
@@ -139,7 +139,7 @@
 0x75cc60,列伝2,Bio 2
 0x75cc68,兵士最大,Max Troops
 0x75cc74,統率,LDR
-0x75cc7c,武力,WAR
+0x75cc7c,武力,STR
 0x75cc84,知力,INT
 0x75cc8c,政治,POL
 0x75cc94,魅力,CHR
@@ -397,7 +397,7 @@
 0x760728,兵士,Soldier
 0x760730,体力,Stamina
 0x760738,統率,LDR
-0x760740,武力,WAR
+0x760740,武力,STR
 0x760748,知力,INT
 0x760750,政治,POL
 0x760758,魅力,CHR
@@ -563,7 +563,7 @@
 0x7643a0,医書,Med. Text
 0x7643a8,史書,History
 0x7643b0,統率,LDR
-0x7643b8,武力,WAR
+0x7643b8,武力,STR
 0x7643c0,知力,INT
 0x7643c8,政治,POL
 0x7643d0,魅力,CHR
@@ -650,7 +650,7 @@
 0x76b210,所有,Owner
 0x76b218,次のｱｲﾃﾑ,Next Item
 0x76b224,統率,LDR
-0x76b22c,武力,WAR
+0x76b22c,武力,STR
 0x76b234,知力,INT
 0x76b23c,政治,POL
 0x76b244,魅力,CHR
@@ -708,8 +708,8 @@
 0x76b97c,未発見,Undiscovered
 0x76b984,統率上昇,LDR Up
 0x76b990,統率上昇値,LDR Bonus
-0x76b99c,武力上昇,WAR Up
-0x76b9a8,武力上昇値,WAR Bonus
+0x76b99c,武力上昇,STR Up
+0x76b9a8,武力上昇値,STR Bonus
 0x76b9b4,知力上昇,INT Up
 0x76b9c0,知力上昇値,INT Bonus
 0x76b9cc,政治上昇,POL Up

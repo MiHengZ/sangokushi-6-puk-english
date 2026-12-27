@@ -1,6 +1,6 @@
 # RTK VI with Power Up Kit — English translation patch: technical notes
 
-## Current state (1.6.3, 2026-12-23)
+## Current state (1.6.4, 2026-12-26)
 Player-facing instructions: README_EN.txt (also opened by the launcher's "Read Me First" in English mode).
 
 The build sources were recovered from the released 1.6.3 files on 2026-12-23 (the working copy of 1.0-1.6.2 was lost).
@@ -29,6 +29,9 @@ python3 tools/build_all.py GAME_DIR OUT_DIR 1.6.4      # also San6WPK_EN.patch (
   movie scaling, panel dragging, ruler label (section .rtkP). Call sites: SITES in build_names_patch.py, HOOK_SITES in patches.py.
 - Outdated, don't run: tr/merge.py, tr/make_strings.py, tr/batch*.tsv (would overwrite newer translations).
 
+### Terms
+- Officer stats: LDR, STR (武力, "strength"; was WAR up to 1.6.3), INT, POL.
+
 ### Dialog layouts (tools/layouts.py)
 - PRE_FIT: after font rescaling, before autofit, in scaled DLU -> prefer relative edits. POST_FIT: after autofit.
 - tr/dialog_layouts.tsv wins over both; edit it for small moves.
@@ -49,6 +52,10 @@ python3 tools/build_all.py GAME_DIR OUT_DIR 1.6.4      # also San6WPK_EN.patch (
 - Extra letters packed into the Reading field (+0x29, 11 bytes = 13 five-bit codes): routines in tools/asm/names.s
   (originally C, longnames.c, lost).
 - Create Officer name boxes accept 12 letters (LimitText 0x59372B/3B/4B); reading kana check skipped (0x595E3C).
+
+### Officer Biography (dialog 305)
+- Blocks 1-6 use msgbuild.wrap_even at BIO_WIDTH (354 px); max 4 lines, the build stops if one is longer. The text box (238 DLU =
+  357 px) and the frame around it are rows of tr/dialog_layouts.tsv; change both together.
 
 ### Save files
 - Save header description field is 60 bytes: keep save descriptions <= 55 characters.

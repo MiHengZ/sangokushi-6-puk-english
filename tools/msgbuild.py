@@ -69,6 +69,28 @@ def wrap(s, width):
     r = ''.join(out); lw = line_widths(r)
     return r, len(lw), max(lw)
 
+BIO_BLOCKS = range(1, 7)        # officer biographies: shown only in the Officer Biography panel (dialog 305)
+BIO_WIDTH, BIO_LINES = 354, 4   # px, lines: just enough for the longest one (MSG-003-001). Text box: dialog 305 in tr/dialog_layouts.tsv
+
+def wrap_even(s, width):
+    """Fewest lines possible, then the most even ones; a very short last line is avoided. Returns (s, lines, widest)."""
+    text, tail = re.match(r'(.*?)((?:\{[^}]*\})*)$', s.replace('\n', ' '), re.S).groups()
+    words = text.split(' '); W = [sum(tok_width(t) for t in TAG.findall(w)) for w in words]; sp = tok_width(' ')
+    n = len(words); best = [(0, 0, 0)] + [None] * n         # (lines, raggedness, start of the last line)
+    for j in range(1, n + 1):
+        w = -sp
+        for i in range(j - 1, -1, -1):
+            w += W[i] + sp
+            if w > width and i < j - 1: break
+            lines, cost, _ = best[i]
+            slack = max(0, width * 0.4 - w) * 2 if j == n else width - w
+            c = (lines + 1, cost + slack ** 2, i)
+            if best[j] is None or c < best[j]: best[j] = c
+    out = []; j = n
+    while j: i = best[j][2]; out.insert(0, ' '.join(words[i:j])); j = i
+    r = '\n'.join(out) + tail
+    return r, len(out), max(line_widths('\n'.join(out)))
+
 def ctrl_tags(s):
     return [t for t in re.findall(r'\{[^}]*\}', s)
             if t not in ('{T}', '{NT}', '{K}', '{H}', '{n}') and not t.startswith('{G:')]
@@ -100,6 +122,10 @@ def layout(bi, en, width, blockdefault):
     FONT = ENCYC_FONT if bi in ENCYC_BLOCKS else TEXT_FONT
     if width == 'fixed': return en, en.count('\n') + 1, max(line_widths(en))
     en = normalize(en); w = int(width) if width else blockdefault
+    if bi in BIO_BLOCKS:
+        r = wrap_even(en, int(width) if width else BIO_WIDTH)
+        if r[1] > BIO_LINES: raise ValueError('biography too long (%d lines): %s' % (r[1], en))
+        return r
     if bi in ENCYC_BLOCKS:      # encyclopedias: name line stays as is, description wrapped
         head, _, body = en.partition('\n')
         body, lines, widest = wrap(body, w)

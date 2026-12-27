@@ -151,7 +151,7 @@ POST_FIT = {262: post_officer_info_262}
 # To move something in the game, edit its row (or add one); rules above only matter for controls without a row.
 import csv as _csv, json as _json, os as _os
 _TR = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'tr')
-PATCH_VERSION = '1.6.3'
+PATCH_VERSION = '1.6.4'
 PATCH_CREDIT = f'English Patch {PATCH_VERSION} by Motrini (made with Claude)'     # Help > About (dialog 121)
 
 def apply_final(res):
@@ -165,6 +165,8 @@ def apply_final(res):
         D = RB.parse_dialog(x['data'])
         if x['name'] == 121:
             D['items'].append(dict(D['items'][1], rect=[0, 0, 0, 0], text=PATCH_CREDIT))
+        if x['name'] == 305:      # frame around the biography text (behind it, so the text gets a margin)
+            D['items'].append(dict(D['items'][1], id=0xFFFF, text=''))
         for r in rows.get(x['name'], []):
             rect = [int(r[k]) for k in 'xywh']; n += 1
             if r['index'] == 'T': D['rect'] = rect; continue

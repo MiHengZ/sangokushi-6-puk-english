@@ -1,5 +1,5 @@
 ﻿Romance of the Three Kingdoms VI with Power Up Kit
-English Patch 1.6.3 by Motrini (made with Claude)
+English Patch 1.6.4 by Motrini (made with Claude)
 Unofficial fan translation
 ======================================================
 
@@ -100,6 +100,12 @@ Options in Steam. The Japanese game is untouched.
 
 Changelog
 ---------
+1.6.4
+- The officer stat "War" (WAR) is now called "Strength" (STR) everywhere:
+  officer windows and lists, items, duels and the tutorial.
+- Officer Biography: long biographies are no longer cut off. The window is
+  larger and the text uses its full width.
+
 1.6.3
 - Strategy map: long ruler names (e.g. Gongsun Gong) are no longer cut
   off in the ruler label at the top of the screen.

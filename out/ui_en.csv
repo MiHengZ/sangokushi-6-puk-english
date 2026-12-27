@@ -392,7 +392,7 @@ DLG-130-05,作戦,Tactics
 DLG-130-17,決定,OK
 DLG-130-18,ﾍﾙﾌﾟ(&H),Help (&H)
 DLG-130-19,武将情報,Officer Info
-DLG-130-27,武力,WAR
+DLG-130-27,武力,STR
 DLG-130-28,体力,Stamina
 DLG-130-29,所属,Force
 DLG-130-30,健康,Health
@@ -689,7 +689,7 @@ DLG-203-26,能力値変更(&N),Change Stats (&N)
 DLG-203-27,ﾎﾞｰﾅｽ値,Bonus
 DLG-203-28,ﾎﾞｰﾅｽ値を各能力に振り分けてください,Distribute the bonus points among the stats
 DLG-203-29,統率力,LDR
-DLG-203-30,武力,WAR
+DLG-203-30,武力,STR
 DLG-203-31,知力,INT
 DLG-203-32,政治力,POL
 DLG-203-33,魅力,CHR
@@ -910,7 +910,7 @@ DLG-262-14,年齢,Age
 DLG-262-24,忠誠,LOY
 DLG-262-25,気力,VIG
 DLG-262-26,行動,Act.
-DLG-262-27,武力,WAR
+DLG-262-27,武力,STR
 DLG-262-28,知力,INT
 DLG-262-29,政治,POL
 DLG-262-30,魅力,CHR
@@ -1234,7 +1234,7 @@ DLG-307-04,ﾍﾙﾌﾟ(&H),Help (&H)
 DLG-307-07,所属,Force
 DLG-307-08,統率,LDR
 DLG-307-10,年齢,Age
-DLG-307-16,武力,WAR
+DLG-307-16,武力,STR
 DLG-307-17,知力,INT
 DLG-307-18,政治,POL
 DLG-307-19,魅力,CHR
@@ -1368,7 +1368,7 @@ DLG-409-05,体力,Stam.
 DLG-409-07,健康,Hlth.
 DLG-409-09,忠誠,LOY
 DLG-409-11,統率,LDR
-DLG-409-13,武力,WAR
+DLG-409-13,武力,STR
 DLG-409-15,知力,INT
 DLG-409-17,政治,POL
 DLG-409-19,魅力,CHR
@@ -1643,7 +1643,7 @@ DLG-461-03,顔復帰(&B),Restore Portrait (&B)
 DLG-461-04,現在値,Now
 DLG-461-05,最大値,Max
 DLG-461-06,統率,LDR
-DLG-461-09,武力,WAR
+DLG-461-09,武力,STR
 DLG-461-12,知力,INT
 DLG-461-15,政治,POL
 DLG-461-18,魅力,CHR
@@ -1729,13 +1729,13 @@ DLG-464-09,玉璽,Seal
 DLG-464-10,名馬,Steed
 DLG-464-11,医書,Med. Text
 DLG-464-12,暗器,Hidden
-DLG-464-13,武力アップ\n０１２３４５６７８９０１２３４５６７８９０１２３４５６７,WAR Up\n012345678901234567890123456789
+DLG-464-13,武力アップ\n０１２３４５６７８９０１２３４５６７８９０１２３４５６７,STR Up\n012345678901234567890123456789
 DLG-464-14,能力上昇値,Stat Bonus
 DLG-464-16,忠誠上昇値,Loyalty Bonus
 DLG-464-18,所有武将,Owner
 DLG-464-21,所有武将,Owner
 DLG-464-23,統率,LDR
-DLG-464-25,武力,WAR
+DLG-464-25,武力,STR
 DLG-464-27,知力,INT
 DLG-464-29,政治,POL
 DLG-464-31,魅力,CHR
